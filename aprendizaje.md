@@ -45,8 +45,8 @@ _Actualizado con 105 picks cerrados (de 2026-11-12 a 2026-11-28)._
 | 1X2 | 20 | 17 | 85% | 67% | +4.01 u (+20%) |
 | Goles por equipo | 14 | 10 | 71% | 69% | -0.72 u (-5%) |
 | Doble oportunidad | 11 | 9 | 82% | 74% | +0.65 u (+6%) |
-| Ambos marcan | 6 | 3 | 50% | 59% | -0.90 u (-15%) |
 | Córners | 6 | 4 | 67% | 65% | -0.48 u (-8%) |
+| Ambos marcan | 6 | 3 | 50% | 59% | -0.90 u (-15%) |
 | Handicap | 6 | 3 | 50% | 66% | -1.52 u (-25%) |
 | Empate no válido | 2 | 0 | 0% | 69% | -2.00 u (-100%) |
 
@@ -69,16 +69,16 @@ _Actualizado con 105 picks cerrados (de 2026-11-12 a 2026-11-28)._
 ### Por competición
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
-| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
+| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
 | Nations League B | 13 | 10 | 77% | 67% | +1.70 u (+13%) |
 | Serie A | 9 | 8 | 89% | 67% | +1.83 u (+20%) |
 | LaLiga | 8 | 5 | 62% | 65% | -1.21 u (-15%) |
 | Bundesliga | 6 | 2 | 33% | 67% | -3.32 u (-55%) |
+| Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
 | Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
 | Premier League | 5 | 3 | 60% | 66% | -0.79 u (-16%) |
-| Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
 

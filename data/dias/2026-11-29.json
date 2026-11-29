@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-11-29",
+  "titulo": "Domingo 29 de noviembre · LaLiga, Premier, Serie A y Bundesliga",
+  "generado": "2026-11-29 09:45",
+  "nota": "Cuotas de The Odds API (09:20). Winamax solo da el 1X2 y cobra mucho margen en todos los partidos (valor entre -0,03 y -0,26), así que hoy no hay ningún 1X2 de Winamax en los picks. De dónde sale cada cuota: los córners del Dépor-Barça y las tarjetas del Everton-Liverpool salen de la MEDIANA del mercado o de la prob justa de Pinnacle (una sola casa; Winamax suele pagar algo menos). Ambos marcan del Friburgo-Leipzig y del Hoffenheim-Augsburgo y los goles de la Roma son ESTIMADAS a partir de las probabilidades justas de Pinnacle. Hoy no hay archivo de cuotas de Winamax de jugadores, córners ni tarjetas. Dejo fuera: Brighton-Newcastle (al Brighton le faltan Mitoma, Ferguson, Tzimas y Costinha: lección del 22/11), Sassuolo-Nápoles (al Nápoles le faltan Meret, Buongiorno, Lobotka y quizá De Bruyne), Dortmund-Leverkusen (el Dortmund ganó 0-1 en su último partido: no hay 'más de 2,5', y lo demás es casi a tercios) y los partidos casi a tercios (Valencia-Osasuna, Celta-Villarreal, Real Sociedad-Sevilla, Fulham-Bournemouth, Crystal Palace-Hull, Sunderland-Tottenham, Arsenal-Manchester City, Udinese-Fiorentina, Como-Juventus, Auxerre-Marsella, Toulouse-Rennes y Lyon-Mónaco). Mira los onces una hora antes.",
+  "picks": [
+    {
+      "id": "eve-liv",
+      "hora": "13:00",
+      "competicion": "Premier League · Jornada 13",
+      "local": "Everton",
+      "visitante": "Liverpool",
+      "seleccion": "Más de 3,5 tarjetas en el partido",
+      "mercado": "Tarjetas",
+      "cuota": 1.39,
+      "prob": 0.65,
+      "motivo": "Derbi de Merseyside: rivalidad máxima. El Everton viene de perder 4-0 en Brentford con roja directa a Tarkowski, y el Liverpool llega con 3 victorias seguidas. Pita Michael Oliver, que conoce bien el derbi (será su quinto). Pinnacle: un 68 % a más de 3,5 tarjetas.",
+      "riesgo": "Oliver deja jugar más que otros árbitros. Si el Liverpool marca pronto y el Everton se rinde, el partido se enfría. Mercado nuevo (tarjetas): aún sin historial.",
+      "alternativa": "Liverpool gana (56 %, Winamax 1,64, valor -0,08)"
+    },
+    {
+      "id": "fre-rbl",
+      "hora": "15:30",
+      "competicion": "Bundesliga · Jornada 11",
+      "local": "Friburgo",
+      "visitante": "RB Leipzig",
+      "seleccion": "Ambos equipos marcan",
+      "mercado": "Ambos marcan",
+      "cuota": 1.55,
+      "prob": 0.6,
+      "motivo": "Tercero contra cuarto. El Friburgo ha ganado sus últimos 5 y no tiene bajas (Matanović y Suzuki, 5 goles cada uno). El Leipzig marcó 5 al Unión (1-5) en la última jornada. Al Leipzig le faltan varios defensas y Lukeba es duda. Pinnacle da un 64 % a más de 2,5.",
+      "riesgo": "El Friburgo ganó 0-1 en Elversberg y defiende bien: no juego 'más de 2,5' (lección del 25/11: sus últimos partidos se quedan cortos). Ambos marcan va 3 de 6. Pick justo: no va en dobles.",
+      "alternativa": "Más de 2,5 goles (64 %, mediana 1,48)"
+    },
+    {
+      "id": "dep-bar",
+      "hora": "16:15",
+      "competicion": "LaLiga · Jornada 14",
+      "local": "Deportivo de La Coruña",
+      "visitante": "Barcelona",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.4,
+      "prob": 0.63,
+      "motivo": "El Barça, líder con 36 puntos, tendrá el balón casi todo el partido contra un Dépor que se encerrará en Riazor. Vuelven Lamine Yamal y Rodri. Pinnacle: un 61 % a más de 9 (con 9 se devuelve), lo que deja un 65 % a más de 8,5. Barça más de 6,5 córners: 49 %.",
+      "riesgo": "Falta Balde, el lateral que más centra (lección del 27/11: bajo unos puntos por eso). Si el Barça marca pronto y baja el ritmo, salen menos. Córners va 4 de 6: solo uno de estos por doble.",
+      "alternativa": "Más de 2,5 goles (74 %, mediana 1,28; menos de 1,30)"
+    },
+    {
+      "id": "hof-aug",
+      "hora": "17:30",
+      "competicion": "Bundesliga · Jornada 11",
+      "local": "Hoffenheim",
+      "visitante": "Augsburgo",
+      "seleccion": "Ambos equipos marcan",
+      "mercado": "Ambos marcan",
+      "cuota": 1.43,
+      "prob": 0.62,
+      "motivo": "Al Hoffenheim le faltan Kabak (sancionado) y otros tres defensas (Hranáč, Hajdari, Gendrey). El Augsburgo marcó 3 al Mainz en su último partido (3-1) y tiene a Gregoritsch arriba. Pinnacle da un 75 % a más de 2,5: el mercado espera muchos goles de los dos.",
+      "riesgo": "El Hoffenheim no marcó en Fráncfort (1-0). La Bundesliga va 2 de 6 en mis picks. Cuota ESTIMADA: mira la de Winamax.",
+      "alternativa": "Más de 2,5 goles (75 %, mediana 1,27; menos de 1,30)"
+    },
+    {
+      "id": "rom-mon",
+      "hora": "18:00",
+      "competicion": "Serie A · Jornada 13",
+      "local": "Roma",
+      "visitante": "Monza",
+      "seleccion": "Roma: más de 1,5 goles",
+      "mercado": "Goles por equipo",
+      "cuota": 1.45,
+      "prob": 0.65,
+      "motivo": "La Roma sigue invicta, lleva 4 victorias seguidas y en casa ha marcado 17 goles en 6 partidos (16 de 18 puntos). El Monza ha encajado 16 goles en sus 6 salidas. Favorito LOCAL con su once casi completo (Malen, Dybala). Pinnacle: un 80 % a la victoria de la Roma.",
+      "riesgo": "Cuota ESTIMADA: por la lección del 26/11 la dejo en el 65 %. A Monza le faltan Ciurria, Folorunsho y Ngonge, y puede encerrarse.",
+      "alternativa": "Más de 8,5 córners (65 %, mediana unos 1,45)"
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Tarjetas, córners y goles de un equipo, en tres partidos distintos: un mismo guion no las tumba a la vez. Cuota aproximada 2,82.",
+      "picks": [
+        "eve-liv",
+        "dep-bar",
+        "rom-mon"
+      ]
+    },
+    {
+      "id": "sonadora",
+      "nombre": "La soñadora",
+      "descripcion": "Un pick de cada partido bueno del día. Cuota aproximada 6,2. Es un capricho: cantidad mínima.",
+      "picks": [
+        "eve-liv",
+        "fre-rbl",
+        "dep-bar",
+        "hof-aug",
+        "rom-mon"
+      ]
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "rom-mon",
+        "eve-liv"
+      ]
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "dep-bar",
+        "hof-aug"
+      ]
+    }
+  ]
+}
