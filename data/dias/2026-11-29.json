@@ -16,7 +16,10 @@
       "prob": 0.65,
       "motivo": "Derbi de Merseyside: rivalidad máxima. El Everton viene de perder 4-0 en Brentford con roja directa a Tarkowski, y el Liverpool llega con 3 victorias seguidas. Pita Michael Oliver, que conoce bien el derbi (será su quinto). Pinnacle: un 68 % a más de 3,5 tarjetas.",
       "riesgo": "Oliver deja jugar más que otros árbitros. Si el Liverpool marca pronto y el Everton se rinde, el partido se enfría. Mercado nuevo (tarjetas): aún sin historial.",
-      "alternativa": "Liverpool gana (56 %, Winamax 1,64, valor -0,08)"
+      "alternativa": "Liverpool gana (56 %, Winamax 1,64, valor -0,08)",
+      "resultado": "fallo",
+      "marcador": "1-1",
+      "dato": "Tarjetas 2-1"
     },
     {
       "id": "fre-rbl",
@@ -30,7 +33,9 @@
       "prob": 0.6,
       "motivo": "Tercero contra cuarto. El Friburgo ha ganado sus últimos 5 y no tiene bajas (Matanović y Suzuki, 5 goles cada uno). El Leipzig marcó 5 al Unión (1-5) en la última jornada. Al Leipzig le faltan varios defensas y Lukeba es duda. Pinnacle da un 64 % a más de 2,5.",
       "riesgo": "El Friburgo ganó 0-1 en Elversberg y defiende bien: no juego 'más de 2,5' (lección del 25/11: sus últimos partidos se quedan cortos). Ambos marcan va 3 de 6. Pick justo: no va en dobles.",
-      "alternativa": "Más de 2,5 goles (64 %, mediana 1,48)"
+      "alternativa": "Más de 2,5 goles (64 %, mediana 1,48)",
+      "resultado": "acierto",
+      "marcador": "2-2"
     },
     {
       "id": "dep-bar",
@@ -44,7 +49,10 @@
       "prob": 0.63,
       "motivo": "El Barça, líder con 36 puntos, tendrá el balón casi todo el partido contra un Dépor que se encerrará en Riazor. Vuelven Lamine Yamal y Rodri. Pinnacle: un 61 % a más de 9 (con 9 se devuelve), lo que deja un 65 % a más de 8,5. Barça más de 6,5 córners: 49 %.",
       "riesgo": "Falta Balde, el lateral que más centra (lección del 27/11: bajo unos puntos por eso). Si el Barça marca pronto y baja el ritmo, salen menos. Córners va 4 de 6: solo uno de estos por doble.",
-      "alternativa": "Más de 2,5 goles (74 %, mediana 1,28; menos de 1,30)"
+      "alternativa": "Más de 2,5 goles (74 %, mediana 1,28; menos de 1,30)",
+      "resultado": "acierto",
+      "marcador": "1-5",
+      "dato": "Córners 4-8"
     },
     {
       "id": "hof-aug",
@@ -58,7 +66,9 @@
       "prob": 0.62,
       "motivo": "Al Hoffenheim le faltan Kabak (sancionado) y otros tres defensas (Hranáč, Hajdari, Gendrey). El Augsburgo marcó 3 al Mainz en su último partido (3-1) y tiene a Gregoritsch arriba. Pinnacle da un 75 % a más de 2,5: el mercado espera muchos goles de los dos.",
       "riesgo": "El Hoffenheim no marcó en Fráncfort (1-0). La Bundesliga va 2 de 6 en mis picks. Cuota ESTIMADA: mira la de Winamax.",
-      "alternativa": "Más de 2,5 goles (75 %, mediana 1,27; menos de 1,30)"
+      "alternativa": "Más de 2,5 goles (75 %, mediana 1,27; menos de 1,30)",
+      "resultado": "fallo",
+      "marcador": "0-4"
     },
     {
       "id": "rom-mon",
@@ -72,7 +82,9 @@
       "prob": 0.65,
       "motivo": "La Roma sigue invicta, lleva 4 victorias seguidas y en casa ha marcado 17 goles en 6 partidos (16 de 18 puntos). El Monza ha encajado 16 goles en sus 6 salidas. Favorito LOCAL con su once casi completo (Malen, Dybala). Pinnacle: un 80 % a la victoria de la Roma.",
       "riesgo": "Cuota ESTIMADA: por la lección del 26/11 la dejo en el 65 %. A Monza le faltan Ciurria, Folorunsho y Ngonge, y puede encerrarse.",
-      "alternativa": "Más de 8,5 córners (65 %, mediana unos 1,45)"
+      "alternativa": "Más de 8,5 córners (65 %, mediana unos 1,45)",
+      "resultado": "acierto",
+      "marcador": "4-0"
     }
   ],
   "combinadas": [
