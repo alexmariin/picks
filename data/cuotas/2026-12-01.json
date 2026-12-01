@@ -1,0 +1,755 @@
+{
+  "fecha": "2026-12-01",
+  "ligas": {
+    "soccer_spain_copa_del_rey": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Antequera CF",
+          "visitante": "Levante",
+          "hora": "19:00",
+          "winamax": {
+            "2": 1.62,
+            "1": 4.2,
+            "X": 4.1
+          },
+          "pinnacle_justa": {
+            "2": 0.523,
+            "1": 0.227,
+            "X": 0.25,
+            "mas_2.5": 0.522,
+            "menos_2.5": 0.478
+          },
+          "mejor": {
+            "2": 1.8,
+            "1": 4.9,
+            "X": 4.1,
+            "mas_2.5": 1.81,
+            "menos_2.5": 2.02
+          },
+          "mediana": {
+            "2": 1.66,
+            "1": 4.5,
+            "X": 3.8,
+            "mas_2.5": 1.77,
+            "menos_2.5": 1.99
+          },
+          "valor_winamax": {
+            "2": -0.153,
+            "1": -0.046,
+            "X": 0.025
+          }
+        },
+        {
+          "local": "Reus FC Reddis",
+          "visitante": "Real Racing Club de Santander",
+          "hora": "19:00",
+          "winamax": {
+            "1": 5.9,
+            "2": 1.38,
+            "X": 5.0
+          },
+          "pinnacle_justa": {
+            "1": 0.147,
+            "2": 0.672,
+            "X": 0.181
+          },
+          "mejor": {
+            "1": 7.5,
+            "2": 1.43,
+            "X": 5.25
+          },
+          "mediana": {
+            "1": 6.58,
+            "2": 1.39,
+            "X": 4.95
+          },
+          "valor_winamax": {
+            "1": -0.132,
+            "2": -0.073,
+            "X": -0.096
+          }
+        },
+        {
+          "local": "SD Huesca",
+          "visitante": "Girona",
+          "hora": "19:30",
+          "winamax": {
+            "1": 3.55,
+            "2": 1.92,
+            "X": 3.4
+          },
+          "pinnacle_justa": {
+            "1": 0.241,
+            "2": 0.474,
+            "X": 0.285,
+            "mas_2.5": 0.496,
+            "menos_2.5": 0.504
+          },
+          "mejor": {
+            "1": 4.0,
+            "2": 2.06,
+            "X": 3.55,
+            "mas_2.5": 1.91,
+            "menos_2.5": 1.9
+          },
+          "mediana": {
+            "1": 3.82,
+            "2": 1.94,
+            "X": 3.3,
+            "mas_2.5": 1.85,
+            "menos_2.5": 1.85
+          },
+          "valor_winamax": {
+            "1": -0.145,
+            "2": -0.089,
+            "X": -0.031
+          }
+        },
+        {
+          "local": "Albacete",
+          "visitante": "Las Palmas",
+          "hora": "20:00",
+          "winamax": {
+            "2": 3.25,
+            "1": 2.0,
+            "X": 3.45
+          },
+          "pinnacle_justa": {
+            "2": 0.279,
+            "1": 0.459,
+            "X": 0.262
+          },
+          "mejor": {
+            "2": 3.5,
+            "1": 2.15,
+            "X": 3.8,
+            "mas_2.5": 1.63,
+            "menos_2.5": 2.35
+          },
+          "mediana": {
+            "2": 3.15,
+            "1": 2.07,
+            "X": 3.6,
+            "mas_2.5": 1.62,
+            "menos_2.5": 2.17
+          },
+          "valor_winamax": {
+            "2": -0.094,
+            "1": -0.082,
+            "X": -0.096
+          }
+        },
+        {
+          "local": "SD Ponferradina",
+          "visitante": "Andorra CF",
+          "hora": "20:00",
+          "winamax": {
+            "2": 2.95,
+            "1": 2.3,
+            "X": 3.1
+          },
+          "pinnacle_justa": {},
+          "mejor": {
+            "2": 3.25,
+            "1": 2.42,
+            "X": 3.3,
+            "mas_2.5": 2.18,
+            "menos_2.5": 1.81
+          },
+          "mediana": {
+            "2": 3.1,
+            "1": 2.34,
+            "X": 3.1,
+            "mas_2.5": 2.02,
+            "menos_2.5": 1.68
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "RS Gimnástica",
+          "visitante": "Alavés",
+          "hora": "21:00",
+          "winamax": {
+            "2": 1.31,
+            "1": 7.25,
+            "X": 5.1
+          },
+          "pinnacle_justa": {
+            "2": 0.703,
+            "1": 0.117,
+            "X": 0.18
+          },
+          "mejor": {
+            "2": 1.37,
+            "1": 9.2,
+            "X": 5.4,
+            "mas_2.5": 1.63,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "2": 1.33,
+            "1": 8.0,
+            "X": 4.95,
+            "mas_2.5": 1.6,
+            "menos_2.5": 2.21
+          },
+          "valor_winamax": {
+            "2": -0.08,
+            "1": -0.149,
+            "X": -0.082
+          }
+        },
+        {
+          "local": "Numancia",
+          "visitante": "Athletic Bilbao",
+          "hora": "21:00",
+          "winamax": {
+            "1": 8.0,
+            "2": 1.29,
+            "X": 5.2
+          },
+          "pinnacle_justa": {
+            "1": 0.108,
+            "2": 0.71,
+            "X": 0.183,
+            "mas_2.5": 0.513,
+            "menos_2.5": 0.487
+          },
+          "mejor": {
+            "1": 12.0,
+            "2": 1.34,
+            "X": 5.5,
+            "mas_2.5": 1.86,
+            "menos_2.5": 2.02
+          },
+          "mediana": {
+            "1": 9.35,
+            "2": 1.3,
+            "X": 4.9,
+            "mas_2.5": 1.75,
+            "menos_2.5": 1.94
+          },
+          "valor_winamax": {
+            "1": -0.138,
+            "2": -0.085,
+            "X": -0.05
+          }
+        },
+        {
+          "local": "CE Europa",
+          "visitante": "Rayo Vallecano",
+          "hora": "21:00",
+          "winamax": {
+            "2": 1.58,
+            "1": 4.5,
+            "X": 4.1
+          },
+          "pinnacle_justa": {
+            "2": 0.569,
+            "1": 0.197,
+            "X": 0.233
+          },
+          "mejor": {
+            "2": 1.7,
+            "1": 5.25,
+            "X": 4.3,
+            "mas_2.5": 1.64,
+            "menos_2.5": 2.3
+          },
+          "mediana": {
+            "2": 1.63,
+            "1": 4.8,
+            "X": 3.95,
+            "mas_2.5": 1.63,
+            "menos_2.5": 2.2
+          },
+          "valor_winamax": {
+            "2": -0.101,
+            "1": -0.112,
+            "X": -0.043
+          }
+        },
+        {
+          "local": "FC Cartagena",
+          "visitante": "Elche CF",
+          "hora": "21:00",
+          "winamax": {
+            "1": 3.3,
+            "2": 1.94,
+            "X": 3.6
+          },
+          "pinnacle_justa": {
+            "1": 0.272,
+            "2": 0.467,
+            "X": 0.26
+          },
+          "mejor": {
+            "1": 3.62,
+            "2": 2.06,
+            "X": 3.85,
+            "mas_2.5": 1.66,
+            "menos_2.5": 2.23
+          },
+          "mediana": {
+            "1": 3.4,
+            "2": 1.97,
+            "X": 3.6,
+            "mas_2.5": 1.61,
+            "menos_2.5": 2.16
+          },
+          "valor_winamax": {
+            "1": -0.101,
+            "2": -0.093,
+            "X": -0.064
+          }
+        },
+        {
+          "local": "Extremadura",
+          "visitante": "Real Betis",
+          "hora": "21:00",
+          "winamax": {
+            "1": 7.5,
+            "2": 1.26,
+            "X": 5.8
+          },
+          "pinnacle_justa": {
+            "1": 0.122,
+            "2": 0.722,
+            "X": 0.156
+          },
+          "mejor": {
+            "1": 10.0,
+            "2": 1.33,
+            "X": 6.4,
+            "mas_2.5": 1.53,
+            "menos_2.5": 2.32
+          },
+          "mediana": {
+            "1": 8.5,
+            "2": 1.29,
+            "X": 5.5,
+            "mas_2.5": 1.53,
+            "menos_2.5": 2.32
+          },
+          "valor_winamax": {
+            "1": -0.085,
+            "2": -0.091,
+            "X": -0.093
+          }
+        }
+      ]
+    },
+    "soccer_germany_dfb_pokal": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Holstein Kiel",
+          "visitante": "1. FC Köln",
+          "hora": "18:00",
+          "winamax": {
+            "1": 3.65,
+            "2": 1.72,
+            "X": 3.8
+          },
+          "pinnacle_justa": {
+            "1": 0.221,
+            "2": 0.54,
+            "X": 0.239
+          },
+          "mejor": {
+            "1": 4.5,
+            "2": 1.85,
+            "X": 4.2,
+            "mas_2.5": 1.6,
+            "menos_2.5": 2.21
+          },
+          "mediana": {
+            "1": 3.83,
+            "2": 1.77,
+            "X": 3.8,
+            "mas_2.5": 1.58,
+            "menos_2.5": 2.21
+          },
+          "valor_winamax": {
+            "1": -0.193,
+            "2": -0.071,
+            "X": -0.093
+          }
+        },
+        {
+          "local": "VfB Stuttgart",
+          "visitante": "Dynamo Dresden",
+          "hora": "18:00",
+          "winamax": {
+            "2": 7.5,
+            "1": 1.21,
+            "X": 6.25
+          },
+          "pinnacle_justa": {
+            "2": 0.094,
+            "1": 0.768,
+            "X": 0.138
+          },
+          "mejor": {
+            "2": 11.0,
+            "1": 1.29,
+            "X": 7.2
+          },
+          "mediana": {
+            "2": 9.5,
+            "1": 1.22,
+            "X": 6.53
+          },
+          "valor_winamax": {
+            "2": -0.294,
+            "1": -0.071,
+            "X": -0.138
+          }
+        },
+        {
+          "local": "Bayern Munich",
+          "visitante": "Hertha Berlin",
+          "hora": "20:45",
+          "winamax": {
+            "2": 6.75,
+            "1": 1.22,
+            "X": 6.25
+          },
+          "pinnacle_justa": {
+            "2": 0.107,
+            "1": 0.74,
+            "X": 0.153
+          },
+          "mejor": {
+            "2": 9.4,
+            "1": 1.33,
+            "X": 7.0
+          },
+          "mediana": {
+            "2": 7.8,
+            "1": 1.29,
+            "X": 6.25
+          },
+          "valor_winamax": {
+            "2": -0.279,
+            "1": -0.097,
+            "X": -0.041
+          }
+        },
+        {
+          "local": "Borussia Monchengladbach",
+          "visitante": "SV Darmstadt 98",
+          "hora": "20:45",
+          "winamax": {
+            "1": 1.44,
+            "2": 4.9,
+            "X": 4.6
+          },
+          "pinnacle_justa": {
+            "1": 0.648,
+            "2": 0.147,
+            "X": 0.205
+          },
+          "mejor": {
+            "1": 1.52,
+            "2": 6.8,
+            "X": 5.0
+          },
+          "mediana": {
+            "1": 1.45,
+            "2": 5.8,
+            "X": 4.6
+          },
+          "valor_winamax": {
+            "1": -0.067,
+            "2": -0.279,
+            "X": -0.059
+          }
+        }
+      ]
+    },
+    "soccer_italy_coppa_italia": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Inter Milan",
+          "visitante": "Genoa",
+          "hora": "21:00",
+          "winamax": {
+            "1": 1.17,
+            "2": 9.5,
+            "X": 6.25
+          },
+          "pinnacle_justa": {
+            "1": 0.775,
+            "2": 0.076,
+            "X": 0.149
+          },
+          "mejor": {
+            "1": 1.25,
+            "2": 14.5,
+            "X": 7.0
+          },
+          "mediana": {
+            "1": 1.22,
+            "2": 11.0,
+            "X": 6.12
+          },
+          "valor_winamax": {
+            "1": -0.093,
+            "2": -0.276,
+            "X": -0.069
+          }
+        }
+      ]
+    },
+    "soccer_epl": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Coventry City",
+          "visitante": "Ipswich Town",
+          "hora": "21:00",
+          "winamax": {
+            "2": 2.7,
+            "1": 2.25,
+            "X": 3.3
+          },
+          "pinnacle_justa": {
+            "2": 0.328,
+            "1": 0.394,
+            "X": 0.278
+          },
+          "mejor": {
+            "2": 3.04,
+            "1": 2.48,
+            "X": 3.65,
+            "mas_2.5": 1.74,
+            "menos_2.5": 2.27
+          },
+          "mediana": {
+            "2": 2.9,
+            "1": 2.41,
+            "X": 3.46,
+            "mas_2.5": 1.67,
+            "menos_2.5": 2.19
+          },
+          "valor_winamax": {
+            "2": -0.115,
+            "1": -0.113,
+            "X": -0.083
+          }
+        }
+      ]
+    }
+  },
+  "extra": [
+    {
+      "local": "Inter Milan",
+      "visitante": "Genoa",
+      "mercados": {
+        "btts": [
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "No",
+            "winamax": null,
+            "mediana": 1.71,
+            "mejor": 1.71,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Yes",
+            "winamax": null,
+            "mediana": 2.04,
+            "mejor": 2.04,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "totals": [
+          {
+            "equipo": "",
+            "linea": 3.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.98,
+            "mejor": 1.98,
+            "pinnacle_justa": 0.488,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 3.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.89,
+            "mejor": 1.89,
+            "pinnacle_justa": 0.512,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.23,
+            "mejor": 2.3,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 7
+          },
+          {
+            "equipo": "",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.56,
+            "mejor": 1.6,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 7
+          }
+        ]
+      }
+    },
+    {
+      "local": "VfB Stuttgart",
+      "visitante": "Dynamo Dresden",
+      "mercados": {
+        "btts": [
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "No",
+            "winamax": null,
+            "mediana": 2.28,
+            "mejor": 2.28,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Yes",
+            "winamax": null,
+            "mediana": 1.57,
+            "mejor": 1.57,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "totals": [
+          {
+            "equipo": "",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.62,
+            "mejor": 1.73,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 6
+          },
+          {
+            "equipo": "",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.12,
+            "mejor": 2.18,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 6
+          },
+          {
+            "equipo": "",
+            "linea": 3.75,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.99,
+            "mejor": 1.99,
+            "pinnacle_justa": 0.486,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 3.75,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.88,
+            "mejor": 1.88,
+            "pinnacle_justa": 0.514,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    },
+    {
+      "local": "Bayern Munich",
+      "visitante": "Hertha Berlin",
+      "mercados": {
+        "btts": [
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "No",
+            "winamax": null,
+            "mediana": 2.28,
+            "mejor": 2.28,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Yes",
+            "winamax": null,
+            "mediana": 1.57,
+            "mejor": 1.57,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "totals": [
+          {
+            "equipo": "",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.72,
+            "mejor": 1.9,
+            "pinnacle_justa": 0.509,
+            "valor_winamax": null,
+            "casas": 7
+          },
+          {
+            "equipo": "",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.0,
+            "mejor": 2.02,
+            "pinnacle_justa": 0.491,
+            "valor_winamax": null,
+            "casas": 7
+          }
+        ]
+      }
+    }
+  ]
+}
