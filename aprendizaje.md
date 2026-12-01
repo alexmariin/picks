@@ -10,6 +10,7 @@ Este archivo es la memoria del analista. Cada día, antes de elegir picks, se le
 - Cada lección debe tener fecha y el pick que la originó, y solo se escribe si es una causa concreta y repetible, no mala suerte.
 
 ## Lecciones (las escribe el analista, la más nueva arriba)
+- 2026-12-01 · Copa con rotaciones (int-gen Inter más de 1,5, 1-0; gim-ala más de 2,5, 0-2): los dos fallos del día fueron goles del favorito en copa con el once cambiado. El Inter, sin Thuram ni Çalhanoğlu, marcó en el 33' (Pavard, de cabeza) y no volvió a hacer daño; usé el 4-0 de tres días antes, con otro once. El Alavés rotó (Mariano, Denis) y ganó 0-2 sin forzar; el rival de cuarta categoría no marcó. Lo escribí en los dos riesgos. Haré: en copa, si el favorito rota (3 o más cambios o falta su delantero o creador titular), no juego sus goles ni "más de 2,5"; como mucho "favorito gana" o "gana o empate". Los datos de un partido reciente solo valen con el mismo once.
 - 2026-11-29 · eve-liv (Más de 3,5 tarjetas, 1-1, tarjetas 2-1): solo 3 amarillas y 21 faltas en un derbi. Pitaba Michael Oliver, que deja jugar, y el Liverpool marcó en el 5' y tuvo el balón (64 %). Lo puse en el riesgo y lo jugué por la fama del derbi. Es la misma trampa que bmg-bvb con los goles. Haré: en tarjetas, primero el árbitro (sus tarjetas por partido esta temporada) y las faltas de los dos equipos; la rivalidad solo suma si el árbitro saca muchas. Con un árbitro permisivo, no hay "más tarjetas".
 - 2026-11-28 · bet-ray (Más de 2,5, 0-1): incumplí dos lecciones que ya tenía. Al Betis le faltaban sus dos creadores (Lo Celso y Ceballos) y el Rayo solo había marcado 3 goles en sus últimos 5; los dos estaban en el riesgo. Salió un partido sin ritmo y un 0-1 con un gol tras un error. Haré: las bajas de creadores cuentan igual que las de delanteros (lección del 24/11), y la regla de los últimos 3 partidos de los dos (25/11) se mira antes de publicar, no después. Si no se cumple, no hay "más de 2,5".
 - 2026-11-28 · ang-rcl (Angers menos de 1,5, 2-5): el equipo flojo marcó 2. Al Lens le faltaban dos defensas (Nawrocki y Aguilar) y venía de jugar el miércoles; lo puse en el riesgo. El partido se rompió y hubo 7 goles. Goles por equipo va 10 de 14 y pierde dinero (-5 %). Haré: "menos goles del equipo flojo" solo si la defensa del favorito está completa; con 2 o más defensas fuera, no se publica. Y con cuota ESTIMADA, nunca en "la segura".
@@ -35,17 +36,17 @@ Este archivo es la memoria del analista. Cada día, antes de elegir picks, se le
 
 ## Números
 <!-- STATS -->
-_Actualizado con 111 picks cerrados (de 2026-11-12 a 2026-11-29)._
+_Actualizado con 116 picks cerrados (de 2026-11-12 a 2026-12-01)._
 
-**Total:** 78 de 111 (70% real frente a 67% que dije).
+**Total:** 81 de 116 (70% real frente a 67% que dije).
 
 ### Por mercado
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
-| Goles totales | 40 | 28 | 70% | 67% | +1.19 u (+3%) |
+| Goles totales | 42 | 29 | 69% | 67% | +0.72 u (+2%) |
 | 1X2 | 20 | 17 | 85% | 67% | +4.01 u (+20%) |
-| Goles por equipo | 15 | 11 | 73% | 69% | -0.27 u (-2%) |
-| Doble oportunidad | 11 | 9 | 82% | 74% | +0.65 u (+6%) |
+| Goles por equipo | 17 | 12 | 71% | 68% | -0.96 u (-6%) |
+| Doble oportunidad | 12 | 10 | 83% | 73% | +1.05 u (+9%) |
 | Córners | 8 | 6 | 75% | 64% | +0.44 u (+5%) |
 | Ambos marcan | 8 | 4 | 50% | 60% | -1.35 u (-17%) |
 | Handicap | 6 | 3 | 50% | 66% | -1.52 u (-25%) |
@@ -56,41 +57,44 @@ _Actualizado con 111 picks cerrados (de 2026-11-12 a 2026-11-29)._
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
 | < 1,30 | 21 | 15 | 71% | 75% | -2.22 u (-11%) |
-| 1,30 – 1,49 | 52 | 37 | 71% | 68% | -1.05 u (-2%) |
-| 1,50 – 1,79 | 35 | 23 | 66% | 62% | +0.97 u (+3%) |
+| 1,30 – 1,49 | 55 | 39 | 71% | 68% | -1.34 u (-2%) |
+| 1,50 – 1,79 | 37 | 24 | 65% | 62% | +0.50 u (+1%) |
 | ≥ 1,80 | 3 | 3 | 100% | 56% | +2.45 u (+82%) |
 
 ### Calibración: por probabilidad que dije
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
 | < 60 % | 8 | 6 | 75% | 57% | +2.28 u (+29%) |
-| 60 – 69 % | 64 | 46 | 72% | 65% | +3.24 u (+5%) |
+| 60 – 69 % | 69 | 49 | 71% | 64% | +2.48 u (+4%) |
 | 70 – 79 % | 35 | 22 | 63% | 72% | -6.26 u (-18%) |
 | ≥ 80 % | 4 | 4 | 100% | 83% | +0.89 u (+22%) |
 
 ### Por competición
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
-| Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
 | Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
+| Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
 | Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
 | Nations League B | 13 | 10 | 77% | 67% | +1.70 u (+13%) |
 | LaLiga | 10 | 7 | 70% | 64% | -0.29 u (-3%) |
 | Serie A | 10 | 9 | 90% | 66% | +2.28 u (+23%) |
 | Bundesliga | 8 | 3 | 38% | 66% | -3.77 u (-47%) |
-| Premier League | 6 | 3 | 50% | 66% | -1.79 u (-30%) |
+| Premier League | 7 | 4 | 57% | 66% | -1.39 u (-20%) |
 | Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
 | Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
+| Copa del Rey | 2 | 1 | 50% | 60% | -0.47 u (-24%) |
+| DFB-Pokal | 1 | 1 | 100% | 66% | +0.31 u (+31%) |
+| Coppa Italia | 1 | 0 | 0% | 65% | -1.00 u (-100%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
 |---|---|---|---|
-| dobles | 10 | 19 | -10.69 u |
-| equilibrada | 4 | 9 | +2.75 u |
+| dobles | 10 | 20 | -11.69 u |
+| equilibrada | 4 | 10 | +1.75 u |
 | otras | 2 | 3 | +1.01 u |
 | segura | 4 | 9 | -4.16 u |
-| sonadora | 0 | 12 | -12.00 u |
+| sonadora | 0 | 13 | -13.00 u |
 | sonadora de dobles | 0 | 9 | -9.00 u |
 <!-- /STATS -->

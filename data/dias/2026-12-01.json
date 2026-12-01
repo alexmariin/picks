@@ -16,7 +16,9 @@
       "prob": 0.65,
       "motivo": "Hace tres días el Inter ganó 4-0 al mismo Genoa en San Siro (Lautaro, Thuram x2 y Sucic). El Genoa ha perdido sus 13 últimas visitas al Inter en Serie A. Pinnacle: Inter gana al 77 % y el partido sale a unos 3 goles. Eso da al Inter unos 2,2 goles esperados: 2 o más en un 66 %. Favorito LOCAL: cumple la lección del 26/11.",
       "riesgo": "Chivu rotará: descansa Thuram y faltan Çalhanoğlu. Juegan Lautaro y Pio Esposito. Si el Inter marca pronto y baja el ritmo, se puede quedar en 1-0. Cuota ESTIMADA: por la lección del 26/11, no paso del 65 %.",
-      "alternativa": "Más de 2,5 goles en el partido (60 %, mediana del mercado aprox. 1,60)"
+      "alternativa": "Más de 2,5 goles en el partido (60 %, mediana del mercado aprox. 1,60)",
+      "resultado": "fallo",
+      "marcador": "1-0"
     },
     {
       "id": "cov-ips",
@@ -30,7 +32,9 @@
       "prob": 0.66,
       "motivo": "Pinnacle: Coventry gana al 39 % y empate al 28 %, un 67 % en total. El Coventry ha ganado 3 de sus 4 últimos partidos de liga en casa. El Ipswich lleva 6 jornadas sin ganar y ha encajado 15 goles en sus 6 partidos fuera.",
       "riesgo": "Al Coventry le faltan 5 jugadores, entre ellos sus delanteros Awoniyi y Wright, y viene de perder 3-0 en Leeds. Por la lección del 22/11 (3 o más bajas), no juego su victoria seca: solo gana o empate. El Ipswich ha ganado los 5 últimos duelos entre ellos.",
-      "alternativa": "Más de 2,5 goles (57 %, mediana 1,67)"
+      "alternativa": "Más de 2,5 goles (57 %, mediana 1,67)",
+      "resultado": "acierto",
+      "marcador": "2-0"
     },
     {
       "id": "vfb-sgd",
@@ -44,7 +48,9 @@
       "prob": 0.66,
       "motivo": "Pinnacle: Stuttgart gana al 77 % y el partido sale a más de 3,5 goles al 50 %. Eso da al Stuttgart unos 2,6 goles esperados. Al Dresde, de 2. Bundesliga, le faltan 5 profesionales, entre ellos el central Spalt. El Stuttgart solo tiene una baja. Favorito LOCAL.",
       "riesgo": "El Stuttgart marca poco ahora: 1-0, 0-0, 0-2, 0-2 y 2-2 en sus últimos 5. Por eso digo 66 % y no el 72 % del mercado. Cuota ESTIMADA. No juego 'más de 2,5': sus últimos 3 partidos no cumplen la regla del 25/11.",
-      "alternativa": "Stuttgart gana (77 %, Winamax 1,21, valor -0,07)"
+      "alternativa": "Stuttgart gana (77 %, Winamax 1,21, valor -0,07)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "ext-bet",
@@ -58,7 +64,9 @@
       "prob": 0.61,
       "motivo": "Partido de Copa ante un equipo de categoría inferior en su campo. Los dos marcaron mucho en la ronda anterior: el Betis ganó 2-3 en Navalcarnero y el Extremadura, 2-4 en la prórroga en Don Benito. Pinnacle: Betis gana al 72 % (a 90 minutos). La mediana del mercado (1,53) da un 62 % sin margen.",
       "riesgo": "El Betis rotará mucho y ya le faltaban Lo Celso y Ceballos (lección del 28/11). No he podido comprobar los 3 últimos partidos de liga del Extremadura (regla del 25/11): por eso no va en dobles. Si el Betis gana 0-2 y se relaja, falla.",
-      "alternativa": "Betis gana (72 %, Winamax 1,26, valor -0,09)"
+      "alternativa": "Betis gana (72 %, Winamax 1,26, valor -0,09)",
+      "resultado": "acierto",
+      "marcador": "1-3"
     },
     {
       "id": "gim-ala",
@@ -72,7 +80,9 @@
       "prob": 0.6,
       "motivo": "El Alavés ganó 1-6 en Anaitasuna en la primera ronda y busca su cuarta victoria seguida. La Gimnástica, de cuarta categoría, ganó 3-1 al Ourense. Pinnacle: Alavés gana al 70 % a 90 minutos. Mediana del mercado 1,60.",
       "riesgo": "Sin prob justa de Pinnacle para los goles: es el más flojo del día y solo va en la soñadora. El Alavés rotará y puede ganar 0-1 o 0-2 sin pasar apuros.",
-      "alternativa": "Alavés gana (70 %, Winamax 1,31, valor -0,08)"
+      "alternativa": "Alavés gana (70 %, Winamax 1,31, valor -0,08)",
+      "resultado": "fallo",
+      "marcador": "0-2"
     }
   ],
   "combinadas": [
