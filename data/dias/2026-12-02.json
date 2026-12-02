@@ -16,7 +16,9 @@
       "prob": 0.7,
       "motivo": "Pinnacle: Leverkusen gana al 50,5 % y empate al 22 %, un 72 % en total. En liga ya le ganó 2-0 al Leipzig en septiembre. Al Leipzig le faltan Seiwald (sancionado), Ouedraogo y Guiu. Juega en casa.",
       "riesgo": "Al Leverkusen le faltan Andrich y Terrier, y juega con el portero suplente (Blaswich). Bajo 2 puntos a Pinnacle por la calibración (la franja del 70-79 % acierta menos de lo que digo). Cuota ESTIMADA y justo en 1,30: si Winamax da menos de 1,28, no la juegues.",
-      "alternativa": "Leverkusen gana (50 %, Winamax 1,84, valor -0,07)"
+      "alternativa": "Leverkusen gana (50 %, Winamax 1,84, valor -0,07)",
+      "resultado": "acierto",
+      "marcador": "3-3"
     },
     {
       "id": "liv-sun",
@@ -30,7 +32,10 @@
       "prob": 0.65,
       "motivo": "El Liverpool saca 6,9 córners de media en sus 10 últimos partidos en casa. El Sunderland, 18º y con 6 bajas (Xhaka, Ballard, Meunier sancionado, Brobbey, Diarra y Le Fée), se encerrará: es el caso de la lección del 21/11 (contra un rival de abajo que se encierra, córners del favorito). Pinnacle: más de 9 córners (con devolución en 9) al 64 %, más de 8,5 a un 68 % aprox.",
       "riesgo": "Al Liverpool le faltan Gakpo, Ekitike, Gravenberch y el lateral Bradley. Por la lección del 29/11 (nfo-che: sin el lateral de centros, menos córners) bajo 3 puntos. Si el Liverpool marca pronto y baja el ritmo, se queda corto. Cuota ESTIMADA. No juego sus goles: le faltan 2 delanteros (lección del 24/11).",
-      "alternativa": "Liverpool gana (74 %, Winamax 1,22, valor -0,10)"
+      "alternativa": "Liverpool gana (74 %, Winamax 1,22, valor -0,10)",
+      "resultado": "acierto",
+      "marcador": "2-1",
+      "dato": "Córners 10-2"
     },
     {
       "id": "mci-lee",
@@ -44,7 +49,9 @@
       "prob": 0.67,
       "motivo": "El City lleva 4 partidos seguidos encajando: 3-1 en Nottingham, 1-1 con el Fulham, 2-2 con el Nápoles y 2-2 en el Emirates. El Leeds llega con 3 victorias seguidas y marcando en todas: 1-0 al Tottenham, 4-1 en Stamford Bridge y 3-0 en Coventry. Calvert-Lewin y Okafor llevan 10 goles de liga entre los dos. Pinnacle: City gana al 56 %, partido de unos 3 goles; eso da al Leeds alrededor de 1,1 goles esperados.",
       "riesgo": "Al Leeds le falta Bogle (sancionado), su lateral derecho. El City, en casa, puede dominar y no dejar contras. Cuota ESTIMADA. Es 'más de 0,5' del equipo que no es favorito, no el 'más de 1,5' de la lección del 26/11.",
-      "alternativa": "Ambos marcan (57 %, cuota estimada 1,65): flojo, ambos marcan va 4 de 8"
+      "alternativa": "Ambos marcan (57 %, cuota estimada 1,65): flojo, ambos marcan va 4 de 8",
+      "resultado": "fallo",
+      "marcador": "2-0"
     },
     {
       "id": "che-cry",
@@ -58,7 +65,10 @@
       "prob": 0.62,
       "motivo": "El Palace es colista, a 4 puntos de la salvación, y suele defender con 5 atrás. El Chelsea tendrá el balón (Pinnacle: gana al 59 %). Pinnacle: más de 9 córners (con devolución en 9) al 63 %, más de 8,5 a un 67 % aprox.",
       "riesgo": "Al Chelsea le faltan Reece James y Hato, sus dos laterales, además de João Pedro. Es lo mismo que pasó en nfo-che (lección del 29/11): bajo 5 puntos. Por eso no va en dobles. Cuota ESTIMADA.",
-      "alternativa": "Más de 2,5 goles (60 %, mediana del mercado 1,50)"
+      "alternativa": "Más de 2,5 goles (60 %, mediana del mercado 1,50)",
+      "resultado": "acierto",
+      "marcador": "2-1",
+      "dato": "Córners 12-1"
     },
     {
       "id": "avl-eve",
@@ -72,7 +82,9 @@
       "prob": 0.66,
       "motivo": "Pinnacle: Villa gana al 50 % y pierde al 24,5 %; sin contar el empate, un 67 %. El Villa lleva 8 jornadas de liga sin perder. Al Everton le falta su central Tarkowski (sancionado). Si hay empate, te devuelven el dinero: el Villa viene de 4 empates seguidos.",
       "riesgo": "El Villa no gana en 5 partidos y le faltan Onana y Ruggeri. El Everton ganó 0-1 en Villa Park en enero y ha ganado 3 de sus 5 últimos. Empate no válido va 0 de 2 (con 2 nulos): no va en dobles. Cuota ESTIMADA.",
-      "alternativa": "Villa o empate (74 %, cuota estimada 1,25)"
+      "alternativa": "Villa o empate (74 %, cuota estimada 1,25)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "new-mun",
@@ -86,7 +98,9 @@
       "prob": 0.66,
       "motivo": "Pinnacle: Newcastle gana al 40 % y empate al 25,5 %, un 65,5 % en total. El United es 19º, aún no ha ganado con Pochettino y ha encajado 16 goles en sus 5 últimos (dos 0-4 seguidos, con el Liverpool y el Brentford). Le faltan Maguire (sancionado), Sesko, Rashford, Baleba y Ugarte. El Newcastle ganó 1-0 en Brighton el sábado y ha ganado sus 4 últimos partidos en casa contra el United.",
       "riesgo": "El Newcastle solo ha ganado 1 de sus 6 partidos de liga en casa y no ha dejado la portería a cero en ninguno. Le faltan Joelinton y Jaouen. Cuota ESTIMADA.",
-      "alternativa": "Más de 8,5 córners (66 %, Pinnacle: más de 9,5 al 58 %; cuota estimada 1,38)"
+      "alternativa": "Más de 8,5 córners (66 %, Pinnacle: más de 9,5 al 58 %; cuota estimada 1,38)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     }
   ],
   "combinadas": [
@@ -94,23 +108,50 @@
       "id": "segura",
       "nombre": "La segura",
       "descripcion": "Doble oportunidad del Leverkusen, córners en Anfield y doble oportunidad del Newcastle: tres partidos y dos tipos de mercado. Cuota aproximada 2,62.",
-      "picks": ["lev-rbl", "liv-sun", "new-mun"]
+      "picks": [
+        "lev-rbl",
+        "liv-sun",
+        "new-mun"
+      ]
     },
     {
       "id": "equilibrada",
       "nombre": "La equilibrada",
       "descripcion": "Gol del Leeds en el Etihad, córners en Stamford Bridge y Villa sin empate: tres mercados distintos. Cuota aproximada 2,92.",
-      "picks": ["mci-lee", "che-cry", "avl-eve"]
+      "picks": [
+        "mci-lee",
+        "che-cry",
+        "avl-eve"
+      ]
     },
     {
       "id": "sonadora",
       "nombre": "La soñadora",
       "descripcion": "Un pick de cada partido bueno del día. Cuota aproximada 7,6. Es un capricho: cantidad mínima.",
-      "picks": ["lev-rbl", "liv-sun", "mci-lee", "che-cry", "avl-eve", "new-mun"]
+      "picks": [
+        "lev-rbl",
+        "liv-sun",
+        "mci-lee",
+        "che-cry",
+        "avl-eve",
+        "new-mun"
+      ]
     }
   ],
   "dobles": [
-    {"id": "d1", "picks": ["lev-rbl", "mci-lee"]},
-    {"id": "d2", "picks": ["new-mun", "liv-sun"]}
+    {
+      "id": "d1",
+      "picks": [
+        "lev-rbl",
+        "mci-lee"
+      ]
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "new-mun",
+        "liv-sun"
+      ]
+    }
   ]
 }
