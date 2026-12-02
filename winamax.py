@@ -8,11 +8,12 @@ Uso (desde la raíz del repo):
     python3 winamax.py mercados <id>                -> lista de todos los mercados de ese partido (solo títulos)
     python3 winamax.py mercados <id> <texto> [...]  -> cuotas de los mercados cuyo título contiene ese texto
         ej.: python3 winamax.py mercados 68932056 "remates a puerta" "tiros a puerta por" goleador tarjetas córneres
-    python3 winamax.py volcar                       -> guarda los mercados clave (remates, remates a puerta, goleador,
-        tarjeta de jugador, tiros por equipo, córners, tarjetas) de los partidos grandes de hoy
+    python3 winamax.py volcar [hoy|manana|AAAA-MM-DD] -> guarda los mercados clave (remates, remates a puerta, goleador,
+        tarjeta de jugador, tiros por equipo, córners, tarjetas) de los partidos grandes de ese día (hoy por defecto).
+        El PC del usuario lo ejecuta a las 22:30 con 'manana': el archivo del día está listo antes de la rutina de las 9:00.
 Lo que imprimas con <texto> se guarda en data/cuotas/AAAA-MM-DD-winamax.json (para medir después).
 OJO: la red de la rutina en la nube NO llega a winamax.es. Allí, lee data/cuotas/AAAA-MM-DD-winamax.json,
-que sube el PC del usuario por la mañana con `volcar` (formato: partidos -> mercados -> [[opción, cuota], ...]).
+que sube el PC del usuario la noche anterior con `volcar manana`; las cuotas son de esa noche y pueden haberse movido (formato: partidos -> mercados -> [[opción, cuota], ...]).
 
 Pide como mucho una página cada 2 segundos y solo los partidos que vayas a analizar.
 En mercados de jugador la cuota es de un solo lado (no hay "no lo hace"), así que no hay probabilidad justa:
@@ -171,16 +172,51 @@ def clave(titulo):
     return t in CLAVE or t.startswith("Número de tiros") or t.startswith("Número total córneres ")
 
 
-def volcar(maximo=25):
-    """Para el PC del usuario: guarda los mercados clave de los partidos grandes de hoy en data/cuotas/AAAA-MM-DD-winamax.json."""
-    st = estado("/sports/1")
+PRIORIDAD = ("champions league", "europa league", "conference league", "premier league", "laliga", "la liga",
+             "serie a", "bundesliga", "ligue 1", "copa del rey", "copa de italia", "fa cup", "copa de la liga",
+             "copa de alemania", "copa de francia", "eredivisie", "primeira", "liga portugal", "jupiler",
+             "super lig", "süper lig", "premiership", "nations league", "clasificación", "mundial", "eurocopa",
+             "hypermotion", "segunda")
+
+
+def prioritaria(torneo):
+    t = torneo.lower()
+    return "afc" not in t and any(x in t for x in PRIORIDAD)
+
+
+def dia_objetivo(texto):
+    """'hoy' (por defecto), 'manana'/'mañana' o una fecha AAAA-MM-DD."""
     hoy = datetime.now(MADRID).date()
+    t = (texto or "hoy").strip().lower()
+    if t == "hoy":
+        return hoy
+    if t in ("manana", "mañana"):
+        return hoy + timedelta(days=1)
+    try:
+        return datetime.strptime(t, "%Y-%m-%d").date()
+    except ValueError:
+        sys.exit(f"Fecha no válida: {texto}. Usa hoy, manana o AAAA-MM-DD.")
+
+
+def volcar(dia=None, maximo=25):
+    """Para el PC del usuario: guarda los mercados clave de los partidos grandes de ese día (hoy por defecto)
+    en data/cuotas/AAAA-MM-DD-winamax.json. De noche se usa con 'manana', para que la rutina de las 9:00 lo tenga."""
+    st = estado("/sports/1")
+    hoy = dia or datetime.now(MADRID).date()
     ahora = datetime.now(MADRID).timestamp()
+    torneo_de = lambda m: st.get("tournaments", {}).get(str(m.get("tournamentId")), {}).get("tournamentName", "")
+    # Solo partidos de 12:00 a 23:59 (hora de España): los de madrugada son de América y no se analizan.
     lista = [m for m in st.get("matches", {}).values()
              if m.get("sportId") == 1 and m.get("competitor2Name") and m.get("matchStart", 0) > ahora
-             and hora(m["matchStart"]).date() == hoy and (m.get("moreBets") or 0) >= 150]
-    lista = sorted(lista, key=lambda m: -(m.get("moreBets") or 0))[:maximo]
-    datos = {"fecha": hoy.isoformat(), "generado": datetime.now(MADRID).strftime("%H:%M"), "partidos": {}}
+             and hora(m["matchStart"]).date() == hoy and hora(m["matchStart"]).hour >= 12
+             and (m.get("moreBets") or 0) >= 90
+             and (prioritaria(torneo_de(m)) or (m.get("moreBets") or 0) >= 150)]
+    if not lista:
+        print(f"Winamax no tiene todavía partidos del {hoy:%d/%m} en su portada de fútbol. No se guarda nada.")
+        return
+    # Primero las competiciones que analiza la rutina; dentro de cada grupo, las que tienen más mercados.
+    lista = sorted(lista, key=lambda m: (not prioritaria(torneo_de(m)), -(m.get("moreBets") or 0)))[:maximo]
+    datos = {"fecha": hoy.isoformat(), "generado": datetime.now(MADRID).strftime("%Y-%m-%d %H:%M"), "partidos": {}}
     for m in sorted(lista, key=lambda m: m["matchStart"]):
         try:
             sm = estado(f"/match/{m['matchId']}")
@@ -198,6 +234,9 @@ def volcar(maximo=25):
                     eq = {1: m.get("competitor1Name"), 2: m.get("competitor2Name")}.get(out.get("team"))
                     p["mercados"].setdefault(b["betTitle"].strip(), []).append(
                         [out.get("label", "").strip() + (f" ({eq})" if eq else ""), cuota])
+        if not p["mercados"]:
+            print(f"{p['hora']} {p['partido']} · {torneo} · sin mercados de jugador, córners ni tarjetas todavía")
+            continue
         datos["partidos"][str(m["matchId"])] = p
         print(f"{p['hora']} {p['partido']} · {torneo} · {len(p['mercados'])} mercados guardados")
     archivo = BASE / "data" / "cuotas" / f"{hoy.isoformat()}-winamax.json"
@@ -211,7 +250,7 @@ def main():
         sys.exit(__doc__)
     try:
         if sys.argv[1] == "volcar":
-            volcar()
+            volcar(dia_objetivo(sys.argv[2] if len(sys.argv) > 2 else "hoy"))
         elif sys.argv[1] == "partidos":
             partidos(" ".join(sys.argv[2:]))
         else:
