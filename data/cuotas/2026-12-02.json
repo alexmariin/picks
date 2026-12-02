@@ -1,0 +1,1403 @@
+{
+  "fecha": "2026-12-02",
+  "ligas": {
+    "soccer_spain_copa_del_rey": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "AD Ceuta FC",
+          "visitante": "Cádiz CF",
+          "hora": "18:30",
+          "winamax": {
+            "2": 2.5,
+            "X": 3.35,
+            "1": 2.5
+          },
+          "pinnacle_justa": {
+            "2": 0.346,
+            "X": 0.285,
+            "1": 0.369,
+            "menos_2.5": 0.474,
+            "mas_2.5": 0.526
+          },
+          "mejor": {
+            "2": 2.8,
+            "X": 3.6,
+            "1": 2.64,
+            "menos_2.5": 2.03,
+            "mas_2.5": 1.83
+          },
+          "mediana": {
+            "2": 2.62,
+            "X": 3.32,
+            "1": 2.56,
+            "menos_2.5": 1.95,
+            "mas_2.5": 1.79
+          },
+          "valor_winamax": {
+            "2": -0.135,
+            "X": -0.046,
+            "1": -0.077
+          }
+        },
+        {
+          "local": "Club Portugalete",
+          "visitante": "Deportivo La Coruña",
+          "hora": "19:00",
+          "winamax": {
+            "2": 1.45,
+            "X": 4.4,
+            "1": 5.5
+          },
+          "pinnacle_justa": {
+            "2": 0.624,
+            "X": 0.21,
+            "1": 0.166
+          },
+          "mejor": {
+            "2": 1.51,
+            "X": 4.6,
+            "1": 7.1,
+            "menos_2.5": 2.14,
+            "mas_2.5": 1.71
+          },
+          "mediana": {
+            "2": 1.44,
+            "X": 4.38,
+            "1": 6.5,
+            "menos_2.5": 2.1,
+            "mas_2.5": 1.62
+          },
+          "valor_winamax": {
+            "2": -0.095,
+            "X": -0.077,
+            "1": -0.085
+          }
+        },
+        {
+          "local": "UE Sant Andreu",
+          "visitante": "SD Eibar",
+          "hora": "19:00",
+          "winamax": {
+            "2": 2.0,
+            "X": 3.55,
+            "1": 3.05
+          },
+          "pinnacle_justa": {
+            "2": 0.452,
+            "X": 0.263,
+            "1": 0.285
+          },
+          "mejor": {
+            "2": 2.24,
+            "X": 3.6,
+            "1": 3.45,
+            "menos_2.5": 2.05,
+            "mas_2.5": 1.78
+          },
+          "mediana": {
+            "2": 2.1,
+            "X": 3.5,
+            "1": 3.25,
+            "menos_2.5": 2.0,
+            "mas_2.5": 1.71
+          },
+          "valor_winamax": {
+            "2": -0.096,
+            "X": -0.065,
+            "1": -0.132
+          }
+        },
+        {
+          "local": "Almería",
+          "visitante": "Granada CF",
+          "hora": "20:00",
+          "winamax": {
+            "2": 3.45,
+            "1": 1.96,
+            "X": 3.4
+          },
+          "pinnacle_justa": {
+            "2": 0.261,
+            "1": 0.468,
+            "X": 0.27,
+            "menos_2.5": 0.486,
+            "mas_2.5": 0.514
+          },
+          "mejor": {
+            "2": 3.8,
+            "1": 2.04,
+            "X": 3.65,
+            "menos_2.5": 1.98,
+            "mas_2.5": 1.87
+          },
+          "mediana": {
+            "2": 3.6,
+            "1": 2.0,
+            "X": 3.4,
+            "menos_2.5": 1.97,
+            "mas_2.5": 1.72
+          },
+          "valor_winamax": {
+            "2": -0.098,
+            "1": -0.082,
+            "X": -0.081
+          }
+        },
+        {
+          "local": "Cultural Leonesa",
+          "visitante": "CD Castellón",
+          "hora": "20:00",
+          "winamax": {
+            "2": 1.84,
+            "X": 3.5,
+            "1": 3.7
+          },
+          "pinnacle_justa": {},
+          "mejor": {
+            "2": 1.99,
+            "X": 3.65,
+            "1": 4.2,
+            "menos_2.5": 1.87,
+            "mas_2.5": 1.83
+          },
+          "mediana": {
+            "2": 1.83,
+            "X": 3.55,
+            "1": 4.1,
+            "menos_2.5": 1.85,
+            "mas_2.5": 1.83
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "CD Eldense",
+          "visitante": "Tenerife",
+          "hora": "20:00",
+          "winamax": {
+            "2": 3.1,
+            "X": 3.05,
+            "1": 2.2
+          },
+          "pinnacle_justa": {
+            "2": 0.294,
+            "X": 0.315,
+            "1": 0.391
+          },
+          "mejor": {
+            "2": 3.45,
+            "X": 3.2,
+            "1": 2.45,
+            "menos_2.5": 1.61,
+            "mas_2.5": 2.38
+          },
+          "mediana": {
+            "2": 3.22,
+            "X": 3.05,
+            "1": 2.32,
+            "menos_2.5": 1.6,
+            "mas_2.5": 2.17
+          },
+          "valor_winamax": {
+            "2": -0.089,
+            "X": -0.038,
+            "1": -0.14
+          }
+        },
+        {
+          "local": "CD Mirandés",
+          "visitante": "Leganés",
+          "hora": "20:00",
+          "winamax": {
+            "1": 2.5,
+            "2": 2.5,
+            "X": 3.3
+          },
+          "pinnacle_justa": {
+            "1": 0.36,
+            "2": 0.347,
+            "X": 0.293,
+            "menos_2.5": 0.484,
+            "mas_2.5": 0.516
+          },
+          "mejor": {
+            "1": 2.71,
+            "2": 2.74,
+            "X": 3.45,
+            "menos_2.5": 1.96,
+            "mas_2.5": 1.85
+          },
+          "mediana": {
+            "1": 2.6,
+            "2": 2.5,
+            "X": 3.25,
+            "menos_2.5": 1.93,
+            "mas_2.5": 1.76
+          },
+          "valor_winamax": {
+            "1": -0.099,
+            "2": -0.133,
+            "X": -0.034
+          }
+        },
+        {
+          "local": "Cultural Leonesa",
+          "visitante": "Castellonense",
+          "hora": "20:00",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.264,
+            "1": 0.236,
+            "2": 0.501,
+            "menos_2.5": 0.496,
+            "mas_2.5": 0.504
+          },
+          "mejor": {
+            "X": 3.64,
+            "1": 4.17,
+            "2": 1.91,
+            "menos_2.5": 1.92,
+            "mas_2.5": 1.89
+          },
+          "mediana": {
+            "X": 3.45,
+            "1": 3.91,
+            "2": 1.85,
+            "menos_2.5": 1.91,
+            "mas_2.5": 1.88
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Sabadell FC",
+          "visitante": "Sporting Gijón",
+          "hora": "20:00",
+          "winamax": {
+            "1": 2.1,
+            "X": 3.15,
+            "2": 3.3
+          },
+          "pinnacle_justa": {
+            "1": 0.421,
+            "X": 0.3,
+            "2": 0.279
+          },
+          "mejor": {
+            "1": 2.3,
+            "X": 3.25,
+            "2": 3.5,
+            "menos_2.5": 1.7,
+            "mas_2.5": 2.17
+          },
+          "mediana": {
+            "1": 2.2,
+            "X": 3.15,
+            "2": 3.3,
+            "menos_2.5": 1.65,
+            "mas_2.5": 2.1
+          },
+          "valor_winamax": {
+            "1": -0.116,
+            "X": -0.056,
+            "2": -0.078
+          }
+        },
+        {
+          "local": "Zamora CF",
+          "visitante": "Valladolid",
+          "hora": "20:00",
+          "winamax": {
+            "X": 3.4,
+            "2": 2.05,
+            "1": 3.15
+          },
+          "pinnacle_justa": {
+            "X": 0.258,
+            "2": 0.443,
+            "1": 0.299,
+            "menos_2.5": 0.503,
+            "mas_2.5": 0.497
+          },
+          "mejor": {
+            "X": 3.65,
+            "2": 2.18,
+            "1": 3.5,
+            "menos_2.5": 1.9,
+            "mas_2.5": 1.91
+          },
+          "mediana": {
+            "X": 3.4,
+            "2": 2.06,
+            "1": 3.35,
+            "menos_2.5": 1.82,
+            "mas_2.5": 1.85
+          },
+          "valor_winamax": {
+            "X": -0.123,
+            "2": -0.092,
+            "1": -0.058
+          }
+        },
+        {
+          "local": "Arosa",
+          "visitante": "Celta Vigo",
+          "hora": "21:00",
+          "winamax": {
+            "2": 1.2,
+            "X": 6.5,
+            "1": 8.5
+          },
+          "pinnacle_justa": {
+            "2": 0.761,
+            "X": 0.142,
+            "1": 0.097
+          },
+          "mejor": {
+            "2": 1.26,
+            "X": 7.0,
+            "1": 13.0
+          },
+          "mediana": {
+            "2": 1.21,
+            "X": 6.43,
+            "1": 10.25
+          },
+          "valor_winamax": {
+            "2": -0.087,
+            "X": -0.074,
+            "1": -0.177
+          }
+        },
+        {
+          "local": "Rayo Majadahonda",
+          "visitante": "Mallorca",
+          "hora": "21:00",
+          "winamax": {
+            "2": 1.72,
+            "1": 4.0,
+            "X": 3.75
+          },
+          "pinnacle_justa": {
+            "2": 0.521,
+            "1": 0.221,
+            "X": 0.258,
+            "menos_2.5": 0.512,
+            "mas_2.5": 0.488
+          },
+          "mejor": {
+            "2": 1.84,
+            "1": 4.8,
+            "X": 3.9,
+            "menos_2.5": 1.88,
+            "mas_2.5": 1.94
+          },
+          "mediana": {
+            "2": 1.75,
+            "1": 4.5,
+            "X": 3.65,
+            "menos_2.5": 1.82,
+            "mas_2.5": 1.85
+          },
+          "valor_winamax": {
+            "2": -0.104,
+            "1": -0.116,
+            "X": -0.032
+          }
+        },
+        {
+          "local": "Sestao River Club",
+          "visitante": "Villarreal",
+          "hora": "21:00",
+          "winamax": {
+            "1": 7.75,
+            "X": 6.25,
+            "2": 1.24
+          },
+          "pinnacle_justa": {
+            "1": 0.107,
+            "X": 0.14,
+            "2": 0.753
+          },
+          "mejor": {
+            "1": 12.0,
+            "X": 6.8,
+            "2": 1.28
+          },
+          "mediana": {
+            "1": 10.0,
+            "X": 6.22,
+            "2": 1.22
+          },
+          "valor_winamax": {
+            "1": -0.172,
+            "X": -0.126,
+            "2": -0.066
+          }
+        }
+      ]
+    },
+    "soccer_germany_dfb_pokal": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "1. FC Kaiserslautern",
+          "visitante": "SC Freiburg",
+          "hora": "18:00",
+          "winamax": {
+            "2": 1.68,
+            "X": 3.7,
+            "1": 4.0
+          },
+          "pinnacle_justa": {
+            "2": 0.544,
+            "X": 0.249,
+            "1": 0.208
+          },
+          "mejor": {
+            "2": 1.81,
+            "X": 4.1,
+            "1": 4.75,
+            "menos_2.5": 2.2,
+            "mas_2.5": 1.7
+          },
+          "mediana": {
+            "2": 1.69,
+            "X": 3.74,
+            "1": 4.4,
+            "menos_2.5": 2.19,
+            "mas_2.5": 1.61
+          },
+          "valor_winamax": {
+            "2": -0.087,
+            "X": -0.08,
+            "1": -0.169
+          }
+        },
+        {
+          "local": "Bayer Leverkusen",
+          "visitante": "RB Leipzig",
+          "hora": "18:00",
+          "winamax": {
+            "2": 3.1,
+            "X": 4.0,
+            "1": 1.84
+          },
+          "pinnacle_justa": {
+            "2": 0.276,
+            "X": 0.219,
+            "1": 0.505
+          },
+          "mejor": {
+            "2": 3.65,
+            "X": 4.43,
+            "1": 1.98
+          },
+          "mediana": {
+            "2": 3.25,
+            "X": 4.1,
+            "1": 1.88
+          },
+          "valor_winamax": {
+            "2": -0.146,
+            "X": -0.124,
+            "1": -0.07
+          }
+        },
+        {
+          "local": "VfL Bochum",
+          "visitante": "Augsburg",
+          "hora": "20:45",
+          "winamax": {
+            "X": 3.6,
+            "1": 2.85,
+            "2": 2.0
+          },
+          "pinnacle_justa": {
+            "X": 0.248,
+            "1": 0.297,
+            "2": 0.455
+          },
+          "mejor": {
+            "X": 4.1,
+            "1": 3.32,
+            "2": 2.18
+          },
+          "mediana": {
+            "X": 3.67,
+            "1": 3.1,
+            "2": 2.05
+          },
+          "valor_winamax": {
+            "X": -0.106,
+            "1": -0.153,
+            "2": -0.091
+          }
+        },
+        {
+          "local": "Eintracht Frankfurt",
+          "visitante": "Borussia Dortmund",
+          "hora": "20:45",
+          "winamax": {
+            "2": 1.9,
+            "X": 3.85,
+            "1": 3.0
+          },
+          "pinnacle_justa": {
+            "2": 0.475,
+            "X": 0.237,
+            "1": 0.288
+          },
+          "mejor": {
+            "2": 2.1,
+            "X": 4.2,
+            "1": 3.44
+          },
+          "mediana": {
+            "2": 1.96,
+            "X": 3.9,
+            "1": 3.17
+          },
+          "valor_winamax": {
+            "2": -0.098,
+            "X": -0.086,
+            "1": -0.137
+          }
+        }
+      ]
+    },
+    "soccer_italy_coppa_italia": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Como",
+          "visitante": "Cremonese",
+          "hora": "21:00",
+          "winamax": {
+            "X": 7.0,
+            "2": 11.0,
+            "1": 1.13
+          },
+          "pinnacle_justa": {
+            "X": 0.124,
+            "2": 0.075,
+            "1": 0.801
+          },
+          "mejor": {
+            "X": 8.4,
+            "2": 15.0,
+            "1": 1.22
+          },
+          "mediana": {
+            "X": 7.0,
+            "2": 12.0,
+            "1": 1.17
+          },
+          "valor_winamax": {
+            "X": -0.13,
+            "2": -0.178,
+            "1": -0.095
+          }
+        }
+      ]
+    },
+    "soccer_epl": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Chelsea",
+          "visitante": "Crystal Palace",
+          "hora": "20:30",
+          "winamax": {
+            "X": 4.35,
+            "1": 1.5,
+            "2": 4.75
+          },
+          "pinnacle_justa": {
+            "X": 0.218,
+            "1": 0.591,
+            "2": 0.191
+          },
+          "mejor": {
+            "X": 4.8,
+            "1": 1.66,
+            "2": 5.6,
+            "menos_2.5": 2.62,
+            "mas_2.5": 1.51
+          },
+          "mediana": {
+            "X": 4.41,
+            "1": 1.58,
+            "2": 5.08,
+            "menos_2.5": 2.6,
+            "mas_2.5": 1.5
+          },
+          "valor_winamax": {
+            "X": -0.053,
+            "1": -0.114,
+            "2": -0.09
+          }
+        },
+        {
+          "local": "Hull City",
+          "visitante": "Nottingham Forest",
+          "hora": "20:30",
+          "winamax": {
+            "1": 3.6,
+            "2": 1.84,
+            "X": 3.4
+          },
+          "pinnacle_justa": {
+            "1": 0.24,
+            "2": 0.489,
+            "X": 0.272,
+            "menos_2.5": 0.528,
+            "mas_2.5": 0.472
+          },
+          "mejor": {
+            "1": 4.1,
+            "2": 2.05,
+            "X": 3.7,
+            "menos_2.5": 1.91,
+            "mas_2.5": 2.08
+          },
+          "mediana": {
+            "1": 3.87,
+            "2": 1.97,
+            "X": 3.5,
+            "menos_2.5": 1.85,
+            "mas_2.5": 1.96
+          },
+          "valor_winamax": {
+            "1": -0.138,
+            "2": -0.101,
+            "X": -0.076
+          }
+        },
+        {
+          "local": "Manchester City",
+          "visitante": "Leeds United",
+          "hora": "20:30",
+          "winamax": {
+            "X": 4.25,
+            "2": 4.5,
+            "1": 1.55
+          },
+          "pinnacle_justa": {
+            "X": 0.233,
+            "2": 0.202,
+            "1": 0.565
+          },
+          "mejor": {
+            "X": 4.37,
+            "2": 5.3,
+            "1": 1.74,
+            "menos_2.5": 2.42,
+            "mas_2.5": 1.7
+          },
+          "mediana": {
+            "X": 4.14,
+            "2": 4.8,
+            "1": 1.67,
+            "menos_2.5": 2.29,
+            "mas_2.5": 1.62
+          },
+          "valor_winamax": {
+            "X": -0.01,
+            "2": -0.092,
+            "1": -0.124
+          }
+        },
+        {
+          "local": "Liverpool",
+          "visitante": "Sunderland",
+          "hora": "20:30",
+          "winamax": {
+            "2": 9.0,
+            "X": 5.75,
+            "1": 1.22
+          },
+          "pinnacle_justa": {
+            "2": 0.098,
+            "X": 0.167,
+            "1": 0.736
+          },
+          "mejor": {
+            "2": 11.5,
+            "X": 6.2,
+            "1": 1.33,
+            "menos_2.5": 2.5,
+            "mas_2.5": 1.59
+          },
+          "mediana": {
+            "2": 9.73,
+            "X": 5.75,
+            "1": 1.29,
+            "menos_2.5": 2.38,
+            "mas_2.5": 1.56
+          },
+          "valor_winamax": {
+            "2": -0.122,
+            "X": -0.041,
+            "1": -0.102
+          }
+        },
+        {
+          "local": "Brentford",
+          "visitante": "Arsenal",
+          "hora": "21:15",
+          "winamax": {
+            "1": 3.55,
+            "2": 1.82,
+            "X": 3.5
+          },
+          "pinnacle_justa": {
+            "1": 0.25,
+            "2": 0.487,
+            "X": 0.263
+          },
+          "mejor": {
+            "1": 4.0,
+            "2": 2.02,
+            "X": 3.8,
+            "menos_2.5": 2.07,
+            "mas_2.5": 1.88
+          },
+          "mediana": {
+            "1": 3.8,
+            "2": 1.95,
+            "X": 3.61,
+            "menos_2.5": 2.02,
+            "mas_2.5": 1.79
+          },
+          "valor_winamax": {
+            "1": -0.113,
+            "2": -0.113,
+            "X": -0.08
+          }
+        },
+        {
+          "local": "Aston Villa",
+          "visitante": "Everton",
+          "hora": "21:15",
+          "winamax": {
+            "1": 1.86,
+            "X": 3.5,
+            "2": 3.4
+          },
+          "pinnacle_justa": {
+            "1": 0.497,
+            "X": 0.259,
+            "2": 0.245
+          },
+          "mejor": {
+            "1": 2.02,
+            "X": 3.85,
+            "2": 4.0,
+            "menos_2.5": 2.12,
+            "mas_2.5": 1.86
+          },
+          "mediana": {
+            "1": 1.94,
+            "X": 3.65,
+            "2": 3.8,
+            "menos_2.5": 2.05,
+            "mas_2.5": 1.76
+          },
+          "valor_winamax": {
+            "1": -0.076,
+            "X": -0.094,
+            "2": -0.169
+          }
+        },
+        {
+          "local": "Bournemouth",
+          "visitante": "Brighton and Hove Albion",
+          "hora": "21:15",
+          "winamax": {
+            "1": 2.05,
+            "X": 3.4,
+            "2": 3.0
+          },
+          "pinnacle_justa": {
+            "1": 0.447,
+            "X": 0.268,
+            "2": 0.286
+          },
+          "mejor": {
+            "1": 2.24,
+            "X": 3.85,
+            "2": 3.45,
+            "menos_2.5": 2.24,
+            "mas_2.5": 1.76
+          },
+          "mediana": {
+            "1": 2.15,
+            "X": 3.55,
+            "2": 3.25,
+            "menos_2.5": 2.17,
+            "mas_2.5": 1.68
+          },
+          "valor_winamax": {
+            "1": -0.085,
+            "X": -0.09,
+            "2": -0.143
+          }
+        },
+        {
+          "local": "Newcastle United",
+          "visitante": "Manchester United",
+          "hora": "21:15",
+          "winamax": {
+            "X": 3.7,
+            "1": 2.2,
+            "2": 2.5
+          },
+          "pinnacle_justa": {
+            "X": 0.255,
+            "1": 0.399,
+            "2": 0.345
+          },
+          "mejor": {
+            "X": 3.95,
+            "1": 2.5,
+            "2": 2.84,
+            "menos_2.5": 2.75,
+            "mas_2.5": 1.48
+          },
+          "mediana": {
+            "X": 3.75,
+            "1": 2.41,
+            "2": 2.7,
+            "menos_2.5": 2.68,
+            "mas_2.5": 1.48
+          },
+          "valor_winamax": {
+            "X": -0.055,
+            "1": -0.121,
+            "2": -0.137
+          }
+        }
+      ]
+    },
+    "soccer_england_efl_cup": {
+      "pedido": "09:13",
+      "partidos": []
+    }
+  },
+  "extra": [
+    {
+      "local": "Liverpool",
+      "visitante": "Sunderland",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Liverpool",
+            "linea": 6.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.83,
+            "mejor": 1.83,
+            "pinnacle_justa": 0.515,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Liverpool",
+            "linea": 6.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.94,
+            "mejor": 1.94,
+            "pinnacle_justa": 0.485,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Sunderland",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.13,
+            "mejor": 2.13,
+            "pinnacle_justa": 0.438,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Sunderland",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.66,
+            "mejor": 1.66,
+            "pinnacle_justa": 0.562,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.46,
+            "mejor": 1.46,
+            "pinnacle_justa": 0.643,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.63,
+            "mejor": 2.63,
+            "pinnacle_justa": 0.357,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.65,
+            "mejor": 1.65,
+            "pinnacle_justa": 0.573,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.21,
+            "mejor": 2.21,
+            "pinnacle_justa": 0.427,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.85,
+            "mejor": 1.85,
+            "pinnacle_justa": 0.517,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.98,
+            "mejor": 1.98,
+            "pinnacle_justa": 0.483,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.07,
+            "mejor": 2.07,
+            "pinnacle_justa": 0.458,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.75,
+            "mejor": 1.75,
+            "pinnacle_justa": 0.542,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.39,
+            "mejor": 2.39,
+            "pinnacle_justa": 0.393,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.55,
+            "mejor": 1.55,
+            "pinnacle_justa": 0.607,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    },
+    {
+      "local": "Chelsea",
+      "visitante": "Crystal Palace",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Chelsea",
+            "linea": 6.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.94,
+            "mejor": 1.94,
+            "pinnacle_justa": 0.484,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Chelsea",
+            "linea": 6.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.82,
+            "mejor": 1.82,
+            "pinnacle_justa": 0.516,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Crystal Palace",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.99,
+            "mejor": 1.99,
+            "pinnacle_justa": 0.472,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Crystal Palace",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.78,
+            "mejor": 1.78,
+            "pinnacle_justa": 0.528,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.49,
+            "mejor": 1.49,
+            "pinnacle_justa": 0.631,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.55,
+            "mejor": 2.55,
+            "pinnacle_justa": 0.369,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.67,
+            "mejor": 1.69,
+            "pinnacle_justa": 0.561,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.12,
+            "mejor": 2.16,
+            "pinnacle_justa": 0.439,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.89,
+            "mejor": 1.89,
+            "pinnacle_justa": 0.507,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.94,
+            "mejor": 1.94,
+            "pinnacle_justa": 0.493,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.08,
+            "mejor": 2.11,
+            "pinnacle_justa": 0.449,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.71,
+            "mejor": 1.72,
+            "pinnacle_justa": 0.551,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.44,
+            "mejor": 2.44,
+            "pinnacle_justa": 0.385,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.53,
+            "mejor": 1.53,
+            "pinnacle_justa": 0.615,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.59,
+            "mejor": 2.59,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.44,
+            "mejor": 1.44,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    },
+    {
+      "local": "Newcastle United",
+      "visitante": "Manchester United",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Manchester United",
+            "linea": 4.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.81,
+            "mejor": 1.81,
+            "pinnacle_justa": 0.517,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Manchester United",
+            "linea": 4.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.94,
+            "mejor": 1.94,
+            "pinnacle_justa": 0.483,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Newcastle United",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.99,
+            "mejor": 1.99,
+            "pinnacle_justa": 0.471,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Newcastle United",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.77,
+            "mejor": 1.77,
+            "pinnacle_justa": 0.529,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.61,
+            "mejor": 1.61,
+            "pinnacle_justa": 0.585,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.22,
+            "mejor": 2.27,
+            "pinnacle_justa": 0.415,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.78,
+            "mejor": 1.78,
+            "pinnacle_justa": 0.534,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.04,
+            "mejor": 2.04,
+            "pinnacle_justa": 0.466,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.99,
+            "mejor": 2.01,
+            "pinnacle_justa": 0.475,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.79,
+            "mejor": 1.82,
+            "pinnacle_justa": 0.525,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.27,
+            "mejor": 2.27,
+            "pinnacle_justa": 0.416,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.62,
+            "mejor": 1.62,
+            "pinnacle_justa": 0.584,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.5,
+            "mejor": 2.51,
+            "pinnacle_justa": 0.374,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.49,
+            "mejor": 1.5,
+            "pinnacle_justa": 0.626,
+            "valor_winamax": null,
+            "casas": 2
+          }
+        ]
+      }
+    }
+  ]
+}

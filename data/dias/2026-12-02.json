@@ -1,0 +1,116 @@
+{
+  "fecha": "2026-12-02",
+  "titulo": "Miércoles 2 de diciembre · Premier League y DFB-Pokal",
+  "generado": "2026-12-02 09:55",
+  "nota": "Cuotas de The Odds API (09:20). Winamax solo da el 1X2 y hoy cobra mucho margen en todos los partidos (valor entre -0,01 y -0,18), así que no hay ningún 1X2 de Winamax en los picks. De dónde sale cada cuota: todas son ESTIMADAS. Las de doble oportunidad y empate no válido salen de la prob justa de Pinnacle (cuota = 1 / (prob x 1,06)); los córners, de la prob justa de Pinnacle de córners (Liverpool y Chelsea) con la fórmula 1 / (mi prob x 1,10); el 'Leeds marca', de mi estimación. No hay archivo de cuotas de Winamax de jugadores. Dejo fuera: la Copa del Rey (13 partidos, casi todos a tercios o con el favorito a cuota baja, valor negativo y rotaciones: lección del 01/12), Como-Cremonese (Como a 1,13), Fráncfort-Dortmund (al Dortmund le faltan 5), Kaiserslautern-Friburgo y Bochum-Augsburgo (sin datos fiables), Brentford-Arsenal y Hull-Forest (favorito visitante: lección del 14/11) y Bournemouth-Brighton (casi a tercios). Las previas de esta jornada no coinciden en algunos datos: mira los onces una hora antes.",
+  "picks": [
+    {
+      "id": "lev-rbl",
+      "hora": "18:00",
+      "competicion": "DFB-Pokal · Octavos",
+      "local": "Bayer Leverkusen",
+      "visitante": "RB Leipzig",
+      "seleccion": "Leverkusen o empate (a los 90 minutos)",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.3,
+      "prob": 0.7,
+      "motivo": "Pinnacle: Leverkusen gana al 50,5 % y empate al 22 %, un 72 % en total. En liga ya le ganó 2-0 al Leipzig en septiembre. Al Leipzig le faltan Seiwald (sancionado), Ouedraogo y Guiu. Juega en casa.",
+      "riesgo": "Al Leverkusen le faltan Andrich y Terrier, y juega con el portero suplente (Blaswich). Bajo 2 puntos a Pinnacle por la calibración (la franja del 70-79 % acierta menos de lo que digo). Cuota ESTIMADA y justo en 1,30: si Winamax da menos de 1,28, no la juegues.",
+      "alternativa": "Leverkusen gana (50 %, Winamax 1,84, valor -0,07)"
+    },
+    {
+      "id": "liv-sun",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 14",
+      "local": "Liverpool",
+      "visitante": "Sunderland",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.4,
+      "prob": 0.65,
+      "motivo": "El Liverpool saca 6,9 córners de media en sus 10 últimos partidos en casa. El Sunderland, 18º y con 6 bajas (Xhaka, Ballard, Meunier sancionado, Brobbey, Diarra y Le Fée), se encerrará: es el caso de la lección del 21/11 (contra un rival de abajo que se encierra, córners del favorito). Pinnacle: más de 9 córners (con devolución en 9) al 64 %, más de 8,5 a un 68 % aprox.",
+      "riesgo": "Al Liverpool le faltan Gakpo, Ekitike, Gravenberch y el lateral Bradley. Por la lección del 29/11 (nfo-che: sin el lateral de centros, menos córners) bajo 3 puntos. Si el Liverpool marca pronto y baja el ritmo, se queda corto. Cuota ESTIMADA. No juego sus goles: le faltan 2 delanteros (lección del 24/11).",
+      "alternativa": "Liverpool gana (74 %, Winamax 1,22, valor -0,10)"
+    },
+    {
+      "id": "mci-lee",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 14",
+      "local": "Manchester City",
+      "visitante": "Leeds",
+      "seleccion": "Leeds: marca 1 gol o más",
+      "mercado": "Goles por equipo",
+      "cuota": 1.41,
+      "prob": 0.67,
+      "motivo": "El City lleva 4 partidos seguidos encajando: 3-1 en Nottingham, 1-1 con el Fulham, 2-2 con el Nápoles y 2-2 en el Emirates. El Leeds llega con 3 victorias seguidas y marcando en todas: 1-0 al Tottenham, 4-1 en Stamford Bridge y 3-0 en Coventry. Calvert-Lewin y Okafor llevan 10 goles de liga entre los dos. Pinnacle: City gana al 56 %, partido de unos 3 goles; eso da al Leeds alrededor de 1,1 goles esperados.",
+      "riesgo": "Al Leeds le falta Bogle (sancionado), su lateral derecho. El City, en casa, puede dominar y no dejar contras. Cuota ESTIMADA. Es 'más de 0,5' del equipo que no es favorito, no el 'más de 1,5' de la lección del 26/11.",
+      "alternativa": "Ambos marcan (57 %, cuota estimada 1,65): flojo, ambos marcan va 4 de 8"
+    },
+    {
+      "id": "che-cry",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 14",
+      "local": "Chelsea",
+      "visitante": "Crystal Palace",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.47,
+      "prob": 0.62,
+      "motivo": "El Palace es colista, a 4 puntos de la salvación, y suele defender con 5 atrás. El Chelsea tendrá el balón (Pinnacle: gana al 59 %). Pinnacle: más de 9 córners (con devolución en 9) al 63 %, más de 8,5 a un 67 % aprox.",
+      "riesgo": "Al Chelsea le faltan Reece James y Hato, sus dos laterales, además de João Pedro. Es lo mismo que pasó en nfo-che (lección del 29/11): bajo 5 puntos. Por eso no va en dobles. Cuota ESTIMADA.",
+      "alternativa": "Más de 2,5 goles (60 %, mediana del mercado 1,50)"
+    },
+    {
+      "id": "avl-eve",
+      "hora": "21:15",
+      "competicion": "Premier League · Jornada 14",
+      "local": "Aston Villa",
+      "visitante": "Everton",
+      "seleccion": "Aston Villa (empate no válido)",
+      "mercado": "Empate no válido",
+      "cuota": 1.41,
+      "prob": 0.66,
+      "motivo": "Pinnacle: Villa gana al 50 % y pierde al 24,5 %; sin contar el empate, un 67 %. El Villa lleva 8 jornadas de liga sin perder. Al Everton le falta su central Tarkowski (sancionado). Si hay empate, te devuelven el dinero: el Villa viene de 4 empates seguidos.",
+      "riesgo": "El Villa no gana en 5 partidos y le faltan Onana y Ruggeri. El Everton ganó 0-1 en Villa Park en enero y ha ganado 3 de sus 5 últimos. Empate no válido va 0 de 2 (con 2 nulos): no va en dobles. Cuota ESTIMADA.",
+      "alternativa": "Villa o empate (74 %, cuota estimada 1,25)"
+    },
+    {
+      "id": "new-mun",
+      "hora": "21:15",
+      "competicion": "Premier League · Jornada 14",
+      "local": "Newcastle",
+      "visitante": "Manchester United",
+      "seleccion": "Newcastle o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.44,
+      "prob": 0.66,
+      "motivo": "Pinnacle: Newcastle gana al 40 % y empate al 25,5 %, un 65,5 % en total. El United es 19º, aún no ha ganado con Pochettino y ha encajado 16 goles en sus 5 últimos (dos 0-4 seguidos, con el Liverpool y el Brentford). Le faltan Maguire (sancionado), Sesko, Rashford, Baleba y Ugarte. El Newcastle ganó 1-0 en Brighton el sábado y ha ganado sus 4 últimos partidos en casa contra el United.",
+      "riesgo": "El Newcastle solo ha ganado 1 de sus 6 partidos de liga en casa y no ha dejado la portería a cero en ninguno. Le faltan Joelinton y Jaouen. Cuota ESTIMADA.",
+      "alternativa": "Más de 8,5 córners (66 %, Pinnacle: más de 9,5 al 58 %; cuota estimada 1,38)"
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "descripcion": "Doble oportunidad del Leverkusen, córners en Anfield y doble oportunidad del Newcastle: tres partidos y dos tipos de mercado. Cuota aproximada 2,62.",
+      "picks": ["lev-rbl", "liv-sun", "new-mun"]
+    },
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Gol del Leeds en el Etihad, córners en Stamford Bridge y Villa sin empate: tres mercados distintos. Cuota aproximada 2,92.",
+      "picks": ["mci-lee", "che-cry", "avl-eve"]
+    },
+    {
+      "id": "sonadora",
+      "nombre": "La soñadora",
+      "descripcion": "Un pick de cada partido bueno del día. Cuota aproximada 7,6. Es un capricho: cantidad mínima.",
+      "picks": ["lev-rbl", "liv-sun", "mci-lee", "che-cry", "avl-eve", "new-mun"]
+    }
+  ],
+  "dobles": [
+    {"id": "d1", "picks": ["lev-rbl", "mci-lee"]},
+    {"id": "d2", "picks": ["new-mun", "liv-sun"]}
+  ]
+}
