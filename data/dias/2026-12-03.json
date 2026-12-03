@@ -1,0 +1,96 @@
+{
+  "fecha": "2026-12-03",
+  "titulo": "Jueves 3 de diciembre · Copa del Rey y Coppa Italia",
+  "generado": "2026-12-03 09:45",
+  "nota": "Día corto: no hay Europa League ni Conference esta semana. Cuotas de The Odds API (09:20) y archivo de Winamax de hoy (sí lo hay, con córners, tiros, tarjetas y jugadores de Tottenham-Fulham y Juventus-Sassuolo). De dónde sale cada cuota: Juventus gana y Osasuna gana, Winamax; Valencia y Málaga empate no válido, ESTIMADAS con la prob justa de Pinnacle (cuota = 1 / (prob x 1,06)). Winamax cobra mucho margen hoy: casi todo tiene valor entre -0,05 y -0,15, también los córners y las tarjetas. Dejo fuera Tottenham-Fulham: a los Spurs les faltan cinco atacantes (Simons, Odobert, Tel, Mudryk y Savio) y Maddison es duda; Pinnacle da un 54 % a su victoria y los córners de Winamax tienen valor de -0,10 o peor. Es un partido parejo. También dejo fuera Real Ávila-Getafe (Getafe gana al 59 %: flojo), Atlético Paso-Sevilla (Sevilla a 1,21: demasiado barato) y Zaragoza-Burgos (50-50). No he encontrado las convocatorias de Copa: Valencia, Málaga, Osasuna y la Juventus rotarán. Por eso solo juego quién gana, nunca goles (lección del 01/12).",
+  "picks": [
+    {
+      "id": "jae-val",
+      "hora": "21:00",
+      "competicion": "Copa del Rey · Segunda ronda",
+      "local": "Real Jaén",
+      "visitante": "Valencia",
+      "seleccion": "Valencia gana (empate no válido, a los 90 minutos)",
+      "mercado": "Empate no válido",
+      "cuota": 1.38,
+      "prob": 0.65,
+      "motivo": "Pinnacle: Valencia gana al 52 % y empate al 24 %. Sin el empate, eso es un 68 %. El Valencia juega contra un equipo de categoría inferior, y si empata a los 90 se devuelve la apuesta.",
+      "riesgo": "Copa a partido único y campo difícil: el Valencia nunca ha ganado en Jaén. Rotará y no conozco la convocatoria. Bajo 3 puntos a Pinnacle porque el empate no válido va 1 de 3. Cuota ESTIMADA: si Winamax da menos de 1,33, no la juegues.",
+      "alternativa": "Valencia o empate (76 %, cuota estimada 1,24)"
+    },
+    {
+      "id": "cor-mal",
+      "hora": "21:00",
+      "competicion": "Copa del Rey · Segunda ronda",
+      "local": "Coria",
+      "visitante": "Málaga",
+      "seleccion": "Málaga gana (empate no válido, a los 90 minutos)",
+      "mercado": "Empate no válido",
+      "cuota": 1.47,
+      "prob": 0.62,
+      "motivo": "Pinnacle: Málaga gana al 49 % y empate al 24 %. Sin el empate, eso es un 64 %. El Coria es de categoría inferior y el empate devuelve la apuesta.",
+      "riesgo": "Copa con rotaciones y un campo pequeño. Es el pick más justo del día. Cuota ESTIMADA: si Winamax da menos de 1,40, no la juegues.",
+      "alternativa": "Málaga gana (49 %, Winamax 1,88, valor -0,08)"
+    },
+    {
+      "id": "amo-osa",
+      "hora": "21:00",
+      "competicion": "Copa del Rey · Segunda ronda",
+      "local": "Amorebieta",
+      "visitante": "Osasuna",
+      "seleccion": "Osasuna gana (a los 90 minutos)",
+      "mercado": "1X2",
+      "cuota": 1.46,
+      "prob": 0.63,
+      "motivo": "Pinnacle: Osasuna gana al 63,5 %, el más claro de los favoritos visitantes a buena cuota. Es un equipo de Primera contra uno de categoría inferior.",
+      "riesgo": "Winamax cobra margen: valor -0,08, así que no va en los dobles. Osasuna rotará. Si el Amorebieta aguanta el 0-0, a los 90 no gana nadie.",
+      "alternativa": "Osasuna (empate no válido) (80 %, cuota estimada 1,17)"
+    },
+    {
+      "id": "juv-sas",
+      "hora": "21:00",
+      "competicion": "Coppa Italia · Octavos",
+      "local": "Juventus",
+      "visitante": "Sassuolo",
+      "seleccion": "Juventus gana (a los 90 minutos)",
+      "mercado": "1X2",
+      "cuota": 1.25,
+      "prob": 0.72,
+      "motivo": "Pinnacle: Juventus gana al 73 %. Juega en casa. Winamax espera unos 18 tiros de la Juventus y unos 8 del Sassuolo. Viene de perder 3-0 en Como y querrá reaccionar.",
+      "riesgo": "Cuota de 1,25: solo sirve de apoyo en la soñadora. Spalletti hará muchas rotaciones (Ekhator, Boga y Rugani apuntan a titulares) y el Sassuolo también. Por eso no juego goles ni córners (lección del 01/12).",
+      "alternativa": "Más de 7,5 córners (Winamax 1,23, sin datos de Pinnacle)"
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Los tres favoritos de Primera fuera de casa en Copa: Valencia y Málaga sin empate y Osasuna gana. Cuota aproximada 2,96. Todo es Copa: un día de sorpresas la tumba. Es mejor ir con poco dinero.",
+      "picks": [
+        "jae-val",
+        "cor-mal",
+        "amo-osa"
+      ]
+    },
+    {
+      "id": "sonadora",
+      "nombre": "La soñadora",
+      "descripcion": "Un pick de cada partido bueno del día. Cuota aproximada 3,7. Es un capricho: cantidad mínima.",
+      "picks": [
+        "jae-val",
+        "cor-mal",
+        "amo-osa",
+        "juv-sas"
+      ]
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "jae-val",
+        "cor-mal"
+      ]
+    }
+  ]
+}

@@ -73,20 +73,20 @@ _Actualizado con 122 picks cerrados (de 2026-11-12 a 2026-12-02)._
 ### Por competición
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
-| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
+| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
 | Nations League B | 13 | 10 | 77% | 67% | +1.70 u (+13%) |
 | Premier League | 12 | 8 | 67% | 66% | -0.67 u (-6%) |
-| LaLiga | 10 | 7 | 70% | 64% | -0.29 u (-3%) |
 | Serie A | 10 | 9 | 90% | 66% | +2.28 u (+23%) |
+| LaLiga | 10 | 7 | 70% | 64% | -0.29 u (-3%) |
 | Bundesliga | 8 | 3 | 38% | 66% | -3.77 u (-47%) |
-| Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
 | Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
+| Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
-| Copa del Rey | 2 | 1 | 50% | 60% | -0.47 u (-24%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
+| Copa del Rey | 2 | 1 | 50% | 60% | -0.47 u (-24%) |
 | Coppa Italia | 1 | 0 | 0% | 65% | -1.00 u (-100%) |
 
 ### Combinadas (1 u a cada una)
