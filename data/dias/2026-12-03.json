@@ -92,5 +92,63 @@
         "cor-mal"
       ]
     }
+  ],
+  "sonadoras": [
+    {
+      "id": "remates",
+      "nombre": "La soñadora de remates",
+      "descripcion": "Dos selecciones por partido: la clásica y una de remates a puerta. En la Copa del Rey Winamax no ofrece remates, así que esos tres partidos van solo con la clásica. Cuota aproximada 6,4. Es un capricho: cantidad mínima. Las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax; si no te deja juntarlas, quita la de remates de ese partido.",
+      "selecciones": [
+        {"ref": "jae-val", "tipo": "clasica"},
+        {"ref": "cor-mal", "tipo": "clasica"},
+        {"ref": "amo-osa", "tipo": "clasica"},
+        {"ref": "juv-sas", "tipo": "clasica"},
+        {
+          "id": "juv-sas-rp",
+          "tipo": "remates",
+          "hora": "21:00",
+          "competicion": "Coppa Italia · Octavos",
+          "local": "Juventus",
+          "visitante": "Sassuolo",
+          "seleccion": "Juventus: más de 4,5 remates a puerta",
+          "mercado": "Remates a puerta (equipo)",
+          "cuota": 1.13,
+          "prob": 0.8,
+          "motivo": "Winamax espera unos 18 tiros de la Juventus y le da más de 15,5 a 1,22. Con un 30-35 % de tiros a puerta, que es lo normal en un grande en casa, salen 5-6. El Sassuolo defiende bajo y deja chutar. Es de equipo: no depende de quién salga de titular.",
+          "riesgo": "Rotaciones de Copa en los dos equipos. Si la Juve marca pronto y baja el ritmo, se puede quedar en 4.",
+          "alternativa": "Más de 5,5 remates a puerta (~65 %, Winamax 1,34) o, si es titular, Zhegrova 1 o más a puerta (Winamax 1,12)"
+        },
+        {
+          "id": "tot-ful",
+          "tipo": "clasica",
+          "hora": "21:00",
+          "competicion": "Premier League",
+          "local": "Tottenham",
+          "visitante": "Fulham",
+          "seleccion": "Tottenham o empate (doble oportunidad)",
+          "mercado": "Doble oportunidad",
+          "cuota": 1.25,
+          "prob": 0.74,
+          "motivo": "Pinnacle da un 54 % al Tottenham esta mañana; sumando el empate (en un partido así, un 22-24 %), la doble oportunidad pasa del 75 %. En casa, el Tottenham saca más córners (Winamax 1,43 a que gane los córners) y más tiros (1,14).",
+          "riesgo": "Al Tottenham le faltan cinco atacantes y Maddison es duda. El Fulham es un rival de su nivel. Cuota ESTIMADA: la doble oportunidad no está en el archivo de Winamax.",
+          "alternativa": "Más de 1,5 goles (~72 %)"
+        },
+        {
+          "id": "tot-ful-rp",
+          "tipo": "remates",
+          "hora": "21:00",
+          "competicion": "Premier League",
+          "local": "Tottenham",
+          "visitante": "Fulham",
+          "seleccion": "Tottenham: más de 3,5 remates a puerta",
+          "mercado": "Remates a puerta (equipo)",
+          "cuota": 1.22,
+          "prob": 0.72,
+          "motivo": "Winamax espera unos 14 tiros del Tottenham (más de 13,5 a 1,32). Con un tercio a puerta salen 4-5. Solanke y Marmoush son los que más chutan: Winamax les da 2 o más tiros a 1,16 y 1,13.",
+          "riesgo": "Con tantas bajas arriba, el Tottenham puede crear poco. Si se adelanta, puede encerrarse.",
+          "alternativa": "Total del partido: más de 6,5 remates a puerta (~72 %, Winamax 1,22)"
+        }
+      ]
+    }
   ]
 }
