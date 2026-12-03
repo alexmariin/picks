@@ -23,7 +23,7 @@ Este archivo es la memoria del analista. Cada día, antes de elegir picks, se le
   Lo anterior: en los dos ya sabía las bajas y jugué igual. La Juve sin Yildiz, Thuram, Locatelli ni Kalulu fue lenta: 0-0 al descanso, 59 % de posesión y pocas llegadas; luego marcó 4 en 18 minutos y bajó el ritmo. Solo 7 córners (5-2). El Marsella sin Emerson, Cornelius y con Højbjerg tocado ganaba 2-0 y encajó 3 (el Le Mans remató más y tuvo más xG). Haré: si al favorito le faltan 3 o más titulares (en ataque para córners; en defensa para su victoria), no juego "más córners" ni su victoria seca, sea cual sea la cuota (desde el 27/11). Como mucho, "gana o empate" o nada. Y un pick con valor negativo en la casa no entra en ninguna combinada. Va con la lección del hándicap (bay-koe).
 - 2026-11-21 · bmg-bvb (Más de 2,5, 0-1): lo elegí porque "el derbi suele tener goles", pero el Gladbach era colista, con 4 puntos y sin ganar en casa. Un colista que apenas marca no aporta su parte al "más". Haré: nunca juego goles por la fama de un partido; miro los goles reales de los dos esta temporada. Si uno de los dos casi no marca, "menos de 3,5" o el favorito gana, no "más de 2,5". (sge-tsg 1-0 fue mala suerte: dos penaltis fallados).
 - 2026-11-21 · Empate no válido: 0 de 3 en un día (ray-val 0-1 fallo; avl-sun 0-0 y sch-vfb 0-0, nulos). Los tres eran favoritos del 66-70 % sin margen contra equipos de la zona baja. El Sunderland se encerró con un bloque bajo (Villa: 73 % de posesión, 17 remates y 0 goles) y el Villa llegaba con 4 partidos sin ganar. Haré: no juego al favorito (ni sin empate) contra un rival de abajo que se encierra si el favorito viene sin ganar; ahí prefiero córners del favorito. Y si el favorito también está en la zona baja (Rayo), no hay pick de ganador. Aún hay pocos picks: es una pista. (2026-11-22 · hul-bri 2-0: mala suerte, el Brighton tuvo más xG, el portero del Hull hizo 7 paradas y los goles llegaron en el 90+2 y 90+5 tras una roja al Brighton. Empate no válido va 0 de 3 con 2 nulos: vigilar.)
-- 2026-11-20/12-02 · Mercados nuevos: córners ya va 8 de 10 y +13 % (el 02/12, liv-sun 12 córners y che-cry 13: el favorito local que va por detrás o empatado contra un rival encerrado sigue siendo el mejor escenario). Antes: córners 6 de 8 y neto positivo (mal-ath 14 córners y dep-bar 12 acertaron: el colista o el local se encierra y saca córners igual cuando va por detrás). Tarjetas va 0 de 1 (ver eve-liv). Antes: córners 4 de 7 y neto negativo. nfo-che (más de 8,5, 3-2) solo tuvo 3 córners (1-2): el Forest marcó en el 5' y se encerró, y el Chelsea, con 65 % de posesión y sin Reece James, apenas llegó por banda. Mucho de mala suerte (3 córners es rarísimo), pero ojo: en córners "del partido", si el equipo que más saca pierde a su lateral de centros, bajo 5 puntos la probabilidad. Antes: córners 3 de 4 (liv-mun acertó con 20 córners, 15-5: el Liverpool atacó todo el partido contra 10). Antes: córners 2 de 2. ath-esp (11 córners) y mci-ful (14 córners, 8-6) acertaron aunque el favorito no ganó: al ir por detrás o empatado, sigue atacando. Pocos picks: es una pista, no una regla. Seguir con córners cuando el favorito local ataca por bandas.
+- 2026-11-20/12-03 · Mercados nuevos: el 03/12 la soñadora de remates acertó, pero justa: Juventus más de 4,5 a puerta salió con 5 (de 12 remates; el Sassuolo remató más, 14) y más de 2,5 tarjetas en tot-ful salió con 3 (una, de Leno en el 90+4). Con un favorito que marca pronto y baja el ritmo, la línea de remates a puerta del equipo va muy justa: mejor 0,5-1 por debajo de lo que espero. Córners ya va 8 de 10 y +13 % (el 02/12, liv-sun 12 córners y che-cry 13: el favorito local que va por detrás o empatado contra un rival encerrado sigue siendo el mejor escenario). Antes: córners 6 de 8 y neto positivo (mal-ath 14 córners y dep-bar 12 acertaron: el colista o el local se encierra y saca córners igual cuando va por detrás). Tarjetas va 0 de 1 (ver eve-liv). Antes: córners 4 de 7 y neto negativo. nfo-che (más de 8,5, 3-2) solo tuvo 3 córners (1-2): el Forest marcó en el 5' y se encerró, y el Chelsea, con 65 % de posesión y sin Reece James, apenas llegó por banda. Mucho de mala suerte (3 córners es rarísimo), pero ojo: en córners "del partido", si el equipo que más saca pierde a su lateral de centros, bajo 5 puntos la probabilidad. Antes: córners 3 de 4 (liv-mun acertó con 20 córners, 15-5: el Liverpool atacó todo el partido contra 10). Antes: córners 2 de 2. ath-esp (11 córners) y mci-ful (14 córners, 8-6) acertaron aunque el favorito no ganó: al ir por detrás o empatado, sigue atacando. Pocos picks: es una pista, no una regla. Seguir con córners cuando el favorito local ataca por bandas.
 - 2026-11-17 · irl-kos (Menos de 2,5, 3-0): Irlanda tenía que ganar en casa y Kosovo se conformaba con el empate. Irlanda atacó, logró dos penaltis y Kosovo acabó con 10. Lo escribí en el riesgo y lo jugué igual. Haré: si el local está obligado a ganar, no juego "menos de 2,5"; prefiero el local gana o nada. Va con la lección de cyp-mne: el "menos" pide que ninguno de los dos tenga que salir.
 - 2026-11-17 · pol-swe (Más de 2,5, 1-1): partido sin nada en juego (Suecia ya había subido) y salió flojo: 2 goles en 25 minutos y nada más. Haré: en partidos sin nada en juego no juego "más de 2,5"; como mucho "ambos marcan" o "más de 1,5", que aguantan un 1-1.
 - 2026-11-28 · rma-ala (Real Madrid gana por 2 o más, 1-2): el Madrid perdió en casa con el Alavés, que marcó en el 22'. Con este, el hándicap -1,5 va 3 de 6 y -25 %: el mercado que más pierde tras el empate no válido. Aunque el once estaba casi completo y la racha era de 10 victorias, un gol tempranero del rival lo tumba. Haré: el hándicap -1,5 queda en pausa: solo se publica con cuota de 1,70 o más, nunca en "la segura" ni en dobles.
@@ -37,28 +37,28 @@ Este archivo es la memoria del analista. Cada día, antes de elegir picks, se le
 
 ## Números
 <!-- STATS -->
-_Actualizado con 122 picks cerrados (de 2026-11-12 a 2026-12-02)._
+_Actualizado con 126 picks cerrados (de 2026-11-12 a 2026-12-03)._
 
-**Total:** 86 de 122 (70% real frente a 67% que dije).
+**Total:** 90 de 126 (71% real frente a 67% que dije).
 
 ### Por mercado
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
 | Goles totales | 42 | 29 | 69% | 67% | +0.72 u (+2%) |
-| 1X2 | 20 | 17 | 85% | 67% | +4.01 u (+20%) |
+| 1X2 | 22 | 19 | 86% | 67% | +4.72 u (+21%) |
 | Goles por equipo | 18 | 12 | 67% | 68% | -1.96 u (-11%) |
 | Doble oportunidad | 14 | 12 | 86% | 72% | +1.79 u (+13%) |
 | Córners | 10 | 8 | 80% | 64% | +1.31 u (+13%) |
 | Ambos marcan | 8 | 4 | 50% | 60% | -1.35 u (-17%) |
 | Handicap | 6 | 3 | 50% | 66% | -1.52 u (-25%) |
-| Empate no válido | 3 | 1 | 33% | 68% | -1.59 u (-53%) |
+| Empate no válido | 5 | 3 | 60% | 66% | -0.74 u (-15%) |
 | Tarjetas | 1 | 0 | 0% | 65% | -1.00 u (-100%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
-| < 1,30 | 21 | 15 | 71% | 75% | -2.22 u (-11%) |
-| 1,30 – 1,49 | 61 | 44 | 72% | 68% | -0.32 u (-1%) |
+| < 1,30 | 22 | 16 | 73% | 75% | -1.97 u (-9%) |
+| 1,30 – 1,49 | 64 | 47 | 73% | 67% | +0.99 u (+2%) |
 | 1,50 – 1,79 | 37 | 24 | 65% | 62% | +0.50 u (+1%) |
 | ≥ 1,80 | 3 | 3 | 100% | 56% | +2.45 u (+82%) |
 
@@ -66,8 +66,8 @@ _Actualizado con 122 picks cerrados (de 2026-11-12 a 2026-12-02)._
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
 | < 60 % | 8 | 6 | 75% | 57% | +2.28 u (+29%) |
-| 60 – 69 % | 74 | 53 | 72% | 65% | +3.20 u (+4%) |
-| 70 – 79 % | 36 | 23 | 64% | 72% | -5.96 u (-17%) |
+| 60 – 69 % | 77 | 56 | 73% | 64% | +4.51 u (+6%) |
+| 70 – 79 % | 37 | 24 | 65% | 72% | -5.71 u (-15%) |
 | ≥ 80 % | 4 | 4 | 100% | 83% | +0.89 u (+22%) |
 
 ### Por competición
@@ -81,21 +81,21 @@ _Actualizado con 122 picks cerrados (de 2026-11-12 a 2026-12-02)._
 | Serie A | 10 | 9 | 90% | 66% | +2.28 u (+23%) |
 | LaLiga | 10 | 7 | 70% | 64% | -0.29 u (-3%) |
 | Bundesliga | 8 | 3 | 38% | 66% | -3.77 u (-47%) |
-| Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
 | Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
+| Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
+| Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
-| Copa del Rey | 2 | 1 | 50% | 60% | -0.47 u (-24%) |
-| Coppa Italia | 1 | 0 | 0% | 65% | -1.00 u (-100%) |
+| Coppa Italia | 2 | 1 | 50% | 68% | -0.75 u (-38%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
 |---|---|---|---|
-| dobles | 11 | 21 | -11.67 u |
-| equilibrada | 4 | 11 | +0.75 u |
+| dobles | 12 | 21 | -10.65 u |
+| equilibrada | 5 | 11 | +2.71 u |
 | otras | 2 | 3 | +1.01 u |
 | segura | 5 | 9 | -2.54 u |
-| sonadora | 0 | 14 | -14.00 u |
+| sonadora | 1 | 14 | -11.30 u |
 | sonadora de dobles | 0 | 10 | -10.00 u |
 <!-- /STATS -->

@@ -16,7 +16,9 @@
       "prob": 0.65,
       "motivo": "Pinnacle: Valencia gana al 52 % y empate al 24 %. Sin el empate, eso es un 68 %. El Valencia juega contra un equipo de categoría inferior, y si empata a los 90 se devuelve la apuesta.",
       "riesgo": "Copa a partido único y campo difícil: el Valencia nunca ha ganado en Jaén. Rotará y no conozco la convocatoria. Bajo 3 puntos a Pinnacle porque el empate no válido va 1 de 3. Cuota ESTIMADA: si Winamax da menos de 1,33, no la juegues.",
-      "alternativa": "Valencia o empate (76 %, cuota estimada 1,24)"
+      "alternativa": "Valencia o empate (76 %, cuota estimada 1,24)",
+      "resultado": "acierto",
+      "marcador": "0-2"
     },
     {
       "id": "cor-mal",
@@ -30,7 +32,9 @@
       "prob": 0.62,
       "motivo": "Pinnacle: Málaga gana al 49 % y empate al 24 %. Sin el empate, eso es un 64 %. El Coria es de categoría inferior y el empate devuelve la apuesta.",
       "riesgo": "Copa con rotaciones y un campo pequeño. Es el pick más justo del día. Cuota ESTIMADA: si Winamax da menos de 1,40, no la juegues.",
-      "alternativa": "Málaga gana (49 %, Winamax 1,88, valor -0,08)"
+      "alternativa": "Málaga gana (49 %, Winamax 1,88, valor -0,08)",
+      "resultado": "acierto",
+      "marcador": "0-2"
     },
     {
       "id": "amo-osa",
@@ -44,7 +48,9 @@
       "prob": 0.63,
       "motivo": "Pinnacle: Osasuna gana al 63,5 %, el más claro de los favoritos visitantes a buena cuota. Es un equipo de Primera contra uno de categoría inferior.",
       "riesgo": "Winamax cobra margen: valor -0,08, así que no va en los dobles. Osasuna rotará. Si el Amorebieta aguanta el 0-0, a los 90 no gana nadie.",
-      "alternativa": "Osasuna (empate no válido) (80 %, cuota estimada 1,17)"
+      "alternativa": "Osasuna (empate no válido) (80 %, cuota estimada 1,17)",
+      "resultado": "acierto",
+      "marcador": "0-3"
     },
     {
       "id": "juv-sas",
@@ -58,7 +64,9 @@
       "prob": 0.72,
       "motivo": "Pinnacle: Juventus gana al 73 %. Juega en casa. Winamax espera unos 18 tiros de la Juventus y unos 8 del Sassuolo. Viene de perder 3-0 en Como y querrá reaccionar.",
       "riesgo": "Cuota de 1,25: solo sirve de apoyo en la soñadora. Spalletti hará muchas rotaciones (Ekhator, Boga y Rugani apuntan a titulares) y el Sassuolo también. Por eso no juego goles ni córners (lección del 01/12).",
-      "alternativa": "Más de 7,5 córners (Winamax 1,23, sin datos de Pinnacle)"
+      "alternativa": "Más de 7,5 córners (Winamax 1,23, sin datos de Pinnacle)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     }
   ],
   "combinadas": [
@@ -99,10 +107,22 @@
       "nombre": "La soñadora: dos por partido",
       "descripcion": "Dos selecciones por partido: la clásica y la más sólida del resto de mercados (córners, tarjetas, tiros, remates a puerta, jugadores…). En la Copa del Rey Winamax no ofrece esos mercados, así que esos tres partidos van solo con la clásica. Cuota aproximada 6,3. Es un capricho: cantidad mínima. Las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax; si no te deja juntarlas, quita la especial de ese partido.",
       "selecciones": [
-        {"ref": "jae-val", "tipo": "clasica"},
-        {"ref": "cor-mal", "tipo": "clasica"},
-        {"ref": "amo-osa", "tipo": "clasica"},
-        {"ref": "juv-sas", "tipo": "clasica"},
+        {
+          "ref": "jae-val",
+          "tipo": "clasica"
+        },
+        {
+          "ref": "cor-mal",
+          "tipo": "clasica"
+        },
+        {
+          "ref": "amo-osa",
+          "tipo": "clasica"
+        },
+        {
+          "ref": "juv-sas",
+          "tipo": "clasica"
+        },
         {
           "id": "juv-sas-es",
           "tipo": "especial",
@@ -116,7 +136,10 @@
           "prob": 0.8,
           "motivo": "He repasado todo: córners (la Juve gana los córners ~75 %, más de 8,5 en total ~70 %), tarjetas (partido de Copa sin tensión: no), tiros y jugadores (sin alineaciones aún, no me fío). Lo más sólido son sus remates a puerta: Winamax espera unos 18 tiros de la Juventus y le da más de 15,5 a 1,22. Con un 30-35 % a puerta, lo normal en un grande en casa, salen 5-6. El Sassuolo defiende bajo y deja chutar. Es de equipo: no depende de quién salga de titular.",
           "riesgo": "Rotaciones de Copa en los dos equipos. Si la Juve marca pronto y baja el ritmo, se puede quedar en 4.",
-          "alternativa": "Más de 5,5 remates a puerta (~65 %, Winamax 1,34) o, si es titular, Zhegrova 1 o más a puerta (Winamax 1,12)"
+          "alternativa": "Más de 5,5 remates a puerta (~65 %, Winamax 1,34) o, si es titular, Zhegrova 1 o más a puerta (Winamax 1,12)",
+          "resultado": "acierto",
+          "marcador": "2-1",
+          "dato": "Juventus: 5 remates a puerta"
         },
         {
           "id": "tot-ful",
@@ -131,7 +154,9 @@
           "prob": 0.74,
           "motivo": "Pinnacle da un 54 % al Tottenham esta mañana; sumando el empate (en un partido así, un 22-24 %), la doble oportunidad pasa del 75 %. En casa, el Tottenham saca más córners (Winamax 1,43 a que gane los córners) y más tiros (1,14).",
           "riesgo": "Al Tottenham le faltan cinco atacantes y Maddison es duda. El Fulham es un rival de su nivel. Cuota ESTIMADA: la doble oportunidad no está en el archivo de Winamax.",
-          "alternativa": "Más de 1,5 goles (~72 %)"
+          "alternativa": "Más de 1,5 goles (~72 %)",
+          "resultado": "acierto",
+          "marcador": "1-1"
         },
         {
           "id": "tot-ful-es",
@@ -146,7 +171,10 @@
           "prob": 0.76,
           "motivo": "He repasado todo: los remates del Tottenham pierden fuerza sin cinco atacantes, y los córners del partido están igualados. Lo más sólido son las tarjetas: derbi de Londres igualado, en la Premier se ven unas 4 por partido, y el Fulham tiene varios jugadores que ven muchas (Winamax da tarjeta a Morán a 3,25 y a Shea Charles a 3,85, de las más bajas). Más de 1,5 está a 1,02: la línea buena es más de 2,5.",
           "riesgo": "No he confirmado el árbitro: si es de los que sacan pocas, puede quedarse en 2.",
-          "alternativa": "Tottenham: más de 3,5 remates a puerta (~70 %, Winamax 1,22) o total más de 6,5 remates a puerta (~72 %, Winamax 1,22)"
+          "alternativa": "Tottenham: más de 3,5 remates a puerta (~70 %, Winamax 1,22) o total más de 6,5 remates a puerta (~72 %, Winamax 1,22)",
+          "resultado": "acierto",
+          "marcador": "1-1",
+          "dato": "Tarjetas 1-2"
         }
       ]
     }
