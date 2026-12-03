@@ -96,16 +96,16 @@
   "sonadoras": [
     {
       "id": "remates",
-      "nombre": "La soñadora de remates",
-      "descripcion": "Dos selecciones por partido: la clásica y una de remates a puerta. En la Copa del Rey Winamax no ofrece remates, así que esos tres partidos van solo con la clásica. Cuota aproximada 6,4. Es un capricho: cantidad mínima. Las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax; si no te deja juntarlas, quita la de remates de ese partido.",
+      "nombre": "La soñadora: dos por partido",
+      "descripcion": "Dos selecciones por partido: la clásica y la más sólida del resto de mercados (córners, tarjetas, tiros, remates a puerta, jugadores…). En la Copa del Rey Winamax no ofrece esos mercados, así que esos tres partidos van solo con la clásica. Cuota aproximada 6,3. Es un capricho: cantidad mínima. Las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax; si no te deja juntarlas, quita la especial de ese partido.",
       "selecciones": [
         {"ref": "jae-val", "tipo": "clasica"},
         {"ref": "cor-mal", "tipo": "clasica"},
         {"ref": "amo-osa", "tipo": "clasica"},
         {"ref": "juv-sas", "tipo": "clasica"},
         {
-          "id": "juv-sas-rp",
-          "tipo": "remates",
+          "id": "juv-sas-es",
+          "tipo": "especial",
           "hora": "21:00",
           "competicion": "Coppa Italia · Octavos",
           "local": "Juventus",
@@ -114,7 +114,7 @@
           "mercado": "Remates a puerta (equipo)",
           "cuota": 1.13,
           "prob": 0.8,
-          "motivo": "Winamax espera unos 18 tiros de la Juventus y le da más de 15,5 a 1,22. Con un 30-35 % de tiros a puerta, que es lo normal en un grande en casa, salen 5-6. El Sassuolo defiende bajo y deja chutar. Es de equipo: no depende de quién salga de titular.",
+          "motivo": "He repasado todo: córners (la Juve gana los córners ~75 %, más de 8,5 en total ~70 %), tarjetas (partido de Copa sin tensión: no), tiros y jugadores (sin alineaciones aún, no me fío). Lo más sólido son sus remates a puerta: Winamax espera unos 18 tiros de la Juventus y le da más de 15,5 a 1,22. Con un 30-35 % a puerta, lo normal en un grande en casa, salen 5-6. El Sassuolo defiende bajo y deja chutar. Es de equipo: no depende de quién salga de titular.",
           "riesgo": "Rotaciones de Copa en los dos equipos. Si la Juve marca pronto y baja el ritmo, se puede quedar en 4.",
           "alternativa": "Más de 5,5 remates a puerta (~65 %, Winamax 1,34) o, si es titular, Zhegrova 1 o más a puerta (Winamax 1,12)"
         },
@@ -134,19 +134,19 @@
           "alternativa": "Más de 1,5 goles (~72 %)"
         },
         {
-          "id": "tot-ful-rp",
-          "tipo": "remates",
+          "id": "tot-ful-es",
+          "tipo": "especial",
           "hora": "21:00",
           "competicion": "Premier League",
           "local": "Tottenham",
           "visitante": "Fulham",
-          "seleccion": "Tottenham: más de 3,5 remates a puerta",
-          "mercado": "Remates a puerta (equipo)",
-          "cuota": 1.22,
-          "prob": 0.72,
-          "motivo": "Winamax espera unos 14 tiros del Tottenham (más de 13,5 a 1,32). Con un tercio a puerta salen 4-5. Solanke y Marmoush son los que más chutan: Winamax les da 2 o más tiros a 1,16 y 1,13.",
-          "riesgo": "Con tantas bajas arriba, el Tottenham puede crear poco. Si se adelanta, puede encerrarse.",
-          "alternativa": "Total del partido: más de 6,5 remates a puerta (~72 %, Winamax 1,22)"
+          "seleccion": "Más de 2,5 tarjetas en el partido",
+          "mercado": "Tarjetas",
+          "cuota": 1.2,
+          "prob": 0.76,
+          "motivo": "He repasado todo: los remates del Tottenham pierden fuerza sin cinco atacantes, y los córners del partido están igualados. Lo más sólido son las tarjetas: derbi de Londres igualado, en la Premier se ven unas 4 por partido, y el Fulham tiene varios jugadores que ven muchas (Winamax da tarjeta a Morán a 3,25 y a Shea Charles a 3,85, de las más bajas). Más de 1,5 está a 1,02: la línea buena es más de 2,5.",
+          "riesgo": "No he confirmado el árbitro: si es de los que sacan pocas, puede quedarse en 2.",
+          "alternativa": "Tottenham: más de 3,5 remates a puerta (~70 %, Winamax 1,22) o total más de 6,5 remates a puerta (~72 %, Winamax 1,22)"
         }
       ]
     }
