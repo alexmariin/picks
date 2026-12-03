@@ -565,9 +565,12 @@ table.t tbody tr:hover { background: var(--panel-2); }
 
   // boleto (dobles, combinadas, resultados)
   const ICO_RES = { acierto: "✓", fallo: "✕", nulo: "–" };
+  // etiqueta corta de la selección especial de la soñadora, según su mercado
+  const etiquetaEspecial = m => { const s = sinTildes(m);
+    return /corner/.test(s) ? "Córners" : /tarjeta/.test(s) ? "Tarjetas" : /goleador/.test(s) ? "Goleador" : /puerta/.test(s) ? "Remates a puerta" : /remate|tiro/.test(s) ? "Remates" : "Especial"; };
   const EST_TXT = { ganada: "Ganada", perdida: "Perdida", nula: "Nula", pendiente: "Pendiente" };
   const legs = lista => `<ul class="legs">${lista.map(p => `<li class="leg ${p.resultado || ""}"><span class="leg-i" aria-hidden="true">${ICO_RES[p.resultado] || ""}</span>
-      <div class="leg-t"><b>${p.tipo ? `<span class="tipo-l ${p.tipo === "remates" ? "remates" : ""}">${p.tipo === "remates" ? "Remates" : "Clásica"}</span>` : ""}${esc(p.seleccion)}</b><span>${bandi(p.local)}${esc(p.local)} – ${bandi(p.visitante)}${esc(p.visitante)} · ${p.marcador ? `<strong>${esc(p.marcador)}</strong>` : esc(p.hora || "")}${p.dato ? " · " + esc(p.dato) : ""}</span></div>
+      <div class="leg-t"><b>${p.tipo ? `<span class="tipo-l ${p.tipo === "clasica" ? "" : "remates"}">${p.tipo === "clasica" ? "Clásica" : etiquetaEspecial(p.mercado)}</span>` : ""}${esc(p.seleccion)}</b><span>${bandi(p.local)}${esc(p.local)} – ${bandi(p.visitante)}${esc(p.visitante)} · ${p.marcador ? `<strong>${esc(p.marcador)}</strong>` : esc(p.hora || "")}${p.dato ? " · " + esc(p.dato) : ""}</span></div>
       <span class="leg-c">${cuo(p.cuota)}</span></li>`).join("")}</ul>`;
   // sin etiqueta mientras no haya ningún resultado
   const estadoVisible = (estado, lista) => estado === "pendiente" && !lista.some(p => p.resultado) ? "" : estado;
@@ -773,24 +776,25 @@ table.t tbody tr:hover { background: var(--panel-2); }
     const piernas = todas.flatMap(s => s.lista);
     const tasa = t => { const l = piernas.filter(p => (p.tipo || "clasica") === t && (p.resultado === "acierto" || p.resultado === "fallo")); const a = l.filter(p => p.resultado === "acierto").length;
       return { n: l.length, a, txt: l.length ? Math.round(a / l.length * 100) + " %" : "—" }; };
-    const tc = tasa("clasica"), tr = tasa("remates");
+    const tc = tasa("clasica"), tr = (() => { const l = piernas.filter(p => (p.tipo || "clasica") !== "clasica" && (p.resultado === "acierto" || p.resultado === "fallo")); const a = l.filter(p => p.resultado === "acierto").length;
+      return { n: l.length, a, txt: l.length ? Math.round(a / l.length * 100) + " %" : "—" }; })();
     const seguimiento = `<section class="panel"><div class="panel-h">Cómo van las soñadoras<span class="r">a 1 € cada una</span></div>
       <div class="stat-g">
         <div><span>Ganadas–perdidas</span><b>${r.gan}–${r.per}</b><small>${r.pen ? `${r.pen} pendiente${r.pen > 1 ? "s" : ""}` : "&nbsp;"}</small></div>
         <div><span>Neto a 1 €</span><b class="${signo(r.neto)}">${eurS(r.neto)}</b><small>las jugaras o no</small></div>
         <div><span>Clásicas acertadas</span><b>${tc.txt}</b><small>${tc.n ? `${tc.a} de ${tc.n}` : "sin resultados aún"}</small></div>
-        <div><span>Remates acertados</span><b class="${tr.n ? "" : ""}">${tr.txt}</b><small>${tr.n ? `${tr.a} de ${tr.n}` : "sin resultados aún"}</small></div>
+        <div><span>Especiales acertadas</span><b>${tr.txt}</b><small>${tr.n ? `${tr.a} de ${tr.n}` : "sin resultados aún"}</small></div>
       </div></section>`;
     return tiraDias(dia) + cab({
-      chip: "Nuevo · Soñadoras", titulo: "Las <em>soñadoras</em>", sub: `${fechaLarga(dia.fecha)} · dos selecciones por partido: la clásica y una de remates a puerta`,
+      chip: "Nuevo · Soñadoras", titulo: "Las <em>soñadoras</em>", sub: `${fechaLarga(dia.fecha)} · dos selecciones por partido: la clásica y la mejor del resto de mercados`,
       kpis: [kpi("Soñadoras", ss.length), kpi("Cuota", ss.length ? cuo(ss[0].cuotaPub) : "—", ss.length ? `${ss[0].lista.length} selecciones` : "", "acc"),
         kpi("Apostar", eur(imp), `${Math.round(cfg.sonadora_remates_pct * 100)} % de la banca`), kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
-    }) + (ss.length ? `<div class="boletos">${cards}</div>` : `<section class="panel vacio"><h2>Este día no hay soñadora</h2><p class="muted">Salen desde el 3 de diciembre, los días con partidos que tengan mercados de remates.</p></section>`)
+    }) + (ss.length ? `<div class="boletos">${cards}</div>` : `<section class="panel vacio"><h2>Este día no hay soñadora</h2><p class="muted">Salen desde el 3 de diciembre, los días con partidos que tengan mercados de córners, tarjetas, remates o jugadores.</p></section>`)
       + seguimiento + `<section class="panel reglas"><div class="panel-h">Cómo funciona</div><div class="panel-b"><ul>
-        <li>Por cada partido, dos selecciones: la <b>clásica</b> (quién gana, goles, empate no válido…) y una de <b>remates a puerta</b>, de un jugador que chuta mucho o del equipo entero.</li>
-        <li>Los remates salen de los mercados de jugadores y equipos de Winamax de la noche anterior. Jugadores, solo si son titulares seguros; si no, remates del equipo.</li>
-        <li>Si Winamax no da remates de un partido (pasa en la Copa del Rey), ese partido va solo con la clásica.</li>
-        <li>Las dos del mismo partido se juntan con «Crea tu apuesta». Si tu casa no deja juntarlas, quita la de remates de ese partido y corrige la cuota al guardarla.</li>
+        <li>Por cada partido, dos selecciones: la <b>clásica</b> (quién gana, goles, empate no válido…) y la <b>especial</b>: la más sólida de todo lo demás (córners, tarjetas, tiros y remates a puerta del equipo o de un jugador, tarjeta de un jugador, goleador…).</li>
+        <li>La especial sale de repasar todos los mercados de Winamax de la noche anterior con los datos de cada equipo y jugador. Jugadores, solo si son titulares seguros.</li>
+        <li>Si Winamax no da esos mercados de un partido (pasa en la Copa del Rey), ese partido va solo con la clásica.</li>
+        <li>Las dos del mismo partido se juntan con «Crea tu apuesta». Si tu casa no deja juntarlas, quita la especial de ese partido y corrige la cuota al guardarla.</li>
         <li>Es un capricho aparte del método: el ${Math.round(cfg.sonadora_remates_pct * 100)} % de la banca, redondeado a 0,50 €, y no cuenta para el tope diario.</li>
       </ul></div></section>`;
   }
