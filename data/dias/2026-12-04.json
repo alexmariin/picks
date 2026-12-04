@@ -16,7 +16,9 @@
       "prob": 0.8,
       "motivo": "El Marítimo es 15.º con 8 puntos: 4 derrotas seguidas en liga, 9 partidos sin ganar y 21 goles encajados en sus últimos 10. Le faltan dos sancionados (Romain Correia y Guzzo) y tres lesionados. El Sporting ha ganado sus últimos 9 partidos en casa contra el Marítimo.",
       "riesgo": "El Sporting tiene la Champions en Roma el martes y Fonseca hará cambios. Viene de perder 2-0 en Oporto y le falta Ioannidis. No llego al 85 % por las rotaciones.",
-      "alternativa": "Luis Suárez: 1 o más remates a puerta (78 %, Winamax 1,12)"
+      "alternativa": "Luis Suárez: 1 o más remates a puerta (78 %, Winamax 1,12)",
+      "resultado": "acierto",
+      "marcador": "3-2"
     },
     {
       "id": "ala-esp",
@@ -30,7 +32,9 @@
       "prob": 0.78,
       "motivo": "Menos de 3,5 se cumplió en 13 de 14 partidos del Espanyol y en 11 de 14 del Alavés. Con Sarabia, el Espanyol no ha encajado en 4 partidos (0-0 con Getafe y Coruña, 1-0 en Villarreal y en San Mamés). Al Alavés le faltan Garcés y Mikel Rodríguez, y Koski y Denis Suárez vienen de jugar la Copa el martes.",
       "riesgo": "El Alavés marca en casa (14 goles en 7) y llega crecido tras ganar en el Bernabéu. Un gol pronto puede abrir el partido. Cuota ESTIMADA (no está en Winamax).",
-      "alternativa": "Alavés o empate (70 %, cuota estimada 1,30)"
+      "alternativa": "Alavés o empate (70 %, cuota estimada 1,30)",
+      "resultado": "fallo",
+      "marcador": "2-2"
     },
     {
       "id": "bay-pad",
@@ -44,7 +48,10 @@
       "prob": 0.8,
       "motivo": "El Bayern es el que más llega de la Bundesliga: unos 8-9 remates a puerta por partido y 8,6 córners. El Paderborn, recién ascendido, se cierra con cinco atrás y sufre contra los de arriba: en Leverkusen recibió 10 remates a puerta y perdió 4-0. No juego su victoria ni sus córners por la lección del 22/11: le faltan Kane, Musiala, Neuer, Kimmich (sancionado) y Laimer. Este mercado es del equipo: no depende de quién marque.",
       "riesgo": "El Bayern viene de 1-1 con el Colonia y 0-0 en Hamburgo, sin Kane. Olise y Luis Díaz acaban de volver de lesión y pueden jugar menos minutos.",
-      "alternativa": "Más de 1,5 goles en el partido (85 %, cuota estimada 1,04)"
+      "alternativa": "Más de 1,5 goles en el partido (85 %, cuota estimada 1,04)",
+      "resultado": "acierto",
+      "marcador": "1-0",
+      "dato": "Bayern: 8 remates a puerta (kicker da 6)"
     },
     {
       "id": "tou-psg",
@@ -58,7 +65,9 @@
       "prob": 0.8,
       "motivo": "Los partidos del Toulouse llevan 3 goles de media (3-1 al Estrasburgo, 3-2 al Rennes) y los del PSG fuera, 3,9 (27 en 7; ambos marcan en 6 de 7). Al Toulouse le falta su capitán y central Nicolaisen. Aguanta un 1-1 o un 0-2: vale aunque el PSG rote.",
       "riesgo": "El PSG juega con el Aston Villa el martes y rotará (Vitinha y Pacho pueden descansar); le faltan Kvaratskhelia, Doué y Fabián Ruiz. Un PSG que marca pronto y controla puede dejarlo en 1-0. Cuota ESTIMADA con Pinnacle.",
-      "alternativa": "PSG gana (empate no válido) (72 %, cuota estimada 1,25)"
+      "alternativa": "PSG gana (empate no válido) (72 %, cuota estimada 1,25)",
+      "resultado": "acierto",
+      "marcador": "0-2"
     },
     {
       "id": "gal-riz",
@@ -72,7 +81,9 @@
       "prob": 0.77,
       "motivo": "Los partidos del Galatasaray llevan 3,6 goles de media (30 a favor y 17 en contra en 13; 4-3 al Amed y 0-4 en Konya) y los del Rizespor, 2,8. El Galatasaray lleva 42 partidos de liga sin perder en casa y el Rizespor llega en buena racha (3 victorias en sus 4 últimos), así que saldrá a jugar.",
       "riesgo": "Sin Osimhen ni Leão, y con rotaciones por la Champions del martes en Atenas. Hay pocos datos fiables de la liga turca. Cuota ESTIMADA (no hay datos de esta liga en la API).",
-      "alternativa": "Galatasaray gana (empate no válido) (75 %, cuota estimada 1,20)"
+      "alternativa": "Galatasaray gana (empate no válido) (75 %, cuota estimada 1,20)",
+      "resultado": "acierto",
+      "marcador": "3-2"
     },
     {
       "id": "bol-rom",
@@ -86,7 +97,9 @@
       "prob": 0.74,
       "motivo": "La Roma es 2.ª y no ha perdido en liga (10 victorias y 3 empates, 40-11). Fuera lleva 4 victorias y 2 empates. El Bolonia está bien (6 sin perder con Palladino), pero en casa solo ha ganado 1 de 6 (7-9 en goles).",
       "riesgo": "Favorito visitante (lección del 14/11): por eso no paso del 74 %. La Roma juega la Champions el martes con el Sporting y puede rotar; le faltan Pellegrini y Rensch, y Malen es duda para salir de titular. Cuota ESTIMADA con Pinnacle.",
-      "alternativa": "Más de 1,5 goles (76 %, cuota estimada 1,22)"
+      "alternativa": "Más de 1,5 goles (76 %, cuota estimada 1,22)",
+      "resultado": "fallo",
+      "marcador": "1-0"
     }
   ],
   "combinadas": [
@@ -170,7 +183,10 @@
           "prob": 0.78,
           "motivo": "He mirado córners (el Sporting saca pocos para ser grande, 4,8-5,4 por partido: el hándicap de córners no llega al 60 %), tarjetas (no hay datos ni árbitro confirmado) y jugadores. Lo más sólido es Suárez: máximo goleador de la liga el año pasado (28) y 11 goles en 11 partidos en octubre. Con Ioannidis lesionado es el único 9 sano: titular casi seguro contra el colista de la zona baja.",
           "riesgo": "No he encontrado sus remates a puerta por partido medidos. Si no es titular, mira en Winamax qué pasa con la apuesta. Rotaciones por la Champions.",
-          "alternativa": "Sporting: más de 1,5 goles (77 %)"
+          "alternativa": "Sporting: más de 1,5 goles (77 %)",
+          "resultado": "fallo",
+          "marcador": "3-2",
+          "dato": "Luis Suárez: 0 remates a puerta (5 tiros, ninguno entre palos)"
         },
         {
           "ref": "ala-esp",
@@ -189,7 +205,10 @@
           "prob": 0.75,
           "motivo": "He mirado córners (el Alavés saca unos 4 por partido: poco claro), tiros (el Espanyol de Sarabia tiene el balón, no me fío) y tarjetas. Lo más claro son las tarjetas: el Espanyol es el que más amarillas ve de LaLiga (39 en 12 jornadas, 3,25 por partido) y el que más faltas hace. Pita Hernández Hernández, de los más tarjeteros: 5,4 amarillas por partido. Sigo la lección del 29/11: primero el árbitro.",
           "riesgo": "El árbitro no estaba confirmado del todo esta mañana: si no es Hernández Hernández, mira sus números. Un partido sin nada en juego puede quedarse en 4.",
-          "alternativa": "Alavés saca más córners que el Espanyol (65 %, Winamax 1,50)"
+          "alternativa": "Alavés saca más córners que el Espanyol (65 %, Winamax 1,50)",
+          "resultado": "acierto",
+          "marcador": "2-2",
+          "dato": "Tarjetas: 7 (6 amarillas y la roja de El Hilali)"
         },
         {
           "id": "bay-pad-cl",
@@ -204,7 +223,9 @@
           "prob": 0.85,
           "motivo": "El Bayern marca 2,7 por partido y el Paderborn ha encajado 4 en Leverkusen; sus partidos tienen goles (8-1, 2-2, 0-4).",
           "riesgo": "El Bayern sin Kane ha hecho 1-1 y 0-0 en liga. Cuota ESTIMADA con Pinnacle.",
-          "alternativa": "Bayern gana (no la juego por las bajas: lección del 22/11)"
+          "alternativa": "Bayern gana (no la juego por las bajas: lección del 22/11)",
+          "resultado": "fallo",
+          "marcador": "1-0"
         },
         {
           "id": "bay-pad-es",
@@ -219,7 +240,10 @@
           "prob": 0.8,
           "motivo": "He mirado córners (el Bayern saca 8,6, pero la lección del 22/11 dice no a sus córners con tantas bajas), tarjetas (el Paderborn ve 1,2 por partido: pocas) y jugadores (Olise y Díaz vuelven de lesión: riesgo de minutos). Lo más sólido son los remates a puerta del Bayern: unos 8-9 por partido, contra un recién ascendido que se encierra y recibió 10 en Leverkusen.",
           "riesgo": "Sin Kane remata menos y viene de 0-0 en Hamburgo. Es la misma selección que el pick del día.",
-          "alternativa": "Más de 8,5 córners en el partido (72 %, Winamax 1,23)"
+          "alternativa": "Más de 8,5 córners en el partido (72 %, Winamax 1,23)",
+          "resultado": "acierto",
+          "marcador": "1-0",
+          "dato": "Bayern: 8 remates a puerta (kicker da 6)"
         },
         {
           "ref": "tou-psg",
@@ -238,7 +262,10 @@
           "prob": 0.74,
           "motivo": "He mirado córners (no hay datos recientes fiables), remates (el PSG rota y Dembélé no es titular seguro) y tarjetas. Lo más sólido son las tarjetas: pita Mathieu Vernice, de los más estrictos de la Ligue 1 (4,2 amarillas por partido esta temporada y 4,3 la pasada). El Toulouse (2,1 por partido) tendrá que correr detrás del balón del PSG.",
           "riesgo": "El PSG ve pocas (1,5 por partido). Si el PSG gana fácil y el partido se apaga, puede quedarse en 2.",
-          "alternativa": "Dembélé: 1 o más remates a puerta (70 %, solo si es titular)"
+          "alternativa": "Dembélé: 1 o más remates a puerta (70 %, solo si es titular)",
+          "resultado": "acierto",
+          "marcador": "0-2",
+          "dato": "Tarjetas 2-3 (Mayulu expulsado por doble amarilla)"
         },
         {
           "ref": "gal-riz",
@@ -257,7 +284,10 @@
           "prob": 0.7,
           "motivo": "He mirado córners totales (sus 5 últimos se quedaron cortos: no me fío del más de 8,5), tarjetas (sin árbitro ni datos de esta temporada) y jugadores (sin Osimhen el 9 es Deniz Gül, que no es fijo). Lo más sólido es que el Galatasaray saque más córners: 7,3 por partido frente a 5,0 del Rizespor, y juega en casa.",
           "riesgo": "Pocos datos fiables de la liga turca y el Galatasaray rotará. Si el empate de córners devuelve o no, míralo en Winamax (esta es «Córneres - Resultado»).",
-          "alternativa": "Barış Alper Yılmaz: 1 o más remates a puerta (65 %, Winamax 1,27)"
+          "alternativa": "Barış Alper Yılmaz: 1 o más remates a puerta (65 %, Winamax 1,27)",
+          "resultado": "acierto",
+          "marcador": "3-2",
+          "dato": "Córners 7-5"
         },
         {
           "ref": "bol-rom",
@@ -276,7 +306,10 @@
           "prob": 0.73,
           "motivo": "He mirado córners (no he encontrado datos fiables de esta temporada), remates de la Roma (19 tiros y 6,5 a puerta por partido, pero puede rotar) y jugadores (Malen es duda). Lo más sólido son las tarjetas: en la Serie A lo normal son 4 o más, hay pique por la eliminatoria de Europa League del año pasado (4-3 en la prórroga) y es un partido grande.",
           "riesgo": "La Roma ve pocas (1,6 por partido) y los números del árbitro Marcenaro no son fiables. Es la tercera especial de tarjetas: las he comparado una a una y en estos tres partidos es lo más claro.",
-          "alternativa": "Más de 7,5 córners (68 %, Winamax 1,30)"
+          "alternativa": "Más de 7,5 córners (68 %, Winamax 1,30)",
+          "resultado": "acierto",
+          "marcador": "1-0",
+          "dato": "Tarjetas: 6 a jugadores (Pobega, Balerdi, De Roon, Mancini, Malen, Soulé)"
         }
       ]
     }
