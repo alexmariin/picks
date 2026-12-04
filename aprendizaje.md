@@ -81,13 +81,13 @@ _Actualizado con 126 picks cerrados (de 2026-11-12 a 2026-12-03)._
 | Serie A | 10 | 9 | 90% | 66% | +2.28 u (+23%) |
 | LaLiga | 10 | 7 | 70% | 64% | -0.29 u (-3%) |
 | Bundesliga | 8 | 3 | 38% | 66% | -3.77 u (-47%) |
+| Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
 | Ligue 1 | 5 | 3 | 60% | 69% | -1.05 u (-21%) |
 | Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
-| Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
-| DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
 | Coppa Italia | 2 | 1 | 50% | 68% | -0.75 u (-38%) |
+| DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
