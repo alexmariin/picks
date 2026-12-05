@@ -16,7 +16,9 @@
       "prob": 0.75,
       "motivo": "El Chelsea es el que más marca en casa en la Premier (16 goles, 2,3 por partido) y lleva 4 partidos sin dejar la portería a cero (el miércoles, 2-1 al Palace en el descuento). El Liverpool es el mejor visitante (14 puntos en 6 salidas) e Isak ha marcado en sus 4 últimas visitas a Londres.",
       "riesgo": "Bajas en ataque de los dos: João Pedro y Reece James en el Chelsea; Gakpo y Ekitike en el Liverpool. Un partido grande puede salir trabado.",
-      "alternativa": "Más de 8,5 córners (65 %)"
+      "alternativa": "Más de 8,5 córners (65 %)",
+      "resultado": "acierto",
+      "marcador": "3-0"
     },
     {
       "id": "rac-dep",
@@ -30,7 +32,9 @@
       "prob": 0.74,
       "motivo": "El Racing es el más goleado de Primera: 33 goles encajados en 14 partidos (2,4 por partido). El Deportivo encajó 1-5 con el Barça en su último partido de liga y recupera a su once tipo tras rotar en la Copa; vuelve Eddahchouri y está Aubameyang.",
       "riesgo": "Derbi del norte: a veces salen partidos de muchos nervios. Al Racing le faltan Mantilla, Pablo García y casi seguro Andrés Martín. En 1X2, 50-50.",
-      "alternativa": "Más de 3,5 tarjetas (65 %)"
+      "alternativa": "Más de 3,5 tarjetas (65 %)",
+      "resultado": "acierto",
+      "marcador": "1-2"
     },
     {
       "id": "mon-com",
@@ -44,7 +48,9 @@
       "prob": 0.75,
       "motivo": "El Monza ha encajado 29 goles en 13 partidos y 9 de sus últimos 10 partidos oficiales tuvieron 3 o más goles. Marcó en 5 de sus 6 partidos en casa. El Como lleva 6 victorias en 7 de liga (la última, 3-0 a la Juventus) y ha encajado en sus 7 salidas.",
       "riesgo": "Al Como le faltan Kean y Milla, y Baturina está en duda. El Monza viene de jugar la Coppa.",
-      "alternativa": "Como o empate (80 %)"
+      "alternativa": "Como o empate (80 %)",
+      "resultado": "acierto",
+      "marcador": "2-0"
     },
     {
       "id": "lev-bmg",
@@ -58,7 +64,10 @@
       "prob": 0.68,
       "motivo": "El Gladbach es el equipo con más tarjetas de la Bundesliga y es el colista (5 puntos): va a tener que defender mucho tiempo contra el Leverkusen, que saca 8 córners por partido (2º de la liga). Los goles del partido eran casi seguros (más de 1,5 al 90 %), demasiado fácil.",
       "riesgo": "Pita Tobias Stieler, que saca unas 3,1-3,5 amarillas por partido (normal, no alto). Si el Leverkusen marca pronto y baja el ritmo, habrá menos faltas. Cuota estimada.",
-      "alternativa": "Leverkusen: más de 5,5 córners (65 %)"
+      "alternativa": "Leverkusen: más de 5,5 córners (65 %)",
+      "resultado": "fallo",
+      "marcador": "3-1",
+      "dato": "Tarjetas 1-1"
     },
     {
       "id": "scf-tsg",
@@ -72,7 +81,9 @@
       "prob": 0.76,
       "motivo": "El Friburgo es 3º (23 puntos, 23-12 en goles) con 4 victorias en sus últimos 5. Solo le falta Muslija. El Hoffenheim es 15º, perdió sus 2 últimos (el último, 0-4 en casa con el Augsburg) y llega con 7 bajas: Kabak y Rots sancionados, más Hajdari, Hranac, Gendrey, Burger y De Cat.",
       "riesgo": "En los 6 últimos Friburgo-Hoffenheim en Friburgo marcaron los dos. La Bundesliga es la liga que peor nos va (4 de 9).",
-      "alternativa": "Friburgo: más de 3,5 remates a puerta (72 %)"
+      "alternativa": "Friburgo: más de 3,5 remates a puerta (72 %)",
+      "resultado": "acierto",
+      "marcador": "1-1"
     },
     {
       "id": "uni-hsv",
@@ -86,7 +97,9 @@
       "prob": 0.7,
       "motivo": "Los dos son de los peores ataques de la liga: el Union lleva 9 goles en 11 partidos (colista con 7 puntos) y el Hamburgo, 10. El Union estrena entrenador (Thorup) y lo normal es un partido de nervios y pocas ocasiones.",
       "riesgo": "El Union ha encajado 2 o más en sus 3 últimos partidos. Al Hamburgo le faltan Poulsen, Remberg y Muheim. En 1X2 es un 50-50: por eso vamos a los goles.",
-      "alternativa": "Union: 2 o más tarjetas (70 %)"
+      "alternativa": "Union: 2 o más tarjetas (70 %)",
+      "resultado": "acierto",
+      "marcador": "1-2"
     },
     {
       "id": "avl-cry",
@@ -100,7 +113,9 @@
       "prob": 0.74,
       "motivo": "El Crystal Palace es colista con 7 puntos: ha perdido sus 5 últimos de liga y 10 de 13. Fuera lleva 1 victoria y 5 derrotas, con 6 goles a favor y 16 en contra, y es la defensa más goleada (32). El Villa ganó 2-1 al Everton el miércoles. Bajas del Villa: Onana y Ruggeri; Jackson juega.",
       "riesgo": "El Villa empata mucho (6 de 13) y no gana al Palace desde hace 5 partidos; Mateta suele hacerle daño.",
-      "alternativa": "Más de 3,5 tarjetas con Attwell (68 %)"
+      "alternativa": "Más de 3,5 tarjetas con Attwell (68 %)",
+      "resultado": "acierto",
+      "marcador": "3-3"
     },
     {
       "id": "bou-hul",
@@ -114,7 +129,9 @@
       "prob": 0.66,
       "motivo": "El Bournemouth es 5º y lleva 7 partidos sin perder en casa (6 victorias y 1 empate); el 0-0 con el Brighton del miércoles cortó una racha de 11 victorias. El Hull es 10º, con 1 victoria en 6 salidas, y le faltan su goleador McBurnie (sancionado, 6 goles), Iroegbunam, Matazo, Morita y Targett.",
       "riesgo": "El Bournemouth jugó el miércoles. Un 1-1 lo tumba.",
-      "alternativa": "Bournemouth: más de 4,5 córners (65 %)"
+      "alternativa": "Bournemouth: más de 4,5 córners (65 %)",
+      "resultado": "fallo",
+      "marcador": "0-2"
     },
     {
       "id": "mun-cov",
@@ -128,7 +145,9 @@
       "prob": 0.72,
       "motivo": "El United ha encajado 2 o más goles en sus 9 últimos partidos y lleva 11 de liga sin ganar. El Coventry ha perdido sus 3 últimas salidas encajando 3 goles en cada una. Con dos defensas así, 2 goles es lo más probable.",
       "riesgo": "El United marca poco (1 gol o ninguno en 10 de 13) y le faltan Šeško y Rashford. El Coventry nunca ha marcado antes del descanso fuera. En 1X2, 50-50.",
-      "alternativa": "Coventry: menos de 5,5 córners (76 %)"
+      "alternativa": "Coventry: menos de 5,5 córners (76 %)",
+      "resultado": "acierto",
+      "marcador": "3-1"
     },
     {
       "id": "lee-ips",
@@ -142,7 +161,9 @@
       "prob": 0.66,
       "motivo": "El Leeds es 7º y no pierde en casa (3 victorias y 3 empates, solo 3 goles encajados en 6). El Ipswich es 17º, no gana en liga desde el 10 de octubre y fuera suma 4 puntos en 7 (5 derrotas), con 2,4 goles encajados por partido y sin dejar la portería a cero. Calvert-Lewin, titular (6 goles).",
       "riesgo": "El Leeds ha empatado la mitad de sus partidos en casa. Faltan Joseph y Dan James. 'Leeds o empate' era casi seguro y no se jugaba nada.",
-      "alternativa": "Leeds o empate (80 %)"
+      "alternativa": "Leeds o empate (80 %)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "ray-lev",
@@ -156,7 +177,9 @@
       "prob": 0.7,
       "motivo": "El Rayo marca poco (16 goles en 13, 1,2 por partido) y no tiene a Camello, sancionado, que ha hecho 7 de esos 16. Además jugó la Copa el martes (4-4). El Levante es 18º y empata mucho (6 empates en 14).",
       "riesgo": "Lección del 17/11: si el local está obligado a ganar se rompe el 'menos'. El Rayo necesita ganar, pero sin su goleador. Con Gil Manzano puede haber penaltis.",
-      "alternativa": "Más de 3,5 tarjetas con Gil Manzano (68 %)"
+      "alternativa": "Más de 3,5 tarjetas con Gil Manzano (68 %)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "fro-int",
@@ -170,7 +193,9 @@
       "prob": 0.76,
       "motivo": "El Inter es 3º con el mejor ataque (36 goles en 13, 2,8 por partido) y lleva 5 partidos sin perder (4-0 y 1-0 al Genoa). Lautaro y Thuram, titulares. 'Más de 1,5 goles' era casi seguro (90 %): demasiado fácil.",
       "riesgo": "El Frosinone ha ganado sus 6 últimos de liga en casa (2,7 goles por partido). Al Inter le faltan Bastoni y Çalhanoğlu, y puede rotar algo por la Champions.",
-      "alternativa": "Más de 1,5 goles (88 %)"
+      "alternativa": "Más de 1,5 goles (88 %)",
+      "resultado": "acierto",
+      "marcador": "4-4"
     },
     {
       "id": "vil-rso",
@@ -184,7 +209,9 @@
       "prob": 0.75,
       "motivo": "La Real Sociedad lleva 4 derrotas seguidas (4-0 en el Bernabéu el miércoles) y 31 goles encajados, su peor cifra en 20 años. El Villarreal llega con 3 victorias seguidas y recupera a Sergio Gómez y Guedes.",
       "riesgo": "El Villarreal juega Champions la semana que viene y puede rotar. Árbitro Munuera, de pocas tarjetas: no hay especial.",
-      "alternativa": "Villarreal o empate (68 %)"
+      "alternativa": "Villarreal o empate (68 %)",
+      "resultado": "acierto",
+      "marcador": "3-1"
     },
     {
       "id": "for-bri",
@@ -198,7 +225,9 @@
       "prob": 0.7,
       "motivo": "El Brighton lleva 3 partidos sin marcar (0-0 en Bournemouth el miércoles). El Forest, en casa, marca 1,3 y encaja 1,0 por partido (últimos 10). Al Forest le falta su 9, Delap (sancionado): juega Chris Wood.",
       "riesgo": "Partido de 1X2 muy abierto (50-50). Al Brighton le falta Dunk, su central.",
-      "alternativa": "Menos de 10,5 córners (70 %)"
+      "alternativa": "Menos de 10,5 córners (70 %)",
+      "resultado": "acierto",
+      "marcador": "0-0"
     },
     {
       "id": "sge-svw",
@@ -212,7 +241,9 @@
       "prob": 0.72,
       "motivo": "El Eintracht lleva 5 jornadas de liga sin perder y el miércoles ganó 5-2 al Dortmund en Copa (triplete de Ebnoutalib). Al Werder le faltan 7: Agu, Stage, Musah, Alvero, Ndiaye, Topp y Njinmah (lección del 27/11: el Werder sin todos esos perdía con el colista).",
       "riesgo": "El Werder es 6º, con 3 puntos más que el Eintracht. Doan está en duda.",
-      "alternativa": "Eintracht: más de 4,5 córners (66 %)"
+      "alternativa": "Eintracht: más de 4,5 córners (66 %)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "nap-lec",
@@ -226,7 +257,10 @@
       "prob": 0.72,
       "motivo": "El Nápoles saca unos 6 remates a puerta por partido (78 en 13). El Lecce es 15º, lleva 6 jornadas sin ganar, ha encajado 27 goles y llega sin Veiga (sancionado), Tiago Gabriel, Pierotti, Kaba ni Fatah: se va a encerrar. La línea va 2 por debajo de su media (lección del 03/12).",
       "riesgo": "El Nápoles tiene muchas bajas (De Bruyne, Lobotka, Buongiorno, Meret) y llega romo: 0-0 en Sassuolo y 1 victoria en 4. Por eso no jugamos su victoria (63 %) ni los goles del Lecce (le falta medio once atrás al Nápoles). Cuota estimada.",
-      "alternativa": "Nápoles o empate (82 %)"
+      "alternativa": "Nápoles o empate (82 %)",
+      "resultado": "acierto",
+      "marcador": "0-1",
+      "dato": "Remates a puerta 4-3"
     },
     {
       "id": "asm-ang",
@@ -240,7 +274,9 @@
       "prob": 0.7,
       "motivo": "El Angers es 17º con 8 puntos: 1 punto en sus 7 últimas jornadas, 28 goles encajados en 12 y ninguna victoria fuera en sus 5 últimas salidas (2-5 en Lens). El Mónaco llega con 2 victorias seguidas (1-3 en Lyon) y Balogun lleva 3 goles en 2 partidos.",
       "riesgo": "Al Mónaco le faltan Golovin, Ansu Fati, Brunner, Salisu e Idumbo, casi todo en ataque o en el banquillo. Turpin pita.",
-      "alternativa": "Mónaco: 2 o más goles (65 %)"
+      "alternativa": "Mónaco: 2 o más goles (65 %)",
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "rcl-hav",
@@ -254,7 +290,9 @@
       "prob": 0.7,
       "motivo": "El Le Havre es colista con 2 puntos (0 victorias, 10 derrotas) y 2,3 goles encajados por partido. Llega sin sus sancionados Samatta, Koffi y Mwanga, y lesionados Mpasi, Zagadou, Pembélé y Mambimbi. El Lens ganó 5-2 al Angers en su último partido en casa.",
       "riesgo": "El Lens solo sacó 4 de 15 puntos en sus últimos 5 y le faltan Édouard y Nawrocki.",
-      "alternativa": "Lens: más de 1,5 goles (66 %)"
+      "alternativa": "Lens: más de 1,5 goles (66 %)",
+      "resultado": "fallo",
+      "marcador": "0-1"
     },
     {
       "id": "bar-cel",
@@ -268,7 +306,9 @@
       "prob": 0.75,
       "motivo": "El Barça es líder y suma 7 victorias seguidas (la última, 2-1 al Atlético). El Celta es 15º, a un punto del descenso, con 4 derrotas seguidas, y esta semana le ha eliminado de la Copa el Arosa (Segunda RFEF). Ha perdido sus 5 últimas visitas al Camp Nou. Raphinha lleva 19 goles en 14 partidos.",
       "riesgo": "Bajas del Barça: Lamine Yamal (hasta 2027), Christensen y F. de Jong. Es el último partido del día.",
-      "alternativa": "Barcelona: más de 5,5 córners (70 %)"
+      "alternativa": "Barcelona: más de 5,5 córners (70 %)",
+      "resultado": "acierto",
+      "marcador": "4-1"
     }
   ],
   "combinadas": [
@@ -390,7 +430,10 @@
           "prob": 0.68,
           "motivo": "He mirado tarjetas (Mazzoni saca unas 3,0 por partido, de los que menos: nada de tarjetas) y remates (sin datos fiables). Lo más claro son los córners del Como: 7,7 por partido, 2º de la Serie A, contra un Monza que saca 4,7 y va a defender.",
           "riesgo": "Sin Kean, el Como puede tener menos llegada. Si marca pronto, baja el ritmo. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Más de 8,5 córners (62 %)"
+          "alternativa": "Más de 8,5 córners (62 %)",
+          "resultado": "acierto",
+          "marcador": "2-0",
+          "dato": "Córners 1-5"
         },
         {
           "ref": "lev-bmg",
@@ -413,7 +456,10 @@
           "prob": 0.72,
           "motivo": "He mirado córners (el Hoffenheim saca más, 6,2, que el Friburgo, 4,5: no hay hándicap claro) y tarjetas (no encontré el dato de Osmers). Lo más sólido son los remates a puerta del Friburgo: 6,5 por partido, 3º de la liga, contra un Hoffenheim con 7 bajas y 0-4 en su último partido en casa. La línea va 3 por debajo de su media.",
           "riesgo": "Si el Friburgo marca pronto, puede bajar el ritmo. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Hoffenheim: 2 o más tarjetas (62 %)"
+          "alternativa": "Hoffenheim: 2 o más tarjetas (62 %)",
+          "resultado": "acierto",
+          "marcador": "1-1",
+          "dato": "Remates a puerta 7-2"
         },
         {
           "ref": "uni-hsv",
@@ -432,7 +478,10 @@
           "prob": 0.7,
           "motivo": "He mirado córners y remates (dos de los peores ataques: sin datos claros). Lo más sólido son las tarjetas del Union: ha visto 2 o más en 9 de sus últimos 10 partidos de liga y es el 2º que más ve (2,55 por partido). Partido de abajo y entrenador nuevo.",
           "riesgo": "No se ha publicado el árbitro (lección del 29/11: si es permisivo, baja). Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Menos de 3,5 goles (70 %)"
+          "alternativa": "Menos de 3,5 goles (70 %)",
+          "resultado": "acierto",
+          "marcador": "1-2",
+          "dato": "Tarjetas 2-1"
         },
         {
           "ref": "avl-cry",
@@ -451,7 +500,10 @@
           "prob": 0.68,
           "motivo": "Primero el árbitro (lección del 29/11): Stuart Attwell saca 4,68 amarillas por partido (en 25), un 22 % más que la media de la Premier. El Palace, colista y con 5 derrotas seguidas, va a tener que cortar mucho. He mirado córners (sin datos fiables del Palace fuera).",
           "riesgo": "Si el Villa marca pronto y el partido se apaga, puede quedarse en 3. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Aston Villa: más de 5,5 córners (60 %)"
+          "alternativa": "Aston Villa: más de 5,5 córners (60 %)",
+          "resultado": "acierto",
+          "marcador": "3-3",
+          "dato": "Tarjetas 1-5"
         },
         {
           "ref": "bou-hul",
@@ -474,7 +526,10 @@
           "prob": 0.76,
           "motivo": "He mirado tarjetas (sin árbitro confirmado) y remates. Lo más sólido son los córners del Coventry: ha sacado menos de 6 en sus 6 partidos fuera (Flashscore) y fuera juega replegado (nunca ha marcado antes del descanso).",
           "riesgo": "Si el United marca pronto, el Coventry tendrá que atacar más. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Más de 1,5 goles (72 %)"
+          "alternativa": "Más de 1,5 goles (72 %)",
+          "resultado": "acierto",
+          "marcador": "3-1",
+          "dato": "Córners 4-5"
         },
         {
           "ref": "lee-ips",
@@ -497,7 +552,10 @@
           "prob": 0.68,
           "motivo": "Primero el árbitro: Gil Manzano es de los que más saca de LaLiga (unas 4,5 amarillas por partido). Partido de zona baja con el Levante 18º y el Rayo obligado. He mirado córners (sin datos fiables de esta temporada).",
           "riesgo": "La media de Gil Manzano puede ser de la temporada pasada. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Rayo o empate (68 %)"
+          "alternativa": "Rayo o empate (68 %)",
+          "resultado": "fallo",
+          "marcador": "2-1",
+          "dato": "Tarjetas 2-0"
         },
         {
           "ref": "fro-int",
@@ -524,7 +582,10 @@
           "prob": 0.7,
           "motivo": "He mirado tarjetas (Kavanagh, sin dato) y remates (el Brighton lleva 3 partidos sin marcar). Lo más sólido son los pocos córners: el Forest saca 4,2 por partido y el Brighton 4,6 a favor y 4,7 en contra: unos 9 esperados.",
           "riesgo": "Si uno se adelanta pronto, el otro carga y puede haber más córners. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Menos de 3,5 goles (70 %)"
+          "alternativa": "Menos de 3,5 goles (70 %)",
+          "resultado": "acierto",
+          "marcador": "0-0",
+          "dato": "Córners 5-4"
         },
         {
           "ref": "sge-svw",
@@ -559,7 +620,10 @@
           "prob": 0.7,
           "motivo": "He mirado los remates de Raphinha (no tengo medidos sus remates a puerta por partido de esta temporada: lección del 04/12, no entra) y tarjetas (Sánchez Martínez, 4,4 por partido, pero el Celta no suele ir al choque). Lo más sólido son los córners del Barça: 7,3 por partido (en casa, más) y el Celta concede 4,7 en sus últimos 10.",
           "riesgo": "Sin Lamine Yamal, el Barça juega menos por banda. Si golea pronto, puede bajar el ritmo. Cuota estimada (1 / (prob x 1,10)): no hay archivo de Winamax hoy.",
-          "alternativa": "Raphinha: 1 o más remates a puerta (sin medir)"
+          "alternativa": "Raphinha: 1 o más remates a puerta (sin medir)",
+          "resultado": "fallo",
+          "marcador": "4-1",
+          "dato": "Córners 2-3"
         }
       ]
     }
