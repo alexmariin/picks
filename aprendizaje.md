@@ -78,22 +78,22 @@ _Actualizado con 151 picks cerrados (de 2026-11-12 a 2026-12-05)._
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
 | Premier League | 18 | 13 | 72% | 67% | -0.57 u (-3%) |
-| Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
 | Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
-| Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
+| Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
 | LaLiga | 15 | 11 | 73% | 68% | -0.52 u (-3%) |
+| Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
 | Serie A | 14 | 12 | 86% | 69% | +1.80 u (+13%) |
 | Nations League B | 13 | 10 | 77% | 67% | +1.70 u (+13%) |
 | Bundesliga | 13 | 7 | 54% | 69% | -3.74 u (-29%) |
 | Ligue 1 | 8 | 5 | 62% | 71% | -1.78 u (-22%) |
-| Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
 | Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
+| Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
 | Coppa Italia | 2 | 1 | 50% | 68% | -0.75 u (-38%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
-| Süper Lig | 1 | 1 | 100% | 77% | +0.15 u (+15%) |
 | Primeira Liga | 1 | 1 | 100% | 80% | +0.09 u (+9%) |
+| Süper Lig | 1 | 1 | 100% | 77% | +0.15 u (+15%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
