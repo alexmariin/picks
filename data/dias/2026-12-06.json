@@ -16,7 +16,9 @@
       "prob": 0.72,
       "motivo": "El Torino solo ha sacado 1 punto de los últimos 5 (3 goles a favor y 9 en contra: perdió con Lazio, Nápoles, Frosinone y Como). El Genoa ha marcado en 6 de sus 7 partidos en casa y lleva 9 puntos de los últimos 15.",
       "riesgo": "El Genoa no tiene a Colombo y viene de caer en Copa; Baldanzi es duda. Partido de mitad de tabla, nada está regalado.",
-      "alternativa": "Torino: menos de 1,5 goles (70 %)"
+      "alternativa": "Torino: menos de 1,5 goles (70 %)",
+      "resultado": "acierto",
+      "marcador": "2-2"
     },
     {
       "id": "osa-elc",
@@ -30,7 +32,9 @@
       "prob": 0.77,
       "motivo": "El Elche es penúltimo, jugó 120 minutos el martes en Cartagena (perdió 4-3 en la prórroga tras ir 0-3) y pierde a Buonanotte (sancionado, 3 partidos). El Osasuna lleva 3 sin perder y no ha perdido en sus últimos 12 partidos de liga contra el Elche (4 victorias y 8 empates).",
       "riesgo": "Al Osasuna le faltan Moi Gómez, Bretones y Aitor Fernández. Partido de pocos goles: un gol a balón parado lo puede decidir.",
-      "alternativa": "Menos de 3,5 goles (80 %)"
+      "alternativa": "Menos de 3,5 goles (80 %)",
+      "resultado": "acierto",
+      "marcador": "2-0"
     },
     {
       "id": "laz-ata",
@@ -44,7 +48,9 @@
       "prob": 0.73,
       "motivo": "La Lazio es líder invicta (11 victorias y 2 empates) y ha ganado sus 4 últimos partidos en casa. La Atalanta es 10ª, ha encajado 22 goles en sus 10 últimos partidos, jugó Europa League entre semana y le faltan Carnesecchi, Hien, Kossounou y Raspadori.",
       "riesgo": "A la Lazio le faltan cuatro defensas o laterales (Tavares, Marusic, Sutalo, Taylor). La Atalanta viene de 3 victorias y 1 empate en 4.",
-      "alternativa": "Lazio: más de 3,5 córners (72 %)"
+      "alternativa": "Lazio: más de 3,5 córners (72 %)",
+      "resultado": "acierto",
+      "marcador": "2-2"
     },
     {
       "id": "eve-ful",
@@ -58,7 +64,9 @@
       "prob": 0.76,
       "motivo": "Dos equipos sin gol: el Everton tiene la peor conversión de ocasiones claras de las 5 grandes ligas (20,5 %) y lleva 3 sin ganar; el Fulham lleva 6 sin ganar y su último partido fue un 1-1 en Tottenham. Ninguno de los dos llega en forma para un partido abierto.",
       "riesgo": "Al Everton le faltan Tarkowski y Nørgaard atrás. El Everton perdió 0-4 en Brentford hace dos semanas.",
-      "alternativa": "Más de 7,5 córners (75 %)"
+      "alternativa": "Más de 7,5 córners (75 %)",
+      "resultado": "fallo",
+      "marcador": "2-2"
     },
     {
       "id": "new-sun",
@@ -72,7 +80,9 @@
       "prob": 0.76,
       "motivo": "El Newcastle ha sacado 11 puntos de los últimos 6 partidos y ganó 2-1 al United el martes. El Sunderland es 18º (9 puntos, 8 derrotas) y llega sin Meunier (sancionado), Le Fée, Mundle ni Ballard.",
       "riesgo": "Es un derbi y el Sunderland ganó el último en St James' Park (1-2, marzo). Joelinton es duda. Elijo «gana o empate» y no la victoria seca por ser derbi.",
-      "alternativa": "Gana el Newcastle (60 %)"
+      "alternativa": "Gana el Newcastle (60 %)",
+      "resultado": "fallo",
+      "marcador": "0-1"
     },
     {
       "id": "s04-bvb",
@@ -86,7 +96,9 @@
       "prob": 0.78,
       "motivo": "El Schalke es 16º con 7 puntos y 6 goles en 11 partidos, lleva 8 partidos sin ganar (perdió 1-8 en Paderborn el 28/11) y no le gana al Dortmund en sus últimos 6 duelos. El Dortmund es líder.",
       "riesgo": "El Dortmund llega de 2 derrotas (7 goles encajados) y el martes juega con el Inter en Champions: puede rotar (lección del 14/11). Por eso «gana o empate» y no su victoria.",
-      "alternativa": "Gana el Dortmund (62 %)"
+      "alternativa": "Gana el Dortmund (62 %)",
+      "resultado": "acierto",
+      "marcador": "0-1"
     },
     {
       "id": "tro-lyo",
@@ -100,7 +112,9 @@
       "prob": 0.74,
       "motivo": "El Lyon llega sin 8 jugadores (Openda, Duranville, Mata, Šulc, Morton, Bidstrup, Ouédraogo y el portero Diarra) y ha marcado solo 4 goles en sus últimos 5 (y encajado 7). El Troyes, 6 a favor y 6 en contra en sus últimos 5. Poca pólvora para 4 goles.",
       "riesgo": "El Troyes encajó 4 en Niza hace dos jornadas y el Lyon con tantas bajas puede romperse atrás.",
-      "alternativa": "Más de 3,5 tarjetas (72 %)"
+      "alternativa": "Más de 3,5 tarjetas (72 %)",
+      "resultado": "acierto",
+      "marcador": "1-2"
     },
     {
       "id": "ath-rma",
@@ -128,7 +142,9 @@
       "prob": 0.78,
       "motivo": "El Elversberg ha perdido sus 3 últimos (0-5 en Colonia) con diferencia de goles -7. El Stuttgart lleva 17 a favor y 17 en contra (más de 3 goles por partido) y viene de un 2-2 con el Eintracht. Undav y Demirović están para jugar.",
       "riesgo": "El Stuttgart jugó Copa entre semana y le faltan Chabot y Spalt. Primer duelo entre ellos.",
-      "alternativa": "Stuttgart o empate (76 %)"
+      "alternativa": "Stuttgart o empate (76 %)",
+      "resultado": "acierto",
+      "marcador": "5-2"
     },
     {
       "id": "tot-ars",
@@ -142,7 +158,9 @@
       "prob": 0.68,
       "motivo": "El Arsenal es líder (9 victorias, 1 derrota) y ha ganado 7 de los últimos 8 derbis de liga, los 5 últimos seguidos. Al Tottenham le faltan Simons, Odobert, Sávio, Mudryk y Tel, y el jueves solo hizo 1 remate a puerta contra el Fulham.",
       "riesgo": "El Arsenal juega sin Saka ni Zubimendi, viene de 3 empates seguidos y el martes tiene al Real Madrid. El Tottenham ganó 6 de sus últimos 7. Pick menos seguro del día.",
-      "alternativa": "Tottenham: más de 3,5 córners (70 %)"
+      "alternativa": "Tottenham: más de 3,5 córners (70 %)",
+      "resultado": "acierto",
+      "marcador": "1-1"
     },
     {
       "id": "jue-udi",
@@ -156,7 +174,9 @@
       "prob": 0.8,
       "motivo": "La Juve ha dejado su portería a cero en 4 de 6 partidos en casa y ganó 10 de los últimos 11 contra el Udinese en Turín. El Udinese es 17º con 9 puntos y le faltan Davis, Piotrowski, Gueye y Bertola.",
       "riesgo": "La Juve pierde a Kolo Muani (sancionado), Yildiz, Thuram y Locatelli y viene de perder 3-0 en Como. Con tantas bajas no juego su victoria seca (lección del 22/11): «gana o empate».",
-      "alternativa": "Juventus: más de 4,5 córners (76 %)"
+      "alternativa": "Juventus: más de 4,5 córners (76 %)",
+      "resultado": "acierto",
+      "marcador": "4-0"
     },
     {
       "id": "get-val",
@@ -170,7 +190,9 @@
       "prob": 0.72,
       "motivo": "El Getafe lleva 6 partidos oficiales sin marcar y le faltan Uche, Juanmi y Ünal (y Guido Rodríguez, sancionado). El Valencia tiene la segunda peor delantera (9-10 goles) y sus 3 victorias en liga fueron 0-1 fuera.",
       "riesgo": "Los dos están abajo y necesitan puntos, pero ninguno tiene gol (lección del 17/11 vigilada: aquí ninguno puede salir a lo loco). Un penalti cambia el partido.",
-      "alternativa": "Menos de 3,5 goles (86 %)"
+      "alternativa": "Menos de 3,5 goles (86 %)",
+      "resultado": "fallo",
+      "marcador": "0-3"
     },
     {
       "id": "mil-par",
@@ -184,7 +206,9 @@
       "prob": 0.74,
       "motivo": "El Milan lleva 4 victorias seguidas en liga (29 goles a favor y 14 en contra) y recupera a Modrić. El Parma es 19º con 8 puntos, 10 goles en 13 partidos y 3 derrotas seguidas (0-3 en Frosinone la última).",
       "riesgo": "El Parma ganó 0-1 en San Siro en febrero con 25 remates del Milan en contra. Leão y Giménez no salen en el once probable y es semana de tres partidos.",
-      "alternativa": "Parma: menos de 1,5 goles (84 %)"
+      "alternativa": "Parma: menos de 1,5 goles (84 %)",
+      "resultado": "acierto",
+      "marcador": "1-0"
     },
     {
       "id": "om-nic",
@@ -198,7 +222,9 @@
       "prob": 0.78,
       "motivo": "El Marsella tiene la segunda mejor delantera (26 goles en 12). Al Niza le faltan tres defensas (Diop, Bombito y Mendy) y Abergel, y viene de golear 4-1 al Troyes. Partido de dos equipos de arriba con gol.",
       "riesgo": "Al Marsella le faltan Emerson y Cornelius atrás, lo que empuja hacia más goles, no menos (lección del 22/11, om-lem).",
-      "alternativa": "Gana o empata el Marsella (75 %)"
+      "alternativa": "Gana o empata el Marsella (75 %)",
+      "resultado": "fallo",
+      "marcador": "1-0"
     },
     {
       "id": "atm-bet",
@@ -212,7 +238,9 @@
       "prob": 0.68,
       "motivo": "El Atlético ha ganado 46 de 69 partidos contra el Betis en el Metropolitano y Simeone le gana a Pellegrini 11 de 17. El Betis juega el martes con el Como y se espera que Pellegrini rote mucho; además le falta Lo Celso.",
       "riesgo": "Al Atlético le faltan Sørloth y Lookman, viene de perder en el Camp Nou y el martes va a Eindhoven. El Betis es 4º-6º.",
-      "alternativa": "Más de 3,5 tarjetas (74 %)"
+      "alternativa": "Más de 3,5 tarjetas (74 %)",
+      "resultado": "fallo",
+      "marcador": "5-6"
     }
   ],
   "combinadas": [
@@ -330,7 +358,10 @@
           "prob": 0.72,
           "motivo": "La Lazio saca 5,6 córners en casa en sus últimos 10 y la Atalanta concede 6,5 fuera. Miré las tarjetas (Sacchi, 3,5 por partido: poco) y los remates (sin datos fiables): lo más claro son los córners locales.",
           "riesgo": "Si la Lazio se adelanta pronto puede bajar el ritmo (lección del 05/12). Cuota estimada (1 / (prob x 1,10)).",
-          "alternativa": "Más de 8,5 córners (65 %)"
+          "alternativa": "Más de 8,5 córners (65 %)",
+          "resultado": "acierto",
+          "marcador": "2-2",
+          "dato": "Córners 8-3"
         },
         {
           "ref": "eve-ful",
@@ -349,7 +380,10 @@
           "prob": 0.75,
           "motivo": "El Everton suma 9,9 córners por partido entre a favor y en contra (4,45 y 5,45) y el Fulham 10,6 (5,91 y 4,73); más de 8,5 salió en 7 de los últimos 10 de cada uno. Tarjetas descartadas: Barrott saca 3,3 por partido esta temporada.",
           "riesgo": "Dos equipos con poco ritmo; un partido muy parado bajaría el total. Cuota estimada (1 / (prob x 1,10)).",
-          "alternativa": "Fulham: más de 3,5 córners (70 %)"
+          "alternativa": "Fulham: más de 3,5 córners (70 %)",
+          "resultado": "acierto",
+          "marcador": "2-2",
+          "dato": "Córners 11-5"
         },
         {
           "ref": "new-sun",
@@ -376,7 +410,10 @@
           "prob": 0.72,
           "motivo": "El árbitro Kubler es el más tarjetero de la Ligue 1: 5,3 amarillas por partido. Lo elijo primero por el árbitro (lección del 05/12). Córners y remates: sin datos fiables de los dos.",
           "riesgo": "No he podido confirmar del todo que la media de Kubler sea de esta temporada. Cuota estimada (1 / (prob x 1,10)).",
-          "alternativa": "Gana o empata el Lyon (70 %)"
+          "alternativa": "Gana o empata el Lyon (70 %)",
+          "resultado": "fallo",
+          "marcador": "1-2",
+          "dato": "Tarjetas 1-2"
         },
         {
           "ref": "ath-rma",
@@ -403,7 +440,10 @@
           "prob": 0.7,
           "motivo": "El Tottenham ha pasado de 3,5 córners en sus últimos 10 partidos (unos 7 por partido). En casa y en un derbi tendrá que atacar. Tarjetas descartadas: Oliver saca 4 o más en sus derbis de Londres, pero no tengo su media de esta temporada (lección del 05/12).",
           "riesgo": "El Arsenal concede pocos córners; si el Tottenham se adelanta, puede encerrarse. Cuota estimada (1 / (prob x 1,10)).",
-          "alternativa": "Más de 3,5 tarjetas (68 %)"
+          "alternativa": "Más de 3,5 tarjetas (68 %)",
+          "resultado": "fallo",
+          "marcador": "1-1",
+          "dato": "Córners 3-3"
         },
         {
           "ref": "jue-udi",
@@ -422,7 +462,10 @@
           "prob": 0.76,
           "motivo": "La Juve es la que más córners saca de la Serie A (8,25 por partido) y el Udinese concede 5,2. La línea va casi 4 por debajo de su media. Contra un 17º que se va a encerrar y una Juve con bajas arriba, espero un partido trabado en el que la Juve tenga que insistir (lección del 05/12). Tarjetas: Abisso con solo 2 partidos, no entra.",
           "riesgo": "A la Juve le faltan Yildiz y Kolo Muani arriba (2 atacantes: aún dentro de la lección del 22/11). Si marca pronto, saca menos. Cuota estimada (1 / (prob x 1,10)).",
-          "alternativa": "Juventus: más de 4,5 remates a puerta (68 %)"
+          "alternativa": "Juventus: más de 4,5 remates a puerta (68 %)",
+          "resultado": "acierto",
+          "marcador": "4-0",
+          "dato": "Córners 10-0"
         },
         {
           "ref": "get-val",
@@ -453,7 +496,10 @@
           "prob": 0.74,
           "motivo": "Cordero Vega es de los más tarjeteros de esta temporada: 5,2-5,4 amarillas por partido (Livefutbol y estadisticaslaliga.es). Lo elijo por el árbitro (lección del 05/12). Córners: el Atlético saca 5,7-6,3, pero si gana pronto baja (lección del 05/12).",
           "riesgo": "Si el Betis sale con suplentes y se encierra, puede haber pocas faltas. Cuota estimada (1 / (prob x 1,10)).",
-          "alternativa": "Atlético: más de 4,5 córners (66 %)"
+          "alternativa": "Atlético: más de 4,5 córners (66 %)",
+          "resultado": "fallo",
+          "marcador": "5-6",
+          "dato": "Tarjetas 0-2"
         }
       ]
     }
