@@ -55,8 +55,8 @@ _Actualizado con 165 picks cerrados (de 2026-11-12 a 2026-12-06)._
 | Ambos marcan | 8 | 4 | 50% | 60% | -1.35 u (-17%) |
 | Handicap | 6 | 3 | 50% | 66% | -1.52 u (-25%) |
 | Empate no válido | 5 | 3 | 60% | 66% | -0.74 u (-15%) |
-| Tarjetas | 2 | 0 | 0% | 66% | -2.00 u (-100%) |
 | Remates a puerta (equipo) | 2 | 2 | 100% | 76% | +0.38 u (+19%) |
+| Tarjetas | 2 | 0 | 0% | 66% | -2.00 u (-100%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
@@ -90,10 +90,10 @@ _Actualizado con 165 picks cerrados (de 2026-11-12 a 2026-12-06)._
 | Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
-| Coppa Italia | 2 | 1 | 50% | 68% | -0.75 u (-38%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
-| Süper Lig | 1 | 1 | 100% | 77% | +0.15 u (+15%) |
+| Coppa Italia | 2 | 1 | 50% | 68% | -0.75 u (-38%) |
 | Primeira Liga | 1 | 1 | 100% | 80% | +0.09 u (+9%) |
+| Süper Lig | 1 | 1 | 100% | 77% | +0.15 u (+15%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
