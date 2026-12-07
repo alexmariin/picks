@@ -10,6 +10,7 @@ Este archivo es la memoria del analista. Cada día, antes de elegir picks, se le
 - Cada lección debe tener fecha y el pick que la originó, y solo se escribe si es una causa concreta y repetible, no mala suerte.
 
 ## Lecciones (las escribe el analista, la más nueva arriba)
+- 2026-12-06 · ath-rma (Mbappé 1 o más remates a puerta, 1-1; dato: 0): Mbappé salió de suplente por molestias musculares, entró hacia el 71' con el Madrid en 10 desde el 31' (roja a Tchouaméni) y su único disparo se fue alto. Publiqué el pick de madrugada sin el once y con "si no es titular, mira en Winamax" en el riesgo; al jugar unos minutos no hubo nulo y tumbó "la segura" y la doble d2. Con este y scp-mar-es (04/12), remates de jugador va 0 de 2. Haré: remates de jugador solo si es titular seguro (sin molestias ni dudas en la previa); si hay dudas, no entra. Y nunca en "la segura" ni en dobles: un jugador que entra en el 70' cuenta como fallo, no como nulo.
 - 2026-12-05 · Favorito local que domina y pierde (bou-hul 0-2, rcl-hav 0-1) y córners del favorito que gana (bar-cel-es, Barça más de 5,5 córners: 2): el Bournemouth (73 % de posesión, 24 remates, 13 córners) y el Lens (63 %, 25 remates, 9 córners) perdieron contra rivales encerrados que marcaron pronto (Hull en el 29', Le Havre en el 10') y defendieron. El Barça marcó en el 42', ganó 4-1 sin agobios y sacó solo 2 córners. Es la otra cara de la lección del 21/11: el favorito que va por detrás saca muchos córners; el que gana cómodo, pocos. Haré: contra un rival que se encierra, "gana el local" seco a cuota < 1,35 lo cambio por sus córners (o "gana o empate"); y "córners del favorito" solo cuando espero un partido igualado o con el favorito obligado a remontar, nunca con un favorito a cuota < 1,20 que puede ir ganando al descanso. El 06/12 se confirmó: tot-ars-es (Tottenham más de 3,5) se quedó en 3 porque el Tottenham marcó en el 37' y el Arsenal, que concede pocos córners, tuvo el balón (61 %). Córners de un equipo que puede ir ganando, contra un rival de posesión, no.
 - 2026-12-05 · Tarjetas (lev-bmg Gladbach 2 o más, salió 1; ray-lev-es más de 3,5, salieron 2; antes eve-liv 29/11, 2-1 con Oliver): las tarjetas "por equipo" del que va a defender fallan. El Gladbach ganó 0-1 hasta el 80', con 28 % de posesión, defendió en bloque bajo y solo hizo 10 faltas: sin persecuciones no hay tarjetas. Gil Manzano sacó 2 (media que yo tenía de otra temporada; estaba en el riesgo). Lo que sí acierta: el total del partido con un árbitro tarjetero medido ESTA temporada (Attwell, 6; Hernández Hernández, 7; Vernice, 5). Haré: en tarjetas, primero el árbitro con su dato de esta temporada (si no lo tengo, no entra); luego las faltas de los dos. Sin rivalidad ni árbitro tarjetero, no hay "más tarjetas". "Tarjetas de un equipo" solo si es el que tendrá que perseguir el resultado y hace muchas faltas, no el que se encierra. El 06/12, 0 de 2: tro-lyo-es (3 tarjetas) volvió a entrar sin la media de Kubler de esta temporada (estaba en el riesgo: la regla dice que no entra); atm-bet-es (2, todas del Betis) sí tenía el dato de Cordero Vega, pero el partido fue un 5-6 abierto, sin faltas tácticas. Tarjetas ya va 2 de 2 fallos en picks y 5 de 10 en especiales: si la media del árbitro no es de esta temporada, no se publica.
 - 2026-12-04/06 · Cuotas < 1,30 por debajo del 80 % (06/12: new-sun Newcastle o empate 0-1, om-nic más de 1,5 1-0, eve-ful menos de 3,5 2-2; 04/12: ala-esp 2-2, bol-rom 1-0): el 06/12, 10 de los 15 picks iban a cuota < 1,30 con menos del 80 % y la regla volvió a saltarse; de ahí salieron 3 de los 5 fallos. El Newcastle perdió un derbi contra un Sunderland que lleva 12 partidos de Premier sin perder con él (roja a Dedic en el 45+, penalti); lo escribí en el riesgo. El Everton-Fulham fue abierto (22 remates del Everton, 37 centros, 4,2 de xG entre los dos): "dos equipos sin gol" no vale si al local le faltan dos defensas. El 1-0 del OM llegó en el 90+4. En Bolonia la Roma, con el martes de Champions, dejó a Malen en el banquillo; luego falló un penalti y Skorupski lo paró todo (eso, mala suerte), pero el favorito visitante que rota ya estaba en la lección del 14/11. En Vitoria el 2-2 llegó con un penalti en el 90+4 tras una roja (mala suerte), con un árbitro muy tarjetero que pita penaltis. Haré: la regla de cuota < 1,30 solo con 80 % o más es un filtro DURO: antes de publicar, repaso pick a pick cuota y probabilidad; si no pasa, fuera, aunque salgan 5 picks. En un derbi con racha larga del pequeño, nada a < 1,30. Favorito visitante que rota antes de Champions: ni su doble oportunidad a cuota < 1,30.
@@ -40,9 +41,9 @@ Este archivo es la memoria del analista. Cada día, antes de elegir picks, se le
 
 ## Números
 <!-- STATS -->
-_Actualizado con 165 picks cerrados (de 2026-11-12 a 2026-12-06)._
+_Actualizado con 166 picks cerrados (de 2026-11-12 a 2026-12-06)._
 
-**Total:** 119 de 165 (72% real frente a 69% que dije).
+**Total:** 119 de 166 (72% real frente a 69% que dije).
 
 ### Por mercado
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
@@ -55,13 +56,14 @@ _Actualizado con 165 picks cerrados (de 2026-11-12 a 2026-12-06)._
 | Ambos marcan | 8 | 4 | 50% | 60% | -1.35 u (-17%) |
 | Handicap | 6 | 3 | 50% | 66% | -1.52 u (-25%) |
 | Empate no válido | 5 | 3 | 60% | 66% | -0.74 u (-15%) |
-| Remates a puerta (equipo) | 2 | 2 | 100% | 76% | +0.38 u (+19%) |
 | Tarjetas | 2 | 0 | 0% | 66% | -2.00 u (-100%) |
+| Remates a puerta (equipo) | 2 | 2 | 100% | 76% | +0.38 u (+19%) |
+| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | -1.00 u (-100%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
-| < 1,30 | 51 | 39 | 76% | 75% | -4.36 u (-9%) |
+| < 1,30 | 52 | 39 | 75% | 75% | -5.36 u (-10%) |
 | 1,30 – 1,49 | 74 | 53 | 72% | 68% | -0.89 u (-1%) |
 | 1,50 – 1,79 | 37 | 24 | 65% | 62% | +0.50 u (+1%) |
 | ≥ 1,80 | 3 | 3 | 100% | 56% | +2.45 u (+82%) |
@@ -72,28 +74,28 @@ _Actualizado con 165 picks cerrados (de 2026-11-12 a 2026-12-06)._
 | < 60 % | 8 | 6 | 75% | 57% | +2.28 u (+29%) |
 | 60 – 69 % | 82 | 58 | 71% | 65% | +2.13 u (+3%) |
 | 70 – 79 % | 67 | 47 | 70% | 73% | -7.97 u (-12%) |
-| ≥ 80 % | 8 | 8 | 100% | 82% | +1.26 u (+16%) |
+| ≥ 80 % | 9 | 8 | 89% | 81% | +0.26 u (+3%) |
 
 ### Por competición
 | Grupo | Picks | Aciertos | % real | % que dije | Neto a 1 u por pick |
 |---|---|---|---|---|---|
 | Premier League | 21 | 14 | 67% | 68% | -2.33 u (-11%) |
-| LaLiga | 18 | 12 | 67% | 68% | -2.29 u (-13%) |
+| LaLiga | 19 | 12 | 63% | 69% | -3.29 u (-17%) |
 | Serie A | 18 | 16 | 89% | 70% | +2.58 u (+14%) |
-| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
-| Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
+| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Bundesliga | 15 | 9 | 60% | 70% | -3.51 u (-23%) |
+| Champions League | 15 | 9 | 60% | 68% | -2.62 u (-17%) |
 | Nations League B | 13 | 10 | 77% | 67% | +1.70 u (+13%) |
 | Ligue 1 | 10 | 6 | 60% | 72% | -2.46 u (-25%) |
-| Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
 | Copa del Rey | 5 | 4 | 80% | 62% | +0.84 u (+17%) |
+| Europa League | 5 | 3 | 60% | 69% | -0.90 u (-18%) |
 | Nations League D | 4 | 3 | 75% | 67% | +0.45 u (+11%) |
 | Conference League | 3 | 2 | 67% | 63% | +0.16 u (+5%) |
-| DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
 | Coppa Italia | 2 | 1 | 50% | 68% | -0.75 u (-38%) |
-| Primeira Liga | 1 | 1 | 100% | 80% | +0.09 u (+9%) |
+| DFB-Pokal | 2 | 2 | 100% | 68% | +0.61 u (+31%) |
 | Süper Lig | 1 | 1 | 100% | 77% | +0.15 u (+15%) |
+| Primeira Liga | 1 | 1 | 100% | 80% | +0.09 u (+9%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
@@ -101,7 +103,7 @@ _Actualizado con 165 picks cerrados (de 2026-11-12 a 2026-12-06)._
 | dobles | 17 | 27 | -15.14 u |
 | equilibrada | 6 | 13 | +1.64 u |
 | otras | 2 | 5 | -0.99 u |
-| segura | 6 | 10 | -2.99 u |
+| segura | 6 | 11 | -3.99 u |
 | sonadora | 1 | 17 | -14.30 u |
 | sonadora de dobles | 0 | 13 | -13.00 u |
 <!-- /STATS -->
