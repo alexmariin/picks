@@ -1,0 +1,367 @@
+{
+  "fecha": "2026-12-09",
+  "titulo": "Miércoles 9 de diciembre · Champions League, jornada 6",
+  "generado": "2026-12-09 09:23",
+  "nota": "Elegido por fútbol, no por cuota. Cuotas: hoy SÍ hay archivo de Winamax (córners, tarjetas, remates y jugadores): remates del Shakhtar, córners de Lens-Bodø y del Stuttgart y todas las especiales salvo la de goles salen de Winamax. Doble oportunidad del Liverpool y los «más de 1,5 goles»: ESTIMADAS con la prob justa de Pinnacle (cuota = 1 / (prob x 1,06)), porque Winamax no da esas líneas en el archivo. Corrige la cuota real al apuntar la apuesta. No hay alineaciones (salen 1 hora antes): Mbappé es duda en Londres. Muchas webs de estadísticas no cargan desde aquí: córners y remates salen de las actas de UEFA de esta Champions (5 partidos por equipo). Sin dato de esta temporada de Jablonski (Arsenal-Madrid), Meler (PSV-Atlético), Stieler (Slovan-Shakhtar), Pinheiro (LASK-Fenerbahçe) ni Rumšas (Stuttgart-Lille): ahí no hay tarjetas (lección del 05/12). El PSV-Atlético va sin especial: no he encontrado córners ni remates fiables de los dos.",
+  "picks": [
+    {
+      "id": "bet-com",
+      "hora": "18:45",
+      "competicion": "Champions League",
+      "local": "Betis",
+      "visitante": "Como",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.12,
+      "prob": 0.8,
+      "motivo": "Los dos llegan con 12 puntos y se juegan el top 8. El Como lleva 20 goles en 5 partidos de Champions (4-1 al Leipzig, 4-1 al United, 9-1 al Lens) y marcó primero en los 5. El Betis marca en sus últimos 8 de Champions y ninguno de sus últimos 25 partidos europeos en casa acabó 0-0. El sábado ganó 5-6 en el Metropolitano.",
+      "riesgo": "Al Betis le falta Lo Celso (creador) y al Como, Kean. El Como no marcó en Monza el sábado y en liga va a menos goles. Un 1-0 lo tumba.",
+      "alternativa": "Ambos marcan (62 %)"
+    },
+    {
+      "id": "slo-sha",
+      "hora": "18:45",
+      "competicion": "Champions League",
+      "local": "Slovan Bratislava",
+      "visitante": "Shakhtar Donetsk",
+      "seleccion": "Shakhtar: más de 3,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.16,
+      "prob": 0.78,
+      "motivo": "El Slovan es el peor de la Champions: 0 puntos, 1-19 en goles y concede 19 remates por partido, 9,4 a puerta (contra todos sus rivales, no solo grandes). Ha perdido sus 6 partidos de Champions en casa. El Shakhtar necesita ganar (26.º, 4 puntos). Elijo sus remates y no su victoria: lleva 6 partidos sin ganar y 1 gol. Remates a puerta de equipo va 3 de 3.",
+      "riesgo": "El Shakhtar está en crisis de gol (4 empates seguidos en liga, 0-0 con el Kryvbas). Si marca pronto y baja el ritmo, la línea va más justa (lección del 03/12). Le falta Kauã Elias.",
+      "alternativa": "Shakhtar o empate (76 %)"
+    },
+    {
+      "id": "ars-rma",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "Arsenal",
+      "visitante": "Real Madrid",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.23,
+      "prob": 0.77,
+      "motivo": "El Madrid va líder con pleno (5 de 5) y 18-8 en goles: 26 goles en sus 5 partidos de Champions. El Arsenal viene de 4 empates seguidos con gol de los dos en todos (2-2 Newcastle, 1-1 Dortmund, 2-2 City, 1-1 Brentford). Los dos marcan y encajan: los cuatro últimos del Arsenal pasaron de 1,5.",
+      "riesgo": "Partido grande y tenso: puede salir cerrado (Covers va al menos de 2,5). Al Arsenal le faltan Saka y Zubimendi; Mbappé es duda por molestias en el muslo y Konaté, baja o duda.",
+      "alternativa": "Más de 8,5 córners (74 %)"
+    },
+    {
+      "id": "psv-atm",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "PSV",
+      "visitante": "Atlético de Madrid",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.1,
+      "prob": 0.8,
+      "motivo": "El PSV (28.º, 4 puntos) tiene que ganar en casa para seguir vivo. El Atlético encajó 8 goles en sus dos últimos (2-1 en el Camp Nou y 5-6 con el Betis). El PSV es líder en Holanda y sus dos últimos partidos tuvieron gol de los dos (5-1 en el Bernabéu, 1-2 en Alkmaar).",
+      "riesgo": "No uso «más de 2,5»: el 2-0 al Viking se quedó corto (lección del 25/11, regla de los últimos 3). Hay dudas sobre bajas del PSV (Mijnans) y del Atlético (Lookman, Sørloth).",
+      "alternativa": "Ambos marcan (64 %)"
+    },
+    {
+      "id": "bvb-int",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "Borussia Dortmund",
+      "visitante": "Inter",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.1,
+      "prob": 0.74,
+      "motivo": "El Dortmund es líder de la Bundesliga y en casa en Champions solo ha perdido 1 de sus últimos 11. Guirassy lleva 4 goles en 5 partidos de Champions. Al Inter le faltan Bastoni y Çalhanoğlu, dos titulares de la defensa y el centro. Los dos se juegan el top 8 (10 y 9 puntos).",
+      "riesgo": "El Inter llega con 3 victorias seguidas sin encajar (1-0, 0-3 y 2-0) y dos de ellas con menos de 2,5. Un 1-0 lo tumba. Estado de Lautaro no confirmado.",
+      "alternativa": "Guirassy: 1 o más remates a puerta (72 %)"
+    },
+    {
+      "id": "liv-por",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "Liverpool",
+      "visitante": "Oporto",
+      "seleccion": "Liverpool o empate (doble oportunidad)",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.11,
+      "prob": 0.8,
+      "motivo": "El Liverpool (5.º, 12 puntos) juega en casa y se acerca al top 8 si gana. Sus últimos 4 partidos pasaron de 2,5 goles y ganó 0-3 en Brujas. El Oporto (22.º, 6 puntos) llega bien, pero en Róterdam ganó con un gol en propia y recibió 21 remates.",
+      "riesgo": "El Oporto va líder en Portugal con 12 puntos de ventaja y ganó sus dos últimos de Champions (4-1 al Nápoles). El Liverpool perdió 3-0 en Stamford Bridge el sábado y le falta Gakpo. Elijo el «o empate» y no la victoria seca por eso.",
+      "alternativa": "Más de 1,5 goles (78 %)"
+    },
+    {
+      "id": "rcl-bod",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "Lens",
+      "visitante": "Bodø/Glimt",
+      "seleccion": "Más de 7,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.23,
+      "prob": 0.75,
+      "motivo": "El Lens saca 5,8 córners por partido en Champions (5,5 en casa) y el Bodø concede 4,2; el Bodø saca 3,8 y el Lens concede 5,0: unos 10 esperados. El Lens tiene que ganar (3 puntos, 4 derrotas seguidas) y remata 17 veces por partido. El sábado sacó 9 córners contra un Le Havre encerrado (lección del 05/12: el favorito que va por detrás saca muchos). Córners es el mejor mercado nuevo (8 de 10).",
+      "riesgo": "Si el Lens marca pronto, puede bajar el ritmo. El Bodø juega con poco balón fuera de casa (8,4 remates por partido). Le faltan Evjen y Mikkelsen.",
+      "alternativa": "Más de 1,5 goles (78 %)"
+    },
+    {
+      "id": "lask-fen",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "LASK",
+      "visitante": "Fenerbahçe",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.08,
+      "prob": 0.76,
+      "motivo": "El LASK (26.º, 6 puntos) tiene que ganar en casa, donde solo ha perdido 3 de sus últimos 18 partidos europeos. El Fenerbahçe ha marcado en 11 de sus últimos 12 partidos UEFA y encaja: 7-11 en goles en Champions (0-6 en Villa Park, 3-2 al Liverpool, 2-2 con el Slavia). Los dos pasan de 2,5 en 3 de 5 partidos.",
+      "riesgo": "El LASK perdió 0-1 en Bodø en su último de Champions. El portero del LASK, Jungwirth, es duda. Al Fenerbahçe le falta Asensio.",
+      "alternativa": "Más de 7,5 córners (74 %)"
+    },
+    {
+      "id": "vfb-lil",
+      "hora": "21:00",
+      "competicion": "Champions League",
+      "local": "Stuttgart",
+      "visitante": "Lille",
+      "seleccion": "Stuttgart saca más córners que el Lille",
+      "mercado": "Hándicap de córners",
+      "cuota": 1.49,
+      "prob": 0.7,
+      "motivo": "En Champions el Stuttgart saca 6,0 córners por partido (6,0 en casa) y el Lille solo 3,0 (2,0 fuera), y concede 5,0 fuera. El Stuttgart remata 15,4 veces por partido; el Lille, 9,8. Con el Stuttgart en casa y en mala racha (tres derrotas seguidas), atacará.",
+      "riesgo": "El Lille llega en forma (ganó 2-1 al Bayern) y puede marcar primero y encerrarse; eso da córners al Stuttgart, pero si el Stuttgart marca pronto baja el ritmo (lección del 05/12). Partido de resultado abierto: por eso no elijo ganador.",
+      "alternativa": "Más de 1,5 goles (72 %)"
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "picks": [
+        "liv-por",
+        "bet-com",
+        "slo-sha"
+      ],
+      "descripcion": "Las tres más sólidas, de tres mercados distintos: Liverpool o empate, más de 1,5 goles en el Betis-Como y remates a puerta del Shakhtar. Cuota aproximada 1.44."
+    },
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "picks": [
+        "rcl-bod",
+        "ars-rma",
+        "vfb-lil"
+      ],
+      "descripcion": "Más de 7,5 córners en Lens, más de 1,5 goles en el Arsenal-Madrid y el Stuttgart saca más córners que el Lille. Cuota aproximada 2.25."
+    },
+    {
+      "id": "sonadora",
+      "nombre": "La soñadora",
+      "picks": [
+        "bet-com",
+        "slo-sha",
+        "ars-rma",
+        "psv-atm",
+        "bvb-int",
+        "liv-por",
+        "rcl-bod",
+        "lask-fen",
+        "vfb-lil"
+      ],
+      "descripcion": "Un pick de cada uno de los 9 partidos del día. Cuota aproximada 4.2. Es un capricho: cantidad mínima."
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "liv-por",
+        "slo-sha"
+      ]
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "bet-com",
+        "rcl-bod"
+      ]
+    },
+    {
+      "id": "d3",
+      "picks": [
+        "psv-atm",
+        "lask-fen"
+      ]
+    },
+    {
+      "id": "d4",
+      "picks": [
+        "ars-rma",
+        "bvb-int"
+      ]
+    }
+  ],
+  "sonadoras": [
+    {
+      "id": "remates",
+      "nombre": "La soñadora: dos por partido",
+      "descripcion": "Dos selecciones por partido: la clásica y la más sólida del resto de mercados (córners, tarjetas con árbitro medido esta temporada, remates). Cuota aproximada 38.3. Es un capricho: cantidad mínima. Las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax; si no te deja juntarlas, quita la especial de ese partido. El PSV-Atlético va solo con la clásica (sin datos fiables de córners ni remates).",
+      "selecciones": [
+        {
+          "ref": "bet-com",
+          "tipo": "clasica"
+        },
+        {
+          "id": "bet-com-es",
+          "tipo": "especial",
+          "hora": "18:45",
+          "competicion": "Champions League",
+          "local": "Betis",
+          "visitante": "Como",
+          "seleccion": "Más de 6,5 remates a puerta en el partido",
+          "mercado": "Remates a puerta (equipo)",
+          "cuota": 1.11,
+          "prob": 0.8,
+          "motivo": "El Betis concede 3,8 remates a puerta por partido en Champions y el Como 4,0, con los dos atacando (el Como marca 4 por partido). Un modelo da unos 8,6 entre los dos. He mirado córners (el Como solo saca 2,0 por partido: poco claro), tarjetas (Letexier, 2,86 por partido esta temporada: pocas) y Douvikas (sin sus remates a puerta actualizados).",
+          "riesgo": "Si alguno marca pronto y el partido se para, se queda corto. Cuota de Winamax.",
+          "alternativa": "Más de 7,5 remates a puerta (70 %)"
+        },
+        {
+          "ref": "slo-sha",
+          "tipo": "clasica"
+        },
+        {
+          "id": "slo-sha-es",
+          "tipo": "especial",
+          "hora": "18:45",
+          "competicion": "Champions League",
+          "local": "Slovan Bratislava",
+          "visitante": "Shakhtar Donetsk",
+          "seleccion": "Shakhtar saca más córners que el Slovan",
+          "mercado": "Hándicap de córners",
+          "cuota": 1.52,
+          "prob": 0.74,
+          "motivo": "En Champions el Shakhtar saca 4,4 córners por partido y el Slovan solo 1,4. El Slovan concede 19 remates por partido: va a defender. El pick ya es de remates; he mirado tarjetas (Stieler, sin dato de esta temporada: no entra) y Traoré (sin remates a puerta medidos).",
+          "riesgo": "El Slovan juega en casa y puede salir algo más. Si el Shakhtar marca pronto, baja el ritmo. Cuota de Winamax.",
+          "alternativa": "Slovan: menos de 3,5 córners (72 %)"
+        },
+        {
+          "ref": "ars-rma",
+          "tipo": "clasica"
+        },
+        {
+          "id": "ars-rma-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "Champions League",
+          "local": "Arsenal",
+          "visitante": "Real Madrid",
+          "seleccion": "Más de 8,5 córners en el partido",
+          "mercado": "Córners",
+          "cuota": 1.46,
+          "prob": 0.74,
+          "motivo": "En Champions el Arsenal saca 5,6 córners por partido y el Madrid 6,2: los dos atacan mucho por banda. Unos 11 esperados. He mirado tarjetas (Jablonski, sin dato fiable de esta temporada: no entra), Mbappé (duda: no entra) y los remates a puerta del Arsenal (bien, pero sin Saka).",
+          "riesgo": "Partido grande que puede salir trabado. Sin Saka, el Arsenal pierde centros por la derecha. Cuota de Winamax.",
+          "alternativa": "Arsenal: más de 3,5 remates a puerta (74 %)"
+        },
+        {
+          "ref": "psv-atm",
+          "tipo": "clasica"
+        },
+        {
+          "ref": "bvb-int",
+          "tipo": "clasica"
+        },
+        {
+          "id": "bvb-int-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "Champions League",
+          "local": "Borussia Dortmund",
+          "visitante": "Inter",
+          "seleccion": "Menos de 4,5 tarjetas en el partido",
+          "mercado": "Tarjetas",
+          "cuota": 1.43,
+          "prob": 0.74,
+          "motivo": "Arbitra Michael Oliver, que esta temporada saca 3,22 amarillas por partido en la Premier (9 partidos, un 26 % por debajo de la media). Es un partido de fútbol, sin rivalidad. He mirado los córners (igualados: poco claro) y a Guirassy (1,5 remates a puerta por partido en liga, pero sin el % de partidos con 1 o más; lección del 04/12).",
+          "riesgo": "Muestra del árbitro pequeña (9 partidos). Si el partido se calienta o hay roja, se pasa. Cuota de Winamax.",
+          "alternativa": "Guirassy: 1 o más remates a puerta (72 %)"
+        },
+        {
+          "ref": "liv-por",
+          "tipo": "clasica"
+        },
+        {
+          "id": "liv-por-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "Champions League",
+          "local": "Liverpool",
+          "visitante": "Oporto",
+          "seleccion": "Más de 2,5 tarjetas en el partido",
+          "mercado": "Tarjetas",
+          "cuota": 1.32,
+          "prob": 0.7,
+          "motivo": "Arbitra Serdar Gözübüyük: 3,6 amarillas por partido esta temporada en la Eredivisie (la media de la liga es 3,19). El Oporto tiene mediocentros que ven muchas (Varela, Rosario) y tendrá que defender. He mirado los córners del Liverpool (puede ir ganando: lección del 05/12) e Isak (sin remates a puerta por partido actualizados).",
+          "riesgo": "Número de partidos del árbitro no confirmado. Cuota de Winamax.",
+          "alternativa": "Isak: 1 o más remates a puerta (72 %)"
+        },
+        {
+          "ref": "rcl-bod",
+          "tipo": "clasica"
+        },
+        {
+          "id": "rcl-bod-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "Champions League",
+          "local": "Lens",
+          "visitante": "Bodø/Glimt",
+          "seleccion": "Lens: igual o más córners que el Bodø (Lens +0,5)",
+          "mercado": "Hándicap de córners",
+          "cuota": 1.42,
+          "prob": 0.75,
+          "motivo": "El Lens saca 5,8 córners por partido en Champions y el Bodø 3,8 (4,0 fuera). El Lens tiene que ganar y tendrá el balón. He mirado a Thauvin (1,2 remates a puerta por partido, sin el % de partidos) y tarjetas (Makkelie, 2,56 por partido: pocas).",
+          "riesgo": "Va ligado al pick de córners del partido. Cuota de Winamax.",
+          "alternativa": "Thauvin: 1 o más remates a puerta (68 %)"
+        },
+        {
+          "ref": "lask-fen",
+          "tipo": "clasica"
+        },
+        {
+          "id": "lask-fen-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "Champions League",
+          "local": "LASK",
+          "visitante": "Fenerbahçe",
+          "seleccion": "Más de 7,5 córners en el partido",
+          "mercado": "Córners",
+          "cuota": 1.22,
+          "prob": 0.74,
+          "motivo": "En Champions los partidos del LASK suman 9,8 córners (3,6 a favor y 6,2 en contra) y los del Fenerbahçe, 10,4 (4,0 y 6,4); el Fenerbahçe fuera, 12. Unos 10 esperados. He mirado tarjetas (Pinheiro, sin dato de esta temporada: no entra) y a Muriqi (1,2 remates a puerta por partido, sin el % de partidos).",
+          "riesgo": "Si uno marca pronto y el otro no reacciona, se puede quedar en 7. Cuota de Winamax.",
+          "alternativa": "Muriqi: 1 o más remates a puerta (68 %)"
+        },
+        {
+          "ref": "vfb-lil",
+          "tipo": "clasica"
+        },
+        {
+          "id": "vfb-lil-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "Champions League",
+          "local": "Stuttgart",
+          "visitante": "Lille",
+          "seleccion": "Más de 1,5 goles en el partido",
+          "mercado": "Goles totales",
+          "cuota": 1.12,
+          "prob": 0.72,
+          "motivo": "El pick ya es de córners, así que la otra va a goles. El Stuttgart ha encajado en sus últimos 13 partidos de Champions en casa y perdió 2-5 en Elversberg el sábado; el Lille marca y encaja (3 de 5 con gol de los dos). He mirado tarjetas (Rumšas, sin dato de esta temporada) y Undav o Demirović (titularidad no segura).",
+          "riesgo": "Estimada a partir de la línea de 2,5 (1 / (prob x 1,06)). El Stuttgart puede jugar con miedo.",
+          "alternativa": "Lille: menos de 3,5 córners (68 %)"
+        }
+      ]
+    }
+  ]
+}
