@@ -3,7 +3,7 @@
 Desde el 03/12/2026. El usuario quiere aprovechar los datos de jugadores, córners, tarjetas y remates de Winamax, que antes casi no se usaban. Este archivo manda: si el prompt de la rutina dice otra cosa sobre la soñadora, vale lo de aquí.
 
 ## Qué es
-Una combinada de capricho (la web pone el 1 % de la banca, aparte de los dobles) con DOS selecciones por cada partido bueno del día (los mismos partidos que «La soñadora» de las combinadas):
+Una combinada de capricho (la web pone el 1 % de la banca, aparte de los dobles) con DOS selecciones por partido, en los partidos MÁS CLAROS del día: **como mucho 4 partidos y 8 selecciones** (desde el 11/12/2026: con 12-27 selecciones se ganó 1 de 6, aunque las especiales acertaban el 75 %). Cada selección cumple las reglas duras de aprendizaje.md (cuota mínima 1,25 también aquí) y `python3 revisar.py` lo comprueba:
 
 1. **La clásica**: el pick del partido (quién gana, empate no válido, doble oportunidad, goles, ambos marcan…). Si ya está en `picks`, va como `{"ref": "id-del-pick", "tipo": "clasica"}`.
 2. **La especial**: la MÁS SÓLIDA de TODO el resto de mercados. No te quedes en uno solo: repasa SIEMPRE, partido a partido, todo lo que haya en `data/cuotas/AAAA-MM-DD-winamax.json` y en las webs de estadísticas:
@@ -29,7 +29,8 @@ Una combinada de capricho (la web pone el 1 % de la banca, aparte de los dobles)
     {"ref": "juv-sas", "tipo": "clasica"},
     {"id": "juv-sas-es", "tipo": "especial", "hora": "21:00", "competicion": "...", "local": "...", "visitante": "...",
      "seleccion": "Juventus: más de 4,5 remates a puerta", "mercado": "Remates a puerta (equipo)", "cuota": 1.13, "prob": 0.8,
-     "motivo": "...", "riesgo": "...", "alternativa": "..."}
+     "motivo": "...", "riesgo": "...", "alternativa": "...",
+     "checks": {"bajas": "...", "faltan_9_o_creador": "ninguno", "favorito_bajas_3_o_mas": false, "copa_con_rotacion": false}}
   ]
 }]
 ```
