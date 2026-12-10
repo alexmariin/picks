@@ -110,6 +110,14 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
             err(donde, "a un equipo le falta su 9 o su creador: 'más goles' como mucho al 70 %")
         if en_segura:
             err(donde, "con el 9 o el creador de un equipo fuera, 'más goles' no va en 'la segura'")
+    # R11: "menos goles" nunca si un equipo está obligado a ganar (desde el 11/12/2026: irl-kos 15/11 y get-esc 10/12)
+    sel = p.get("seleccion", "").lower()
+    if m in GOLES and ("menos de" in sel or "no marca" in sel):
+        oblig = c.get("obligado_a_ganar")
+        if not isinstance(oblig, bool):
+            err(donde, "'menos goles' sin checks.obligado_a_ganar (true si alguno de los dos TIENE que ganar)")
+        elif oblig:
+            err(donde, "un equipo está obligado a ganar: nada de 'menos goles' (tendrá que salir y el partido se rompe)")
     # R5: copa con rotación: nada de goles
     if c.get("copa_con_rotacion") is True and m in GOLES:
         err(donde, "copa con el favorito rotando: nada de mercados de goles (como mucho gana o gana o empate)")
