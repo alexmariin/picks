@@ -241,6 +241,11 @@ button, input, select { font: inherit; color: inherit; }
 .bol-h .q span { display: block; font-size: 11.5px; color: var(--muted); }
 .bol-h .q b { font-size: 26px; line-height: 1; color: var(--ink); }
 .bol.oro .bol-h .q { background: var(--acc); } .bol.oro .bol-h .q b, .bol.oro .bol-h .q span { color: var(--acc-ink); }
+.conf { display: inline-flex; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--panel-3); color: var(--ink-2); margin-right: 4px; }
+.conf.alta { background: var(--acc-soft); color: var(--pend); } .conf.maxima { background: var(--acc); color: var(--acc-ink); }
+.bol.crear::before { background: var(--navy-3); }
+.crear-m { margin: 10px 16px 0 18px; padding: 10px 12px; border-radius: var(--r-s); background: var(--panel-2); font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+.crear-m b { color: var(--ink); }
 .est { display: inline-flex; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--pend-soft); color: var(--pend); }
 .est.ganada { background: var(--win-soft); color: var(--win); } .est.perdida { background: var(--lose-soft); color: var(--lose); } .est.nula { background: var(--panel-3); color: var(--void); }
 .legs { list-style: none; margin: 0; padding: 0 16px 0 18px; }
@@ -418,7 +423,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
 </nav>
 <script>
 (() => {
-  const DEF_CFG = { banca_inicial: 50, banca_desde: "", kelly_fraccion: 0.25, peso_mi_estimacion: 0.5, tope_simple: 0.05, tope_combinada: 0.02, tope_diario: 0.25, margen_casa: 0.05, stake_doble: 0.03, max_dobles: 4, dobles_desde: "2026-11-12", sonadora_dobles: 1, sonadora_remates_pct: 0.01 };
+  const DEF_CFG = { banca_inicial: 50, banca_desde: "", kelly_fraccion: 0.25, peso_mi_estimacion: 0.5, tope_simple: 0.05, tope_combinada: 0.02, tope_diario: 0.25, margen_casa: 0.05, stake_doble: 0.03, stake_conf: { media: 0.02, alta: 0.03, maxima: 0.04 }, conf_desde: "2026-12-12", max_dobles: 4, dobles_desde: "2026-11-12", sonadora_dobles: 1, sonadora_remates_pct: 0.01 };
   const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
   const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const st = { dias: [], apuestas: [], cfg: DEF_CFG, fecha: null, mes: null, cargado: false, error: null, puedeEscribir: true, db: null, borrarPend: null };
@@ -556,24 +561,36 @@ table.t tbody tr:hover { background: var(--panel-2); }
       </ul></section>`;
   }
 
-  // importe de cada doble: % fijo de la banca, redondeado a 0,50 €, sin pasar del tope diario
-  function importeDoble(ds, b) {
-    const cfg = st.cfg; let imp = redondeo(b.saldo * cfg.stake_doble);
-    const lim = b.saldo * cfg.tope_diario;
-    if (imp * ds.length > lim && ds.length) imp = Math.max(1, Math.floor(lim / ds.length * 2) / 2);
-    return imp;
+  // importe de cada doble o «crear apuesta»: hasta el 11/12/2026, 3 % fijo; desde el 12/12/2026, según la confianza
+  // (media 2 %, alta 3 %, máxima 4 %). Redondeado a 0,50 € y, si entre todas pasan del tope diario, se recortan en proporción.
+  const CONF_TXT = { media: "Confianza media", alta: "Confianza alta", maxima: "Confianza máxima" };
+  function confianzaDe(x, fecha) {
+    if (fecha < st.cfg.conf_desde) return "";
+    if (CONF_TXT[x.confianza]) return x.confianza;
+    const [mx, al] = x.crear ? [0.72, 0.64] : [0.60, 0.52];  // mismos umbrales que revisar.py
+    return x.pa >= mx ? "maxima" : x.pa >= al ? "alta" : "media";
   }
+  function importesDobles(ds, b, fecha) {
+    const cfg = st.cfg;
+    const pcts = ds.map(x => { const c = confianzaDe(x, fecha); return c ? cfg.stake_conf[c] : cfg.stake_doble; });
+    let imps = pcts.map(p => redondeo(b.saldo * p));
+    const lim = b.saldo * cfg.tope_diario, tot = imps.reduce((t, v) => t + v, 0);
+    if (tot > lim && tot) imps = imps.map(v => Math.max(1, Math.floor(v * lim / tot * 2) / 2));
+    ds.forEach((x, i) => { x.imp = imps[i]; x.pctB = pcts[i]; x.conf = confianzaDe(x, fecha); });
+    return imps.reduce((t, v) => t + v, 0);
+  }
+  const nombreDoble = x => x.crear ? `Crear apuesta ${x.n}` : `Doble ${x.n}`;
 
   function boletoLateral(raw, b) {
-    const ds = doblesDelDia(raw), imp = importeDoble(ds, b);
-    const pot = ds.reduce((t, x) => t + imp * x.cuotaPub, 0);
-    const items = ds.map(x => `<li><b>Doble ${x.n}${x.estado !== "pendiente" ? ` · <span class="${x.estado === "ganada" ? "pos" : x.estado === "perdida" ? "neg" : "muted"}">${EST_TXT[x.estado]}</span>` : ""}</b><span class="c">${cuo(x.cuota)}</span>
-      <span class="s">${x.lista.map(p => esc(p.seleccion)).join(" + ")}</span></li>`).join("");
+    const ds = doblesDelDia(raw), total = importesDobles(ds, b, raw.fecha);
+    const pot = ds.reduce((t, x) => t + x.imp * x.cuotaPub, 0);
+    const items = ds.map(x => `<li><b>${nombreDoble(x)}${x.estado !== "pendiente" ? ` · <span class="${x.estado === "ganada" ? "pos" : x.estado === "perdida" ? "neg" : "muted"}">${EST_TXT[x.estado]}</span>` : ""}</b><span class="c">${cuo(x.cuota)}</span>
+      <span class="s">${x.lista.map(p => esc(p.seleccion)).join(" + ")} · ${eur(x.imp)}</span></li>`).join("");
     return `<section class="panel slip"><div class="panel-h">Boleto del día<span class="r">${fechaCorta(raw.fecha)}</span></div>
       ${ds.length ? `<ul class="slip-l">${items}</ul>
         <div class="slip-t">
-          <div><span>Apuestas</span><strong>${ds.length} × ${eur(imp)}</strong></div>
-          <div><span>Total en juego</span><strong>${eur(imp * ds.length)}</strong></div>
+          <div><span>Apuestas</span><strong>${ds.length}</strong></div>
+          <div><span>Total en juego</span><strong>${eur(total)}</strong></div>
           <div class="ret"><span>Si aciertan todos</span><strong>${eur(pot)}</strong></div>
         </div>
         ${vista() === "dobles" ? "" : `<a class="slip-go" href="#dobles">Ver los dobles</a>`}`
@@ -745,7 +762,10 @@ table.t tbody tr:hover { background: var(--panel-2); }
   // Si el día trae "dobles" (los elige la rutina), se usan; si no, se emparejan solos por fiabilidad corregida.
   function doblesDelDia(dia) {
     const cfg = st.cfg, porId = Object.fromEntries((dia.picks || []).map(p => [p.id, p]));
-    let pares = (dia.dobles || []).map(x => ({ id: x.id, ids: x.picks || [] }));
+    // «crear apuesta» (desde el 12/12/2026): dos patas del mismo partido que van juntas, con su cuota conjunta y su prob conjunta
+    let pares = (dia.dobles || []).map(x => x.tipo === "crear"
+      ? { ...x, crear: true, patas: (x.patas || []).map(pt => pt.ref ? { ...porId[pt.ref], ...pt, id: pt.ref } : pt) }
+      : { id: x.id, ids: x.picks || [], confianza: x.confianza });
     if (!pares.length && dia.fecha < "2026-11-17") {
       // emparejado antiguo: se deja igual para no cambiar el historial ya publicado
       const cand = (dia.picks || []).filter(p => p.cuota >= 1.2).map(p => ({ id: p.id, pa: probAj(p.prob, p.cuota, cfg) }))
@@ -766,12 +786,18 @@ table.t tbody tr:hover { background: var(--panel-2); }
     }
     // el tope de 4 dobles empieza el 26/11/2026; los días anteriores conservan todos sus dobles (y las apuestas apuntadas)
     return pares.slice(0, dia.fecha >= "2026-11-26" ? cfg.max_dobles : 8).map((x, i) => {
+      if (x.crear) {
+        const lista = x.patas.filter(p => p && p.seleccion);
+        const estado = estadoComb(lista), cuotaPub = +x.cuota || lista.reduce((t, p) => t * (p.cuota || 1), 1);
+        return { id: x.id, n: i + 1, crear: true, lista, estado, pa: probAj(x.prob || 0.6, cuotaPub, cfg), cuota: cuotaPub, cuotaPub,
+          confianza: x.confianza, motivo: x.motivo, estimada: !!x.cuota_estimada };
+      }
       const lista = x.ids.map(id => porId[id]).filter(Boolean);
       const estado = estadoComb(lista);
       const cuotaPub = lista.reduce((t, p) => t * p.cuota, 1);
       const cuotaFinal = lista.filter(p => p.resultado !== "nulo").reduce((t, p) => t * p.cuota, 1);
       const pa = lista.reduce((t, p) => t * probAj(p.prob, p.cuota, cfg), 1);
-      return { id: x.id, n: i + 1, lista, estado, pa, cuota: estado === "ganada" ? cuotaFinal : cuotaPub, cuotaPub, auto: !(dia.dobles || []).length };
+      return { id: x.id, n: i + 1, lista, estado, pa, cuota: estado === "ganada" ? cuotaFinal : cuotaPub, cuotaPub, confianza: x.confianza, auto: !(dia.dobles || []).length };
     }).filter(x => x.lista.length === 2);
   }
   // La soñadora de los dobles: todos los picks de los dobles del día en una sola combinada (solo si hay 2 dobles o más).
@@ -787,12 +813,17 @@ table.t tbody tr:hover { background: var(--panel-2); }
   }
   const redondeo = v => Math.max(1, Math.round(v * 2) / 2);
   function vistaDobles(dia, b) {
-    const cfg = st.cfg, ds = doblesDelDia(dia), imp = importeDoble(ds, b), total = imp * ds.length;
+    const cfg = st.cfg, ds = doblesDelDia(dia), total = importesDobles(ds, b, dia.fecha);
+    const imp = ds.length ? ds[0].imp : 0, mismo = ds.every(x => x.imp === imp);
     const cards = ds.map(x => boleto({
-      titulo: `Doble ${x.n}`, sub: x.estado === "pendiente" ? `Si aciertan las dos, cobras ${eur(imp * x.cuotaPub)}` : "",
+      cls: x.crear ? "crear" : "",
+      titulo: nombreDoble(x),
+      sub: [x.conf ? `<span class="conf ${x.conf}">${CONF_TXT[x.conf]}</span>` : "",
+        x.crear ? `Las dos del mismo partido, en «Crear apuesta» de Winamax${x.estimada ? ". Cuota estimada: mira la real antes de jugarla" : ""}.` : ""].filter(Boolean).join(" "),
       cuota: x.cuota, estado: estadoVisible(x.estado, x.lista), lista: x.lista,
-      pie: [["Acierta", pct(x.pa), "estimación corregida"], ["Apostar", eur(imp), `${Math.round(cfg.stake_doble * 100)} % de la banca`], ["Cobras", eur(imp * x.cuotaPub), "si aciertan las dos", "ret"]],
-      form: formJugar("doble", dia.fecha + "-" + x.id, `Doble ${x.n}: ${x.lista.map(p => p.seleccion).join(" + ")}`, imp, x.cuotaPub, x.pa),
+      pie: [["Acierta", pct(x.pa), "estimación corregida"], ["Apostar", eur(x.imp), `${Math.round(x.pctB * 100)} % de la banca`], ["Cobras", eur(x.imp * x.cuotaPub), "si aciertan las dos", "ret"]],
+      form: (x.crear && x.motivo ? `<p class="crear-m"><b>Por qué van juntas.</b> ${esc(x.motivo)}</p>` : "")
+        + formJugar("doble", dia.fecha + "-" + x.id, `${nombreDoble(x)}: ${x.lista.map(p => p.seleccion).join(" + ")}`, x.imp, x.cuotaPub, x.pa),
     })).join("");
     const so = sonadoraDobles(dia, ds), impS = cfg.sonadora_dobles_pct ? redondeo(b.saldo * cfg.sonadora_dobles_pct) : cfg.sonadora_dobles;
     const cardSo = so ? boleto({
@@ -814,14 +845,15 @@ table.t tbody tr:hover { background: var(--panel-2); }
       </div>
       <div class="panel-b"><p class="pie-n">La soñadora de los dobles, a 1 € cada día: <b>${rs.gan}–${rs.per}</b>${rs.pen ? ` (${rs.pen} pendiente${rs.pen > 1 ? "s" : ""})` : ""} · neto <b class="${signo(rs.neto)}">${eurS(rs.neto)}</b></p></div></section>`;
     return tiraDias(dia) + cab({
-      chip: "Método: dobles", titulo: "Los <em>dobles</em> del día", sub: `${fechaLarga(dia.fecha)} · parejas de picks, mismo importe en cada una`,
-      kpis: [kpi("Dobles", ds.length, `máximo ${cfg.max_dobles}`), kpi("Por doble", eur(imp), `${Math.round(cfg.stake_doble * 100)} % de la banca`, "acc"),
+      chip: "", titulo: "Los dobles del día", sub: dia.fecha >= cfg.conf_desde ? `${fechaLarga(dia.fecha)}. Dobles de dos partidos y «crear apuesta» de uno, con el importe según la confianza.` : `${fechaLarga(dia.fecha)}. Parejas de picks, mismo importe en cada una.`,
+      kpis: [kpi("Apuestas", ds.length, `máximo ${cfg.max_dobles}`), mismo ? kpi("Por apuesta", eur(imp), `${Math.round((ds[0] ? ds[0].pctB : cfg.stake_doble) * 100)} % de la banca`, "acc") : kpi("Por apuesta", `${eur(Math.min(...ds.map(x => x.imp)))}–${eur(Math.max(...ds.map(x => x.imp)))}`, "según la confianza", "acc"),
         kpi("En juego", eur(total), `${b.saldo ? Math.round(total / b.saldo * 100) : 0} % de la banca`), kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
     }) + (ds.length ? `<div class="boletos">${cards}${cardSo}</div>` : `<section class="panel vacio"><h2>Hoy no hay dobles</h2><p class="muted">Ningún pick cumple los requisitos (fiabilidad ≥ 62 % y cuota ≥ 1,30).</p></section>`)
       + seguimiento + `<section class="panel reglas"><div class="panel-h">Reglas del método</div><div class="panel-b"><ul>
-        <li>Cada pick va como mucho en un doble, y nunca dos del mismo partido.</li>
-        <li>Mismo importe en todos: el ${Math.round(cfg.stake_doble * 100)} % de la banca actual, redondeado a 0,50 €. Si la banca sube, sube; si baja, baja. Nunca se recarga para recuperar.</li>
-        <li>Máximo ${cfg.max_dobles} dobles al día y nunca más del ${Math.round(cfg.tope_diario * 100)} % de la banca en juego.</li>
+        <li>Doble: dos picks de partidos distintos. Cada pick va como mucho en una apuesta.</li>
+        <li>Crear apuesta (desde el 12/12/2026): dos selecciones del mismo partido que van de la mano, como «gana y menos de 4,5 goles». Cuota conjunta entre 1,55 y 2,00. Se juega en «Crear apuesta» de Winamax.</li>
+        <li>Importe según la confianza (desde el 12/12/2026): media el ${Math.round(cfg.stake_conf.media * 100)} %, alta el ${Math.round(cfg.stake_conf.alta * 100)} % y máxima el ${Math.round(cfg.stake_conf.maxima * 100)} % de la banca actual, redondeado a 0,50 €. Antes era un ${Math.round(cfg.stake_doble * 100)} % fijo. Nunca se recarga para recuperar.</li>
+        <li>Máximo ${cfg.max_dobles} apuestas al día entre dobles y crear apuesta, y nunca más del ${Math.round(cfg.tope_diario * 100)} % de la banca en juego.</li>
         <li>Si en tu casa la cuota del doble sale más de un 10 % por debajo de la de aquí, no lo juegues.</li>
         <li>Apunta cada doble con «La he jugado» y la cuota real: se cierra solo con los resultados.</li>
         <li>Cuota mínima de cada pick: 1,25. Por debajo se acierta igual pero no paga (decisión del 10/12/2026).</li>
@@ -1023,7 +1055,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
           : `<div class="panel-b"><p class="muted" style="margin:0">Todavía no has guardado ninguna apuesta. En cada doble o combinada pulsa «La he jugado».</p></div>`}
       </section>
       <section class="panel reglas"><div class="panel-h">Cómo se calcula cuánto apostar</div><div class="panel-b"><ul>
-        <li>Dobles: el ${Math.round(cfg.stake_doble * 100)} % de la banca en cada uno, máximo ${cfg.max_dobles} al día.</li>
+        <li>Dobles y crear apuesta: según la confianza, el ${Math.round(cfg.stake_conf.media * 100)} %, ${Math.round(cfg.stake_conf.alta * 100)} % o ${Math.round(cfg.stake_conf.maxima * 100)} % de la banca en cada una (hasta el 11/12/2026, un ${Math.round(cfg.stake_doble * 100)} % fijo). Máximo ${cfg.max_dobles} al día.</li>
         <li>Para simples y combinadas, corrijo mi probabilidad acercándola a la que da la cuota (mitad y mitad), porque mis estimaciones suelen ser optimistas.</li>
         <li>Si probabilidad × cuota no pasa de 1, no hay valor: 0 €, aunque parezca segura.</li>
         <li>Importe = ¼ de Kelly sobre la banca actual. Topes: ${Math.round(cfg.tope_simple * 100)} % por apuesta simple, ${Math.round(cfg.tope_combinada * 100)} % por combinada y ${Math.round(cfg.tope_diario * 100)} % en total al día.</li>
