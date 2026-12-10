@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b3b2c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Picks">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6c90e'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23fff'/%3E%3Cpath d='M16 10l5 3.6-1.9 5.9h-6.2L11 13.6z' fill='%23000'/%3E%3C/svg%3E">
+<title>Picks del día</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Picks · sportsbook. Barra superior verde oscuro con acento ámbar, contenido en paneles claros y densos
+   (filas de evento con la cuota en botón), boleto lateral en escritorio. Tema claro y oscuro. */
+:root {
+  --top: #0b3b2c; --top-2: #124a37; --top-3: #1a5c45; --top-ink: #ffffff; --top-ink-2: #b9d3c8;
+  --acc: #f6c90e; --acc-ink: #1b1600; --acc-soft: #fff6cc;
+  --bg: #e6eae8; --panel: #ffffff; --panel-2: #f5f7f6; --panel-3: #edf1ef; --line: #dbe1de; --line-2: #c9d2ce;
+  --ink: #15201b; --ink-2: #44534c; --muted: #77867f;
+  --odd-bg: #eef2f0; --odd-bg-h: #e2e9e5; --odd-ink: #0a6a46;
+  --win: #11975a; --win-soft: #e3f5ec; --lose: #d23b3b; --lose-soft: #fbe9e9; --pend: #b07c00; --pend-soft: #fdf3d6; --void: #6b7a73;
+  --liga: #2b3a34; --liga-ink: #ffffff;
+  --shadow: 0 1px 2px rgba(10, 30, 22, .08), 0 2px 8px rgba(10, 30, 22, .05);
+  --r: 6px;
+  --mono: "Barlow Condensed", "Inter", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --top: #0a2c21; --top-2: #0f3a2c; --top-3: #164c3a; --top-ink-2: #9fc2b4;
+    --acc-soft: #3a3210;
+    --bg: #0c1311; --panel: #141d19; --panel-2: #18231e; --panel-3: #1d2a24; --line: #24322c; --line-2: #2f3f38;
+    --ink: #e8efeb; --ink-2: #b3c2bb; --muted: #7d8e86;
+    --odd-bg: #1d2a24; --odd-bg-h: #24352d; --odd-ink: #5fe0a2;
+    --win: #34c47e; --win-soft: #14301f; --lose: #f06464; --lose-soft: #3a1b1b; --pend: #e2b23b; --pend-soft: #33290d; --void: #8c9b94;
+    --liga: #1f2c26;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --top: #0a2c21; --top-2: #0f3a2c; --top-3: #164c3a; --top-ink-2: #9fc2b4; --acc-soft: #3a3210;
+  --bg: #0c1311; --panel: #141d19; --panel-2: #18231e; --panel-3: #1d2a24; --line: #24322c; --line-2: #2f3f38;
+  --ink: #e8efeb; --ink-2: #b3c2bb; --muted: #7d8e86; --odd-bg: #1d2a24; --odd-bg-h: #24352d; --odd-ink: #5fe0a2;
+  --win: #34c47e; --win-soft: #14301f; --lose: #f06464; --lose-soft: #3a1b1b; --pend: #e2b23b; --pend-soft: #33290d; --void: #8c9b94;
+  --liga: #1f2c26; --shadow: 0 1px 2px rgba(0, 0, 0, .4); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; font-feature-settings: "tnum"; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+.muted { color: var(--muted); } .xs { font-size: 12px; } .pos { color: var(--win); } .neg, .rojo { color: var(--lose); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---- barra superior ---- */
+.top { background: var(--top); color: var(--top-ink); position: sticky; top: 0; z-index: 20; box-shadow: 0 1px 0 rgba(0,0,0,.25); }
+.top-in { max-width: 1320px; margin: 0 auto; padding: 0 16px; height: 54px; display: flex; align-items: center; gap: 16px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--top-ink); }
+.marca svg { width: 30px; height: 30px; flex: none; }
+.marca b { font: 800 22px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
+.marca b i { font-style: normal; color: var(--acc); }
+.marca small { display: block; font: 600 10px/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--top-ink-2); margin-top: 3px; }
+.cuenta { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.cuenta .c-b { text-align: right; line-height: 1.1; text-decoration: none; padding: 6px 10px; border-radius: var(--r); background: var(--top-2); }
+.cuenta .c-b span { display: block; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--top-ink-2); }
+.cuenta .c-b strong { font: 700 17px/1.1 var(--mono); }
+.cuenta .c-b.jugado strong { color: var(--acc); }
+.tabs-bar { background: var(--top-2); border-top: 1px solid rgba(255,255,255,.06); }
+.tabs { max-width: 1320px; margin: 0 auto; padding: 0 8px; display: flex; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a { flex: none; padding: 12px 16px 11px; color: var(--top-ink-2); text-decoration: none; font: 700 13px/1 Inter, sans-serif; letter-spacing: .03em; text-transform: uppercase; border-bottom: 3px solid transparent; white-space: nowrap; }
+.tabs a:hover { color: #fff; background: var(--top-3); }
+.tabs a.on { color: #fff; border-bottom-color: var(--acc); }
+.tabs a .n { display: inline-block; min-width: 18px; padding: 2px 5px; margin-left: 6px; border-radius: 9px; background: var(--acc); color: var(--acc-ink); font-size: 11px; text-align: center; }
+.tabs a .n.nuevo { font-size: 9px; letter-spacing: .06em; }
+.tipo-l { display: inline-block; margin-right: 6px; padding: 2px 6px; border-radius: 4px; font: 800 9.5px/1.3 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px; background: var(--line, rgba(127,127,127,.18)); color: var(--muted); }
+.leg-t b .tipo-l { display: inline-block; font-size: 9.5px; color: var(--muted); white-space: nowrap; overflow: visible; }
+.leg-t b .tipo-l.remates { color: var(--acc-ink); }
+.tipo-l.remates { background: var(--acc); color: var(--acc-ink); }
+.son-p { padding: 8px 14px 2px; font: 800 11px/1.2 Inter, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); border-top: 1px solid var(--line, rgba(127,127,127,.18)); }
+.son-p:first-of-type { border-top: 0; }
+
+/* ---- estructura ---- */
+.shell { max-width: 1320px; margin: 0 auto; padding: 14px 16px 40px; display: grid; grid-template-columns: 220px minmax(0, 1fr) 300px; gap: 14px; align-items: start; }
+.lado { position: sticky; top: 112px; display: grid; gap: 12px; }
+#app { min-width: 0; display: grid; gap: 14px; }
+@media (max-width: 1180px) { .shell { grid-template-columns: 200px minmax(0, 1fr); } .lado.der { display: none; } }
+@media (max-width: 860px) { .shell { grid-template-columns: minmax(0, 1fr); padding: 10px 10px 90px; } .lado { display: none; } }
+
+.panel { background: var(--panel); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; }
+.panel-h { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--panel-3); border-bottom: 1px solid var(--line); font: 700 12px/1.2 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.panel-h .r { margin-left: auto; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.panel-b { padding: 14px; }
+.panel-b > p:first-child { margin-top: 0; }
+
+/* lateral izquierdo */
+.menu { list-style: none; margin: 0; padding: 4px 0; }
+.menu button, .menu a { width: 100%; display: flex; align-items: center; gap: 8px; padding: 9px 14px; border: 0; background: none; text-align: left; cursor: pointer; text-decoration: none; color: var(--ink); font-size: 13px; }
+.menu button:hover, .menu a:hover { background: var(--panel-2); }
+.menu .on { background: var(--acc-soft); box-shadow: inset 3px 0 0 var(--acc); font-weight: 700; }
+.menu .cnt { margin-left: auto; font-size: 12px; color: var(--muted); }
+.menu .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line-2); flex: none; }
+.menu .dot.v { background: var(--win); } .menu .dot.r { background: var(--lose); } .menu .dot.p { background: var(--pend); }
+
+/* cabecera de página */
+.cab { background: linear-gradient(100deg, var(--top) 0%, var(--top-2) 60%, var(--top-3) 100%); color: #fff; border-radius: var(--r); padding: 16px 18px; position: relative; overflow: hidden; }
+.cab::after { content: ""; position: absolute; right: -60px; top: -60px; width: 260px; height: 260px; border-radius: 50%; border: 34px solid rgba(255,255,255,.04); }
+.cab-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; position: relative; z-index: 1; }
+.cab h1 { margin: 0; font: 800 26px/1.05 var(--mono); letter-spacing: .02em; text-transform: uppercase; }
+.cab h1 em { font-style: normal; color: var(--acc); }
+.cab .sub { margin: 4px 0 0; color: var(--top-ink-2); font-size: 13px; position: relative; z-index: 1; }
+.cab .chip-l { font: 700 10px/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; padding: 5px 8px; border-radius: 3px; background: var(--acc); color: var(--acc-ink); }
+.cab .sel { margin-left: auto; }
+.cab .sel select { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); color: #fff; border-radius: var(--r); padding: 6px 10px; }
+.cab .sel select option { color: #000; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-top: 14px; background: rgba(255,255,255,.12); border-radius: var(--r); overflow: hidden; position: relative; z-index: 1; }
+.kpis.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kpi { background: rgba(5, 25, 18, .35); padding: 10px 12px; min-width: 0; }
+.kpi-l { display: block; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--top-ink-2); }
+.kpi-v { display: block; font: 700 22px/1.15 var(--mono); margin-top: 3px; white-space: nowrap; }
+.kpi-v.acc { color: var(--acc); } .kpi-v.pos { color: #6ff0ae; } .kpi-v.neg { color: #ff9a9a; }
+.kpi-s { display: block; font-size: 11px; color: var(--top-ink-2); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 640px) { .kpis, .kpis.tres { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cab h1 { font-size: 22px; } }
+.nota-dia { margin: 12px 0 0; border-radius: var(--r); background: rgba(0,0,0,.18); color: #dfece6; font-size: 12.5px; position: relative; z-index: 1; }
+.nota-dia > summary { list-style: none; cursor: pointer; padding: 8px 12px; font-weight: 700; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--top-ink-2); display: flex; align-items: center; gap: 8px; }
+.nota-dia > summary::-webkit-details-marker { display: none; }
+.nota-dia > summary::after { content: "+"; margin-left: auto; font-size: 16px; line-height: 1; color: var(--acc); }
+.nota-dia[open] > summary::after { content: "−"; }
+.nota-dia p { margin: 0; padding: 0 12px 10px; line-height: 1.5; }
+
+/* tira de días */
+.dias { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; }
+.dias::-webkit-scrollbar { display: none; }
+.dia { flex: none; min-width: 58px; border: 1px solid var(--line); background: var(--panel); border-radius: var(--r); padding: 6px 8px; cursor: pointer; text-align: center; line-height: 1.1; }
+.dia span { display: block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.dia b { display: block; font: 700 19px/1.1 var(--mono); }
+.dia.on { background: var(--top); border-color: var(--top); color: #fff; } .dia.on span { color: var(--acc); }
+@media (min-width: 861px) { .dias { display: none; } }
+
+/* ---- lista de eventos ---- */
+.liga-h { display: flex; align-items: center; gap: 8px; padding: 9px 14px; background: var(--liga); color: var(--liga-ink); font: 700 12.5px/1.2 Inter, sans-serif; letter-spacing: .02em; }
+.liga-h svg { width: 15px; height: 15px; flex: none; }
+.liga-h .r { margin-left: auto; font-weight: 500; opacity: .7; font-size: 12px; }
+.cols { display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1.1fr) 84px; gap: 10px; padding: 6px 14px; background: var(--panel-2); border-bottom: 1px solid var(--line); font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.cols span:last-child { text-align: center; }
+.ev { border-bottom: 1px solid var(--line); }
+.ev:last-child { border-bottom: 0; }
+.ev-f { display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1.1fr) 84px; gap: 10px; align-items: center; padding: 10px 14px; }
+.ev-h { font: 700 15px/1 var(--mono); color: var(--ink-2); }
+.ev-h small { display: block; margin-top: 4px; font: 600 10px/1 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.ev-eqs { display: grid; gap: 5px; min-width: 0; }
+.ev-eq { display: flex; align-items: center; gap: 8px; min-width: 0; font-weight: 600; }
+.ev-eq > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ev-mk { min-width: 0; }
+.ev-mk .mk { display: block; font-size: 11px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+.ev-mk .sel { display: block; font-weight: 700; color: var(--ink); }
+.odd { display: grid; place-items: center; min-height: 44px; border-radius: 4px; background: var(--odd-bg); border: 1px solid var(--line); color: var(--odd-ink); font: 700 18px/1 var(--mono); }
+.odd small { display: block; font: 600 9.5px/1 Inter, sans-serif; letter-spacing: .06em; color: var(--muted); text-transform: uppercase; margin-top: 3px; }
+.odd.valor { background: var(--acc-soft); border-color: var(--acc); color: var(--ink); }
+.ev.acierto .odd { background: var(--win-soft); border-color: var(--win); color: var(--win); }
+.ev.fallo .odd { background: var(--lose-soft); border-color: var(--lose); color: var(--lose); }
+.ev.fallo .ev-mk .sel { text-decoration: line-through; text-decoration-color: var(--lose); }
+@media (max-width: 640px) {
+  .cols { display: none; }
+  .ev-f { grid-template-columns: minmax(0, 1fr) 76px; grid-template-areas: "h h" "e o" "m o"; row-gap: 6px; }
+  .ev-h { grid-area: h; display: flex; gap: 8px; align-items: baseline; font-size: 13px; }
+  .ev-h small { margin: 0; }
+  .ev-eqs { grid-area: e; } .ev-mk { grid-area: m; } .odd { grid-area: o; align-self: stretch; }
+}
+/* escudos */
+.escudo { width: 22px; height: 22px; border-radius: 50%; display: inline-grid; place-items: center; flex: none; font: 800 8.5px/1 Inter, sans-serif; position: relative; overflow: hidden; }
+.escudo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: var(--panel); }
+.escudo.bandera img { object-fit: cover; }
+.escudo.bandera { border-radius: 3px; width: 24px; height: 17px; box-shadow: 0 0 0 1px var(--line); }
+.escudo.club { background: transparent !important; color: transparent !important; } .escudo.club img { background: transparent; }
+.bandi { width: 16px; height: 12px; object-fit: cover; border-radius: 2px; vertical-align: -1px; margin-right: 3px; box-shadow: 0 0 0 1px var(--line); }
+.bandi.club { width: 14px; height: 14px; object-fit: contain; box-shadow: none; vertical-align: -2px; }
+/* detalle desplegable del evento */
+.mas { border-top: 1px dashed var(--line); }
+.mas > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 7px 14px; font-size: 12px; color: var(--ink-2); flex-wrap: wrap; }
+.mas > summary::-webkit-details-marker { display: none; }
+.mas > summary::after { content: "Ver análisis"; margin-left: auto; font-weight: 700; color: var(--odd-ink); }
+.mas[open] > summary::after { content: "Ocultar"; }
+.mas > summary .fb { display: inline-flex; align-items: center; gap: 6px; }
+.barra { width: 70px; height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; display: inline-block; }
+.barra i { display: block; height: 100%; background: var(--win); }
+.barra.media i { background: var(--pend); } .barra.baja i { background: var(--lose); }
+.mas-b { padding: 4px 14px 14px; display: grid; gap: 10px; }
+.mas-b p { margin: 0; }
+.bloque { padding: 9px 11px; border-radius: var(--r); background: var(--panel-2); border-left: 3px solid var(--line-2); font-size: 13px; }
+.bloque b { display: block; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.bloque.riesgo { border-left-color: var(--pend); } .bloque.alt { border-left-color: var(--odd-ink); }
+.apostar-f { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; font-size: 13px; }
+.apostar-f strong { font: 700 18px/1 var(--mono); }
+.badge { display: inline-block; padding: 3px 7px; border-radius: 3px; font: 700 10.5px/1.2 Inter, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+.badge.acierto { background: var(--win); color: #fff; } .badge.fallo { background: var(--lose); color: #fff; } .badge.nulo { background: var(--void); color: #fff; }
+
+/* ---- boletos (dobles y combinadas) ---- */
+.boletos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.bol { background: var(--panel); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; border-top: 3px solid var(--top-3); }
+.bol.ganada { border-top-color: var(--win); } .bol.perdida { border-top-color: var(--lose); } .bol.nula { border-top-color: var(--void); }
+.bol.oro { border-top-color: var(--acc); background: linear-gradient(180deg, var(--acc-soft), var(--panel) 90px); }
+.bol-h { display: flex; align-items: center; gap: 10px; padding: 11px 14px 8px; }
+.bol-h h3 { margin: 0; font: 800 16px/1.1 var(--mono); letter-spacing: .03em; text-transform: uppercase; }
+.bol-h p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.bol-h .q { margin-left: auto; text-align: right; flex: none; }
+.bol-h .q span { display: block; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.bol-h .q b { font: 800 24px/1 var(--mono); color: var(--odd-ink); }
+.est { display: inline-block; padding: 3px 7px; border-radius: 3px; font: 700 10px/1.2 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; background: var(--pend-soft); color: var(--pend); }
+.est.ganada { background: var(--win); color: #fff; } .est.perdida { background: var(--lose); color: #fff; } .est.nula { background: var(--void); color: #fff; }
+.legs { list-style: none; margin: 0; padding: 0 14px; }
+.leg { display: grid; grid-template-columns: 16px minmax(0, 1fr) auto; gap: 8px; align-items: start; padding: 8px 0; border-top: 1px solid var(--line); }
+.leg-i { width: 16px; height: 16px; border-radius: 50%; margin-top: 2px; border: 2px solid var(--line-2); display: grid; place-items: center; font-size: 10px; font-weight: 800; color: #fff; }
+.leg.acierto .leg-i { background: var(--win); border-color: var(--win); } .leg.fallo .leg-i { background: var(--lose); border-color: var(--lose); } .leg.nulo .leg-i { background: var(--void); border-color: var(--void); }
+.leg-t { min-width: 0; }
+.leg-t b { display: block; font-size: 13.5px; }
+.leg-t span { display: block; font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.leg-c { font: 700 16px/1.2 var(--mono); color: var(--ink); }
+.leg.fallo .leg-t b { text-decoration: line-through; text-decoration-color: var(--lose); }
+.bol-f { margin-top: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); background: var(--panel-2); }
+.bol-f div { padding: 9px 12px; min-width: 0; }
+.bol-f div + div { border-left: 1px solid var(--line); }
+.bol-f span { display: block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.bol-f b { font: 700 17px/1.2 var(--mono); white-space: nowrap; }
+.bol-f b.ret { color: var(--odd-ink); }
+.bol-f small { display: block; font-size: 11px; color: var(--muted); }
+/* jugar */
+.jugar { border-top: 1px solid var(--line); }
+.jugar > summary { list-style: none; cursor: pointer; margin: 10px 14px; padding: 10px; border-radius: 4px; background: var(--acc); color: var(--acc-ink); text-align: center; font: 800 13px/1 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.jugar > summary::-webkit-details-marker { display: none; }
+.jugar > summary:hover { filter: brightness(.96); }
+.jugar[open] > summary { background: var(--panel-3); color: var(--ink-2); }
+.jugar form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; padding: 0 14px 12px; align-items: end; }
+.jugar label { font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); display: grid; gap: 4px; }
+.jugar input { width: 100%; padding: 9px 10px; border: 1px solid var(--line-2); border-radius: 4px; background: var(--panel); font: 700 15px/1 var(--mono); }
+.jugar input:focus { outline: 2px solid var(--acc); outline-offset: 0; border-color: var(--acc); }
+.btn { padding: 10px 14px; border: 0; border-radius: 4px; background: var(--top); color: #fff; font: 700 13px/1 Inter, sans-serif; cursor: pointer; }
+.btn:disabled { opacity: .5; }
+.ok-msg { margin: 0 14px 12px; font-size: 12px; color: var(--win); font-weight: 600; }
+.jugada { margin: 10px 14px; padding: 9px 11px; border-radius: 4px; background: var(--win-soft); color: var(--ink); font-size: 12.5px; border-left: 3px solid var(--win); }
+.jugada.perdida { background: var(--lose-soft); border-left-color: var(--lose); } .jugada.pendiente { background: var(--pend-soft); border-left-color: var(--pend); }
+.jugada a { color: var(--odd-ink); font-weight: 700; }
+
+/* ---- boleto lateral ---- */
+.slip .panel-h { background: var(--top); color: #fff; border-bottom: 0; }
+.slip .panel-h .r { color: var(--acc); }
+.slip-l { list-style: none; margin: 0; padding: 0; }
+.slip-l li { padding: 9px 14px; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; font-size: 12.5px; }
+.slip-l li b { font-size: 13px; } .slip-l li .c { font: 700 15px/1.2 var(--mono); color: var(--odd-ink); text-align: right; }
+.slip-l li .s { grid-column: 1 / -1; color: var(--muted); font-size: 11.5px; }
+.slip-t { padding: 12px 14px; display: grid; gap: 6px; background: var(--panel-2); font-size: 13px; }
+.slip-t div { display: flex; justify-content: space-between; gap: 8px; }
+.slip-t strong { font: 700 17px/1.1 var(--mono); }
+.slip-t .ret strong { color: var(--odd-ink); font-size: 20px; }
+.slip-go { display: block; margin: 0 14px 14px; padding: 11px; text-align: center; background: var(--acc); color: var(--acc-ink); border-radius: 4px; font: 800 12.5px/1 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; }
+
+/* ---- tablas, listas, varios ---- */
+.tabla-wrap { overflow-x: auto; }
+table.t { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.t th { text-align: left; padding: 8px 12px; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: var(--panel-2); border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.t td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.t tr:last-child td { border-bottom: 0; }
+table.t .num { text-align: right; font-family: var(--mono); font-size: 15px; font-weight: 700; white-space: nowrap; }
+table.t tbody tr:hover { background: var(--panel-2); }
+.chips { display: flex; gap: 4px; flex-wrap: wrap; }
+.chip { padding: 4px 8px; border-radius: 3px; border: 1px solid var(--line-2); background: var(--panel); font-size: 11.5px; font-weight: 600; cursor: pointer; }
+.chip.on.pendiente { background: var(--pend); border-color: var(--pend); color: #fff; } .chip.on.ganada { background: var(--win); border-color: var(--win); color: #fff; }
+.chip.on.perdida { background: var(--lose); border-color: var(--lose); color: #fff; } .chip.on.nula { background: var(--void); border-color: var(--void); color: #fff; }
+.chip.borrar.confirmar { background: var(--lose); color: #fff; border-color: var(--lose); }
+.chip:disabled { cursor: default; opacity: .7; }
+.historial { list-style: none; margin: 0; padding: 0; }
+.historial li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 10px 14px; border-bottom: 1px solid var(--line); border-left: 3px solid var(--pend); }
+.historial li.ganada { border-left-color: var(--win); } .historial li.perdida { border-left-color: var(--lose); } .historial li.nula { border-left-color: var(--void); }
+.historial .d { font-weight: 600; font-size: 13px; }
+.historial .n { font-size: 12px; color: var(--muted); }
+.historial .r { text-align: right; font: 700 16px/1.2 var(--mono); grid-row: span 2; align-self: center; }
+.dia-h { display: flex; align-items: center; gap: 8px; padding: 8px 14px; background: var(--panel-3); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+.dia-h .r { margin-left: auto; text-transform: none; letter-spacing: 0; font-weight: 600; }
+.totales { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1px; background: var(--line); border-bottom: 1px solid var(--line); }
+.totales div { background: var(--panel-2); padding: 9px 14px; }
+.totales span { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.totales b { font: 700 17px/1.3 var(--mono); }
+.reglas ul { margin: 0; padding: 0 0 0 18px; display: grid; gap: 6px; font-size: 13px; color: var(--ink-2); }
+.vacio { text-align: center; padding: 36px 18px; }
+.vacio h2 { margin: 0 0 6px; font: 800 20px/1.2 var(--mono); text-transform: uppercase; }
+.aviso { margin: 0; padding: 10px 14px; border-radius: var(--r); background: var(--pend-soft); color: var(--ink); font-size: 13px; border-left: 3px solid var(--pend); }
+.pie-n { font-size: 12px; color: var(--muted); margin: 0; }
+.stat-g { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); }
+.stat-g div { background: var(--panel); padding: 12px 14px; }
+.stat-g span { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.stat-g b { display: block; font: 700 22px/1.2 var(--mono); margin-top: 2px; }
+.stat-g small { color: var(--muted); font-size: 11.5px; }
+@media (max-width: 640px) { .stat-g { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* gráfica */
+.grafica { position: relative; padding: 10px 14px 14px; }
+.grafica svg { width: 100%; height: auto; display: block; }
+.grafica .grid-l { stroke: var(--line); stroke-width: 1; }
+.grafica .base-l { stroke: var(--muted); stroke-dasharray: 4 4; stroke-width: 1; }
+.grafica .eje { fill: var(--muted); font: 600 11px Inter, sans-serif; }
+.grafica .linea { fill: none; stroke: var(--odd-ink); stroke-width: 2.5; stroke-linejoin: round; }
+.grafica .punto { fill: var(--panel); stroke: var(--odd-ink); stroke-width: 2; }
+.grafica .hit { fill: transparent; cursor: pointer; }
+.tip { position: absolute; z-index: 2; max-width: 220px; padding: 8px 10px; border-radius: 4px; background: var(--top); color: #fff; font-size: 12px; pointer-events: none; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+
+/* barra inferior en móvil */
+.abajo { display: none; }
+@media (max-width: 860px) {
+  .tabs-bar { display: none; }
+  .abajo { display: grid; grid-template-columns: repeat(6, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--top); padding-bottom: env(safe-area-inset-bottom); box-shadow: 0 -1px 0 rgba(0,0,0,.25); }
+  .abajo a { display: grid; justify-items: center; gap: 3px; padding: 8px 2px 7px; text-decoration: none; color: var(--top-ink-2); font: 700 10px/1 Inter, sans-serif; letter-spacing: .04em; text-transform: uppercase; border-top: 3px solid transparent; }
+  .abajo a svg { width: 20px; height: 20px; }
+  .abajo a.on { color: #fff; border-top-color: var(--acc); }
+  .cuenta .c-b.jugado { display: none; }
+  .marca small { display: none; }
+}
+[hidden] { display: none !important; }
+.cab h1 { position: relative; z-index: 1; margin-top: 10px; }
+.menu .cnt.pos { color: var(--win); } .menu .cnt.neg { color: var(--lose); } .menu .cnt b { color: var(--ink); }
+.vacio p { margin: 0; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.pie { max-width: 1320px; margin: 0 auto; padding: 0 16px 28px; font-size: 11.5px; color: var(--muted); }
+@media (max-width: 860px) { .pie { padding-bottom: 90px; } }
+</style>
+<script src="escudos.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="balon" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="14.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+      <path d="M16 9.5l5.6 4.1-2.1 6.6h-7l-2.1-6.6z" fill="#000"/>
+      <path d="M16 9.5V3.2M21.6 13.6l6-2M19.5 20.2l3.7 5.2M12.5 20.2l-3.7 5.2M10.4 13.6l-6-2" stroke="#000" stroke-width="1.5"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="top-in">
+    <a class="marca" href="#partidos" aria-label="Picks, inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#f6c90e"/><circle cx="16" cy="16" r="10.5" fill="#0b3b2c"/><path d="M16 10.2l4.8 3.5-1.8 5.6h-6l-1.8-5.6z" fill="#f6c90e"/></svg>
+      <span><b>Picks<i>Día</i></b><small>Análisis diario de fútbol</small></span>
+    </a>
+    <div class="cuenta">
+      <a class="c-b jugado" href="#banca"><span>En juego</span><strong id="juego-chip">0,00 €</strong></a>
+      <a class="c-b" href="#banca"><span>Disponible</span><strong id="saldo-chip">—</strong></a>
+    </div>
+  </div>
+  <div class="tabs-bar">
+    <nav class="tabs" aria-label="Secciones">
+      <a href="#partidos" data-v="partidos">Partidos</a>
+      <a href="#dobles" data-v="dobles">Dobles<span class="n" id="n-dobles" hidden></span></a>
+      <a href="#combinadas" data-v="combinadas">Combinadas</a>
+      <a href="#sonadoras" data-v="sonadoras">Soñadoras<span class="n nuevo">Nuevo</span></a>
+      <a href="#resultados" data-v="resultados">Resultados</a>
+      <a href="#banca" data-v="banca">Mi banca</a>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="lado izq" id="lado-izq" aria-label="Jornadas"></aside>
+  <main id="app">
+    <section class="panel vacio">
+      <h2>Cargando los picks…</h2>
+      <p class="muted">Aquí salen los partidos del día con su selección, la fiabilidad y cuánto apostar.</p>
+    </section>
+  </main>
+  <aside class="lado der" id="lado-der" aria-label="Boleto del día"></aside>
+</div>
+
+<footer class="pie">Estimaciones propias, no garantías. Las cuotas son aproximadas: manda la de tu casa de apuestas. Juega solo lo que estés dispuesto a perder · +18</footer>
+
+<nav class="abajo" aria-label="Secciones">
+  <a href="#partidos" data-v="partidos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5l4 2.9-1.5 4.6h-5L8 10.4z"/></svg>Partidos</a>
+  <a href="#dobles" data-v="dobles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="13" height="9" rx="1.5"/><rect x="8.5" y="10" width="13" height="9" rx="1.5"/></svg>Dobles</a>
+  <a href="#combinadas" data-v="combinadas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></svg>Combis</a>
+  <a href="#sonadoras" data-v="sonadoras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>Soñad.</a>
+  <a href="#resultados" data-v="resultados"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-11M2.5 20.5h19"/></svg>Resultados</a>
+  <a href="#banca" data-v="banca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14.5h2"/></svg>Banca</a>
+</nav>
+<script>
+(() => {
+  const DEF_CFG = { banca_inicial: 50, banca_desde: "", kelly_fraccion: 0.25, peso_mi_estimacion: 0.5, tope_simple: 0.05, tope_combinada: 0.02, tope_diario: 0.25, margen_casa: 0.05, stake_doble: 0.03, max_dobles: 4, dobles_desde: "2026-11-12", sonadora_dobles: 1, sonadora_remates_pct: 0.01 };
+  const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  const st = { dias: [], apuestas: [], cfg: DEF_CFG, fecha: null, mes: null, cargado: false, error: null, puedeEscribir: true, db: null, borrarPend: null };
+
+  // ---------- formato ----------
+  const eur = v => (Math.round(v * 100) / 100).toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const pct = v => Math.round(v * 100) + " %";
+  const cuo = v => v.toFixed(2).replace(".", ",");
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fd = f => new Date(f + "T12:00:00");
+  const fechaCorta = f => { const d = fd(f); return isNaN(d) ? f : `${DIAS[d.getDay()][0].toUpperCase() + DIAS[d.getDay()].slice(1)} ${d.getDate()}/${d.getMonth() + 1}`; };
+  const num = s => parseFloat(String(s).replace(",", "."));
+
+  // escudos: iniciales con un color estable por equipo
+  const COLORES = ["#c8102e", "#0b3d91", "#00843d", "#f2a900", "#6a1b9a", "#e35205", "#00808f", "#1d1d1d", "#b5121b", "#003da5", "#2e7d32", "#7b1e3c"];
+  const CONOCIDOS = { "españa": "#c60b1e", "francia": "#0055a4", "italia": "#0a4fa3", "inglaterra": "#e8e8ec", "croacia": "#d40f2f", "bélgica": "#c8102e", "turquía": "#e30a17", "alemania": "#1d1d1d", "portugal": "#046a38", "chequia": "#11457e", "real madrid": "#f1f1f4", "barcelona": "#a50044", "atlético": "#cb3524", "arsenal": "#ef0107", "liverpool": "#c8102e", "man city": "#6cabdd", "psg": "#004170", "bayern": "#dc052d", "dortmund": "#fde100", "juventus": "#1d1d1d", "inter": "#0068a8", "milan": "#fb090b" };
+  const claro = c => { const n = parseInt(c.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 160; };
+  // Banderas reales de selecciones (flagcdn.com, libre). Los clubes siguen con su escudo de iniciales.
+  const PAISES = { "españa": "es", "portugal": "pt", "francia": "fr", "italia": "it", "alemania": "de", "inglaterra": "gb-eng", "escocia": "gb-sct", "gales": "gb-wls", "irlanda del norte": "gb-nir",
+    "república de irlanda": "ie", "irlanda": "ie", "países bajos": "nl", "holanda": "nl", "bélgica": "be", "suiza": "ch", "austria": "at", "dinamarca": "dk", "noruega": "no", "suecia": "se", "finlandia": "fi",
+    "islandia": "is", "islas feroe": "fo", "polonia": "pl", "república checa": "cz", "chequia": "cz", "eslovaquia": "sk", "hungría": "hu", "rumanía": "ro", "bulgaria": "bg", "grecia": "gr", "turquía": "tr",
+    "croacia": "hr", "serbia": "rs", "eslovenia": "si", "bosnia y herzegovina": "ba", "bosnia": "ba", "montenegro": "me", "macedonia del norte": "mk", "albania": "al", "kosovo": "xk", "ucrania": "ua",
+    "georgia": "ge", "armenia": "am", "azerbaiyán": "az", "kazajistán": "kz", "israel": "il", "chipre": "cy", "malta": "mt", "gibraltar": "gi", "andorra": "ad", "san marino": "sm", "liechtenstein": "li",
+    "luxemburgo": "lu", "lituania": "lt", "letonia": "lv", "estonia": "ee", "moldavia": "md", "bielorrusia": "by", "rusia": "ru", "argentina": "ar", "brasil": "br", "uruguay": "uy", "colombia": "co",
+    "chile": "cl", "perú": "pe", "ecuador": "ec", "paraguay": "py", "bolivia": "bo", "venezuela": "ve", "méxico": "mx", "estados unidos": "us", "canadá": "ca", "marruecos": "ma", "japón": "jp", "corea del sur": "kr" };
+  const banderaUrl = n => { const c = PAISES[(n || "").toLowerCase().trim()]; return c ? `https://flagcdn.com/w160/${c}.png` : ""; };
+  const sinTildes = s => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\s+/g, " ").trim();
+  const clubUrl = n => { const id = (window.ESCUDOS || {})[sinTildes(n)]; return id ? `https://crests.football-data.org/${id}.png` : ""; };
+  const bandi = n => {
+    const b = banderaUrl(n); if (b) return `<img class="bandi" src="${b.replace("w160", "w40")}" alt="" loading="lazy" onerror="this.remove()">`;
+    const c = clubUrl(n); return c ? `<img class="bandi club" src="${c}" alt="" loading="lazy" onerror="this.remove()">` : "";
+  };
+  function escudo(nombre) {
+    const u = banderaUrl(nombre), c = u ? "" : clubUrl(nombre);
+    if (u || c) return escudoBase(nombre).replace('class="escudo"', `class="escudo ${u ? "bandera" : "club"}"`).replace(/<\/span>$/, `<img src="${u || c}" alt="" loading="lazy" onerror="this.remove()"></span>`);
+    return escudoBase(nombre);
+  }
+  function escudoBase(nombre) {
+    const k = nombre.toLowerCase().trim();
+    let c = CONOCIDOS[k];
+    if (!c) { let h = 0; for (const ch of k) h = (h * 31 + ch.charCodeAt(0)) >>> 0; c = COLORES[h % COLORES.length]; }
+    const pal = k.replace(/[^a-záéíóúñü ]/g, "").split(/\s+/).filter(Boolean);
+    const ini = (pal.length > 1 ? pal[0][0] + pal[1][0] : k.slice(0, 3)).toUpperCase();
+    return `<span class="escudo" style="background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.25), transparent 55%), ${c};color:${claro(c) ? "#000" : "#fff"}">${esc(ini)}</span>`;
+  }
+
+  // ---------- cálculo (Kelly fraccionado con topes) ----------
+  const probImpl = (c, m) => Math.min(0.99, (1 / c) / (1 + m));
+  const probAj = (p, c, cfg) => cfg.peso_mi_estimacion * p + (1 - cfg.peso_mi_estimacion) * probImpl(c, cfg.margen_casa);
+  const kelly = (p, c, f, tope) => { if (c <= 1) return 0; const v = p * c - 1; return v <= 0 ? 0 : Math.min(tope, f * v / (c - 1)); };
+  function beneficio(a) { return a.estado === "ganada" ? +(a.importe * (a.cuota - 1)).toFixed(2) : a.estado === "perdida" ? -a.importe : 0; }
+
+  function banca() {
+    const cfg = st.cfg, ini = cfg.banca_inicial;
+    const vale = a => !cfg.banca_desde || (a.fecha || "") >= cfg.banca_desde;
+    const cerradas = st.apuestas.filter(a => vale(a) && ["ganada", "perdida", "nula"].includes(a.estado)).sort((a, b) => a.creada.localeCompare(b.creada));
+    let s = ini; const puntos = [{ etiqueta: "Inicio", saldo: ini }];
+    for (const a of cerradas) { s += beneficio(a); puntos.push({ etiqueta: `${fechaCorta(a.fecha)} · ${a.descripcion}`, saldo: +s.toFixed(2) }); }
+    const pendiente = st.apuestas.filter(a => vale(a) && a.estado === "pendiente").reduce((t, a) => t + a.importe, 0);
+    const dec = cerradas.filter(a => a.estado !== "nula");
+    const gan = dec.filter(a => a.estado === "ganada").length;
+    const conP = dec.filter(a => a.prob);
+    return {
+      // saldo = banca contando lo que está en juego (sirve para calcular importes, así no cambian a mitad de día);
+      // disponible = lo que te queda libre: se le resta cada apuesta en cuanto la marcas.
+      inicial: ini, saldo: +s.toFixed(2), disponible: +(s - pendiente).toFixed(2), pendiente, puntos, n: dec.length,
+      rend: ini ? (s - ini) / ini * 100 : 0,
+      real: dec.length ? gan / dec.length * 100 : null,
+      est: conP.length ? conP.reduce((t, a) => t + a.prob, 0) / conP.length * 100 : null,
+    };
+  }
+
+  function preparar(dia, saldo) {
+    const cfg = st.cfg, porId = {};
+    const picks = (dia.picks || []).map(p => {
+      const pa = probAj(p.prob, p.cuota, cfg), k = kelly(pa, p.cuota, cfg.kelly_fraccion, cfg.tope_simple);
+      const o = { ...p, pa, pctB: k, importe: +(saldo * k).toFixed(2) }; porId[p.id] = o; return o;
+    });
+    const combs = (dia.combinadas || []).map(cb => {
+      const lista = (cb.picks || []).map(i => porId[i]).filter(Boolean);
+      const c = lista.reduce((t, p) => t * p.cuota, 1), pa = lista.reduce((t, p) => t * p.pa, 1);
+      const k = kelly(pa, c, cfg.kelly_fraccion, cfg.tope_combinada);
+      return { ...cb, lista, cuota: c, pa, pctB: k, importe: +(saldo * k).toFixed(2) };
+    });
+    const total = [...picks, ...combs].reduce((t, o) => t + o.importe, 0), lim = saldo * cfg.tope_diario;
+    const factor = total > lim && total > 0 ? lim / total : 1;
+    if (factor < 1) [...picks, ...combs].forEach(o => o.importe = +(o.importe * factor).toFixed(2));
+    picks.sort((a, b) => a.hora.localeCompare(b.hora) || b.pa - a.pa);
+    return { ...dia, picks, combs, factor };
+  }
+
+  // ---------- piezas ----------
+  const vista = () => ["partidos", "dobles", "combinadas", "sonadoras", "resultados", "banca"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "partidos";
+  const ICO_BALON = `<svg viewBox="0 0 32 32" aria-hidden="true"><use href="#balon"/></svg>`;
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  const fechaLarga = f => { const d = fd(f); return isNaN(d) ? f : cap(`${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]}`); };
+  const tituloDia = f => { const d = fd(f); return isNaN(d) ? esc(f) : `${cap(DIAS[d.getDay()])} <em>${d.getDate()}</em> de ${MESES[d.getMonth()]}`; };
+  const subDia = d => { const partes = String(d.titulo || "").split("·"); return (partes.length > 1 ? partes.slice(1).join("·") : "").trim(); };
+  const signo = v => (v > 0 ? "pos" : v < 0 ? "neg" : "");
+  const roiTxt = r => r === null ? "—" : (r > 0 ? "+" : "") + Math.round(r) + " %";
+  const kpi = (l, v, s, cls) => `<div class="kpi"><span class="kpi-l">${l}</span><span class="kpi-v ${cls || ""}">${v}</span>${s ? `<span class="kpi-s">${s}</span>` : ""}</div>`;
+
+  function cab({ chip, titulo, sub, sel, kpis, nota }) {
+    return `<section class="cab">
+      <div class="cab-top">${chip ? `<span class="chip-l">${esc(chip)}</span>` : ""}${sel ? `<div class="sel">${sel}</div>` : ""}</div>
+      <h1>${titulo}</h1>${sub ? `<p class="sub">${sub}</p>` : ""}
+      ${kpis && kpis.length ? `<div class="kpis ${kpis.length === 3 ? "tres" : ""}">${kpis.join("")}</div>` : ""}
+      ${nota ? `<details class="nota-dia"><summary>Nota del análisis</summary><p>${esc(nota)}</p></details>` : ""}
+    </section>`;
+  }
+
+  // estado de un día para el punto del menú: p = quedan pendientes, v = más aciertos que fallos, r = al revés
+  function estadoDia(d) {
+    const ps = d.picks || []; if (!ps.length) return "";
+    if (ps.some(p => !p.resultado)) return "p";
+    const a = ps.filter(p => p.resultado === "acierto").length, f = ps.filter(p => p.resultado === "fallo").length;
+    return a >= f ? "v" : "r";
+  }
+  // tira de días (solo en móvil; en escritorio está el menú lateral)
+  function tiraDias(d) {
+    if (st.dias.length < 2) return "";
+    return `<div class="dias" aria-label="Días">${st.dias.slice(0, 21).map(x => { const f = fd(x.fecha);
+      return `<button class="dia ${x.fecha === d.fecha ? "on" : ""}" data-fecha="${esc(x.fecha)}"><span>${isNaN(f) ? "" : DIAS[f.getDay()].slice(0, 3)}</span><b>${isNaN(f) ? esc(x.fecha) : f.getDate()}</b></button>`; }).join("")}</div>`;
+  }
+
+  function ladoIzq(b) {
+    const conDia = ["partidos", "dobles", "combinadas", "sonadoras"].includes(vista());
+    const dias = st.dias.slice(0, 21).map(x => `<li><button class="${conDia && x.fecha === st.fecha ? "on" : ""}" data-fecha="${esc(x.fecha)}"><span class="dot ${estadoDia(x)}"></span>${fechaCorta(x.fecha)}<span class="cnt">${(x.picks || []).length}</span></button></li>`).join("");
+    return `<section class="panel"><div class="panel-h">Jornadas<span class="r">${st.dias.length || ""}</span></div>
+        <ul class="menu">${dias || `<li><span class="muted xs" style="display:block;padding:9px 14px">Sin días todavía</span></li>`}</ul></section>
+      <section class="panel"><div class="panel-h">Mi banca</div><ul class="menu">
+        <li><a href="#banca">Disponible<span class="cnt"><b>${eur(b.disponible)}</b></span></a></li>
+        <li><a href="#banca">En juego<span class="cnt">${eur(b.pendiente)}</span></a></li>
+        <li><a href="#banca">Rendimiento<span class="cnt ${signo(b.rend)}">${(b.rend > 0 ? "+" : "") + b.rend.toFixed(1).replace(".", ",")} %</span></a></li>
+      </ul></section>`;
+  }
+
+  // importe de cada doble: % fijo de la banca, redondeado a 0,50 €, sin pasar del tope diario
+  function importeDoble(ds, b) {
+    const cfg = st.cfg; let imp = redondeo(b.saldo * cfg.stake_doble);
+    const lim = b.saldo * cfg.tope_diario;
+    if (imp * ds.length > lim && ds.length) imp = Math.max(1, Math.floor(lim / ds.length * 2) / 2);
+    return imp;
+  }
+
+  function boletoLateral(raw, b) {
+    const ds = doblesDelDia(raw), imp = importeDoble(ds, b);
+    const pot = ds.reduce((t, x) => t + imp * x.cuotaPub, 0);
+    const items = ds.map(x => `<li><b>Doble ${x.n}${x.estado !== "pendiente" ? ` · <span class="${x.estado === "ganada" ? "pos" : x.estado === "perdida" ? "neg" : "muted"}">${EST_TXT[x.estado]}</span>` : ""}</b><span class="c">${cuo(x.cuota)}</span>
+      <span class="s">${x.lista.map(p => esc(p.seleccion)).join(" + ")}</span></li>`).join("");
+    return `<section class="panel slip"><div class="panel-h">Boleto del día<span class="r">${fechaCorta(raw.fecha)}</span></div>
+      ${ds.length ? `<ul class="slip-l">${items}</ul>
+        <div class="slip-t">
+          <div><span>Apuestas</span><strong>${ds.length} × ${eur(imp)}</strong></div>
+          <div><span>Total en juego</span><strong>${eur(imp * ds.length)}</strong></div>
+          <div class="ret"><span>Si aciertan todos</span><strong>${eur(pot)}</strong></div>
+        </div>
+        ${vista() === "dobles" ? "" : `<a class="slip-go" href="#dobles">Ver los dobles</a>`}`
+      : `<div class="panel-b"><p class="muted xs" style="margin:0">Este día no hay dobles.</p></div>`}</section>`;
+  }
+
+  function formJugar(tipo, ref, desc, importe, cuota, prob) {
+    if (!st.puedeEscribir) return "";
+    const ya = st.apuestas.filter(a => a.ref === ref);
+    if (ya.length) {
+      const imp = ya.reduce((t, a) => t + a.importe, 0), cobro = ya.reduce((t, a) => t + a.importe * a.cuota, 0);
+      const est = ya[0].estado;
+      return `<div class="jugada ${est}"><b>✓ Jugada</b> · ${eur(imp)} a cuota ${cuo(ya[0].cuota)} · ${est === "pendiente" ? `si gana cobras <b>${eur(cobro)}</b>` : est === "ganada" ? `has cobrado <b>${eur(cobro)}</b>` : est === "perdida" ? "perdida" : "nula"} · <a href="#banca">editar</a></div>`;
+    }
+    return `<details class="jugar"><summary>La he jugado</summary>
+      <form data-tipo="${tipo}" data-ref="${esc(ref)}" data-desc="${esc(desc)}" data-prob="${prob.toFixed(4)}">
+        <label>Importe (€)<input name="importe" id="imp-${esc(ref)}" inputmode="decimal" value="${(importe > 0 ? importe : 1).toFixed(2).replace(".", ",")}"></label>
+        <label>Cuota real<input name="cuota" id="cuo-${esc(ref)}" inputmode="decimal" value="${cuota.toFixed(2).replace(".", ",")}"></label>
+        <button class="btn" type="submit">Guardar</button>
+      </form></details>`;
+  }
+
+  // boleto (dobles, combinadas, resultados)
+  const ICO_RES = { acierto: "✓", fallo: "✕", nulo: "–" };
+  // etiqueta corta de la selección especial de la soñadora, según su mercado
+  const etiquetaEspecial = m => { const s = sinTildes(m);
+    return /corner/.test(s) ? "Córners" : /tarjeta/.test(s) ? "Tarjetas" : /goleador/.test(s) ? "Goleador" : /puerta/.test(s) ? "Remates a puerta" : /remate|tiro/.test(s) ? "Remates" : "Especial"; };
+  const EST_TXT = { ganada: "Ganada", perdida: "Perdida", nula: "Nula", pendiente: "Pendiente" };
+  const legs = lista => `<ul class="legs">${lista.map(p => `<li class="leg ${p.resultado || ""}"><span class="leg-i" aria-hidden="true">${ICO_RES[p.resultado] || ""}</span>
+      <div class="leg-t"><b>${p.tipo ? `<span class="tipo-l ${p.tipo === "clasica" ? "" : "remates"}">${p.tipo === "clasica" ? "Clásica" : etiquetaEspecial(p.mercado)}</span>` : ""}${esc(p.seleccion)}</b><span>${bandi(p.local)}${esc(p.local)} – ${bandi(p.visitante)}${esc(p.visitante)} · ${p.marcador ? `<strong>${esc(p.marcador)}</strong>` : esc(p.hora || "")}${p.dato ? " · " + esc(p.dato) : ""}</span></div>
+      <span class="leg-c">${cuo(p.cuota)}</span></li>`).join("")}</ul>`;
+  // sin etiqueta mientras no haya ningún resultado
+  const estadoVisible = (estado, lista) => estado === "pendiente" && !lista.some(p => p.resultado) ? "" : estado;
+  function boleto({ cls = "", titulo, sub, cuota, estado, lista, pie, form }) {
+    return `<article class="bol ${estado && estado !== "pendiente" ? estado : ""} ${cls}">
+      <header class="bol-h"><div><h3>${titulo}</h3><p>${estado ? `<span class="est ${estado}">${EST_TXT[estado]}</span> ` : ""}${sub || ""}</p></div>
+        <div class="q"><span>Cuota</span><b>${cuo(cuota)}</b></div></header>
+      ${legs(lista)}
+      ${pie ? `<div class="bol-f">${pie.map(([l, v, s, c]) => `<div><span>${l}</span><b class="${c || ""}">${v}</b>${s ? `<small>${s}</small>` : ""}</div>`).join("")}</div>` : ""}
+      ${form || ""}
+    </article>`;
+  }
+
+  // ---------- vistas ----------
+  function vistaVacia() {
+    return cab({ chip: "Sin partidos", titulo: "Todavía no hay <em>picks</em>", sub: "Champions martes y miércoles · Europa los jueves · Ligas de viernes a domingo" });
+  }
+
+  function vistaPartidos(d, b) {
+    const conValor = d.picks.filter(p => p.importe > 0).length;
+    const hechos = d.picks.filter(p => p.resultado && p.resultado !== "nulo"), ac = hechos.filter(p => p.resultado === "acierto").length;
+    const grupos = [];
+    for (const p of d.picks) { const k = p.competicion || "Otros"; let g = grupos.find(x => x.k === k); if (!g) grupos.push(g = { k, ps: [] }); g.ps.push(p); }
+    const ev = p => {
+      const nivel = p.pa >= 0.8 ? "" : p.pa >= 0.68 ? "media" : "baja";
+      return `<div class="ev ${p.resultado || ""}">
+        <div class="ev-f">
+          <div class="ev-h">${esc(p.hora || "")}<small>${p.marcador ? "Final " + esc(p.marcador) : p.resultado === "nulo" ? "Nulo" : ""}</small></div>
+          <div class="ev-eqs"><div class="ev-eq">${escudo(p.local)}<span>${esc(p.local)}</span></div><div class="ev-eq">${escudo(p.visitante)}<span>${esc(p.visitante)}</span></div></div>
+          <div class="ev-mk"><span class="mk">${esc(p.mercado)}</span><span class="sel">${esc(p.seleccion)}</span></div>
+          <div class="odd ${p.importe > 0 && !p.resultado ? "valor" : ""}" title="Cuota aproximada · fiabilidad corregida">${cuo(p.cuota)}<small>${pct(p.pa)}</small></div>
+        </div>
+        <details class="mas"><summary><span class="fb">Fiabilidad <span class="barra ${nivel}"><i style="width:${Math.round(p.pa * 100)}%"></i></span> <b>${pct(p.pa)}</b></span>${badgePick(p)}</summary>
+          <div class="mas-b">
+            <div class="bloque"><b>Por qué</b>${esc(p.motivo)}</div>
+            ${p.riesgo ? `<div class="bloque riesgo"><b>Riesgo</b>${esc(p.riesgo)}</div>` : ""}
+            ${p.alternativa ? `<div class="bloque alt"><b>Alternativa</b>${esc(p.alternativa)}</div>` : ""}
+            <div class="apostar-f"><span class="muted">Mi estimación <strong>${pct(p.prob)}</strong></span><span class="muted">Corregida <strong>${pct(p.pa)}</strong></span>
+              <span class="muted">Apuesta simple <strong>${p.importe > 0 ? eur(p.importe) : "0 €"}</strong>${p.importe > 0 ? ` · ${(p.pctB * 100).toFixed(1).replace(".", ",")} % de la banca` : " · sin valor a esta cuota"}</span></div>
+          </div>
+          ${formJugar("simple", d.fecha + "-" + p.id, `${p.local} – ${p.visitante}: ${p.seleccion}`, p.importe, p.cuota, p.pa)}
+        </details></div>`;
+    };
+    const lista = grupos.map(g => `<section class="panel"><div class="liga-h">${ICO_BALON}${esc(g.k)}<span class="r">${g.ps.length} ${g.ps.length === 1 ? "partido" : "partidos"}</span></div>
+      <div class="cols"><span>Hora</span><span>Partido</span><span>Selección</span><span>Cuota</span></div>${g.ps.map(ev).join("")}</section>`).join("");
+    return tiraDias(d) + cab({
+      chip: "Partidos del día", titulo: tituloDia(d.fecha), sub: esc(subDia(d)), nota: d.nota,
+      kpis: [kpi("Partidos", d.picks.length), kpi("Con valor", conValor, "a la cuota publicada", "acc"),
+        kpi("Acertados", hechos.length ? `${ac}/${hechos.length}` : "—", hechos.length ? pct(ac / hechos.length) : "sin resultados aún"),
+        kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
+    }) + (d.factor < 1 ? `<p class="aviso">Los importes se han reducido para no pasar del tope diario del ${Math.round(st.cfg.tope_diario * 100)} % de la banca.</p>` : "") + lista;
+  }
+
+  function vistaCombinadas(d, b) {
+    const mejor = d.combs.reduce((m, c) => Math.max(m, c.cuota), 0);
+    const cabeza = tiraDias(d) + cab({
+      chip: "Combinadas", titulo: "Las <em>combinadas</em>", sub: fechaLarga(d.fecha),
+      kpis: [kpi("Combinadas", d.combs.length), kpi("Cuota más alta", mejor ? cuo(mejor) : "—", "", "acc"), kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
+    });
+    if (!d.combs.length) return cabeza + `<section class="panel vacio"><h2>Hoy no hay combinadas</h2><p class="muted">Cuando las haya, salen aquí con su cuota aproximada.</p></section>`;
+    const cards = d.combs.map(cb => boleto({
+      cls: cb.id === "sonadora" ? "oro" : "", titulo: esc(cb.nombre), sub: esc(cb.descripcion), cuota: cb.cuota,
+      estado: estadoVisible(estadoComb(cb.lista), cb.lista), lista: cb.lista,
+      pie: [["Acierta", pct(cb.pa), `1 de cada ${(1 / cb.pa).toFixed(1).replace(".", ",")}`], ["Con 10 € cobras", eur(cb.cuota * 10), "", "ret"],
+        ["Apostar", cb.importe > 0 ? eur(cb.importe) : "0 €", cb.importe > 0 ? `${(cb.pctB * 100).toFixed(1).replace(".", ",")} % de la banca` : "sin valor"]],
+      form: formJugar("combinada", d.fecha + "-" + cb.id, `Combinada «${cb.nombre}» (${cb.lista.length} selecciones)`, cb.importe, cb.cuota, cb.pa),
+    })).join("");
+    return cabeza + `<div class="boletos">${cards}</div>
+      <p class="pie-n">La cuota total es la multiplicación de las cuotas aproximadas. En la casa de apuestas puede variar un poco: apunta la real al guardarla.</p>`;
+  }
+  // ---------- resultados (seguimiento de los picks publicados, sin dinero) ----------
+  const RES_TXT = { acierto: "Acertado", fallo: "Fallado", nulo: "Nulo" };
+  function badgePick(p) {
+    if (!p.resultado) return "";
+    return `<span class="badge ${p.resultado}">${RES_TXT[p.resultado] || ""}${p.marcador ? " · " + esc(p.marcador) : ""}${p.dato ? " · " + esc(p.dato) : ""}</span>`;
+  }
+  function estadoComb(lista) {
+    if (lista.some(p => p.resultado === "fallo")) return "perdida";
+    if (lista.every(p => p.resultado === "acierto" || p.resultado === "nulo")) return lista.every(p => p.resultado === "nulo") ? "nula" : "ganada";
+    return "pendiente";
+  }
+  function combinadasDelDia(dia) {
+    const porId = Object.fromEntries((dia.picks || []).map(p => [p.id, p]));
+    return (dia.combinadas || []).map(cb => {
+      const lista = (cb.picks || []).map(i => porId[i]).filter(Boolean);
+      const estado = estadoComb(lista);
+      const cuotaPub = lista.reduce((t, p) => t * p.cuota, 1);
+      const cuotaFinal = lista.filter(p => p.resultado !== "nulo").reduce((t, p) => t * p.cuota, 1);
+      return { ...cb, lista, estado, cuota: estado === "ganada" ? cuotaFinal : cuotaPub };
+    });
+  }
+  // ---------- dobles (método principal desde el 17/11/2026) ----------
+  // Si el día trae "dobles" (los elige la rutina), se usan; si no, se emparejan solos por fiabilidad corregida.
+  function doblesDelDia(dia) {
+    const cfg = st.cfg, porId = Object.fromEntries((dia.picks || []).map(p => [p.id, p]));
+    let pares = (dia.dobles || []).map(x => ({ id: x.id, ids: x.picks || [] }));
+    if (!pares.length && dia.fecha < "2026-11-17") {
+      // emparejado antiguo: se deja igual para no cambiar el historial ya publicado
+      const cand = (dia.picks || []).filter(p => p.cuota >= 1.2).map(p => ({ id: p.id, pa: probAj(p.prob, p.cuota, cfg) }))
+        .sort((a, b) => b.pa - a.pa).slice(0, cfg.max_dobles * 2);
+      for (let i = 0; i + 1 < cand.length; i += 2) pares.push({ id: "d" + (i / 2 + 1), ids: [cand[i].id, cand[i + 1].id] });
+    } else if (!pares.length) {
+      // mismo filtro que la rutina: prob >= 0,62, cuota >= 1,25, nada flojo; un pick por partido; emparejado equilibrado (mejor con peor)
+      const flojo = p => /flojo|50 ?- ?50|50 ?%/i.test(p.riesgo || "");
+      const vistos = new Set();
+      let cand = (dia.picks || [])
+        .filter(p =>p.prob >= 0.62 && p.cuota >= (dia.fecha >= "2026-11-26" ? 1.30 : 1.25) && !flojo(p))
+        .map(p => ({ id: p.id, partido: p.local + "|" + p.visitante, pa: probAj(p.prob, p.cuota, cfg) }))
+        .sort((a, b) => b.pa - a.pa)
+        .filter(c => !vistos.has(c.partido) && vistos.add(c.partido))
+        .slice(0, cfg.max_dobles * 2);
+      if (cand.length % 2) cand = cand.slice(0, -1);
+      for (let i = 0; i < cand.length / 2; i++) pares.push({ id: "d" + (i + 1), ids: [cand[i].id, cand[cand.length - 1 - i].id] });
+    }
+    // el tope de 4 dobles empieza el 26/11/2026; los días anteriores conservan todos sus dobles (y las apuestas apuntadas)
+    return pares.slice(0, dia.fecha >= "2026-11-26" ? cfg.max_dobles : 8).map((x, i) => {
+      const lista = x.ids.map(id => porId[id]).filter(Boolean);
+      const estado = estadoComb(lista);
+      const cuotaPub = lista.reduce((t, p) => t * p.cuota, 1);
+      const cuotaFinal = lista.filter(p => p.resultado !== "nulo").reduce((t, p) => t * p.cuota, 1);
+      const pa = lista.reduce((t, p) => t * probAj(p.prob, p.cuota, cfg), 1);
+      return { id: x.id, n: i + 1, lista, estado, pa, cuota: estado === "ganada" ? cuotaFinal : cuotaPub, cuotaPub, auto: !(dia.dobles || []).length };
+    }).filter(x => x.lista.length === 2);
+  }
+  // La soñadora de los dobles: todos los picks de los dobles del día en una sola combinada (solo si hay 2 dobles o más).
+  function sonadoraDobles(dia, ds) {
+    ds = ds || doblesDelDia(dia);
+    // quitada desde el 11/12/2026 (1 de 15 y -12 u); los días anteriores la conservan en el historial
+    if (ds.length < 2 || dia.fecha >= "2026-12-11") return null;
+    const lista = ds.flatMap(x => x.lista);
+    const estado = estadoComb(lista);
+    const cuotaPub = lista.reduce((t, p) => t * p.cuota, 1);
+    const cuotaFinal = lista.filter(p => p.resultado !== "nulo").reduce((t, p) => t * p.cuota, 1);
+    return { id: "sonadora", lista, estado, pa: ds.reduce((t, x) => t * x.pa, 1), cuota: estado === "ganada" ? cuotaFinal : cuotaPub, cuotaPub };
+  }
+  const redondeo = v => Math.max(1, Math.round(v * 2) / 2);
+  function vistaDobles(dia, b) {
+    const cfg = st.cfg, ds = doblesDelDia(dia), imp = importeDoble(ds, b), total = imp * ds.length;
+    const cards = ds.map(x => boleto({
+      titulo: `Doble ${x.n}`, sub: x.estado === "pendiente" ? `Si aciertan las dos, cobras ${eur(imp * x.cuotaPub)}` : "",
+      cuota: x.cuota, estado: estadoVisible(x.estado, x.lista), lista: x.lista,
+      pie: [["Acierta", pct(x.pa), "estimación corregida"], ["Apostar", eur(imp), `${Math.round(cfg.stake_doble * 100)} % de la banca`], ["Cobras", eur(imp * x.cuotaPub), "si aciertan las dos", "ret"]],
+      form: formJugar("doble", dia.fecha + "-" + x.id, `Doble ${x.n}: ${x.lista.map(p => p.seleccion).join(" + ")}`, imp, x.cuotaPub, x.pa),
+    })).join("");
+    const so = sonadoraDobles(dia, ds), impS = cfg.sonadora_dobles_pct ? redondeo(b.saldo * cfg.sonadora_dobles_pct) : cfg.sonadora_dobles;
+    const cardSo = so ? boleto({
+      cls: "oro", titulo: "La soñadora de los dobles", sub: so.estado === "pendiente" ? `Las ${so.lista.length} selecciones en una sola apuesta. Capricho aparte del método.` : "",
+      cuota: so.cuota, estado: estadoVisible(so.estado, so.lista), lista: so.lista,
+      pie: [["Acierta", pct(so.pa), `1 de cada ${Math.round(1 / so.pa)}`], ["Apostar", eur(impS), cfg.sonadora_dobles_pct ? `${Math.round(cfg.sonadora_dobles_pct * 100)} % de la banca, aparte` : "fijo, aparte"], ["Cobras", eur(impS * so.cuotaPub), "si salen todas", "ret"]],
+      form: formJugar("doble", dia.fecha + "-sonadora", `Soñadora de los dobles (${so.lista.length} selecciones)`, impS, so.cuotaPub, so.pa),
+    }) : "";
+    // seguimiento: todos los dobles publicados, como si se hubiesen jugado a 1 € cada uno
+    const diasD = st.dias.filter(d => d.fecha >= cfg.dobles_desde);
+    const r = cuentaPrueba(diasD.flatMap(d => doblesDelDia(d)));
+    const rs = cuentaPrueba(diasD.map(d => sonadoraDobles(d)).filter(Boolean));
+    const seguimiento = `<section class="panel"><div class="panel-h">Cómo van los dobles<span class="r">desde el ${fechaCorta(cfg.dobles_desde)} · a 1 € cada uno</span></div>
+      <div class="stat-g">
+        <div><span>Neto a 1 €</span><b class="${signo(r.neto)}">${eurS(r.neto)}</b><small>los jugaras o no</small></div>
+        <div><span>Rentabilidad</span><b class="${signo(r.roi || 0)}">${roiTxt(r.roi)}</b><small>sobre lo jugado</small></div>
+        <div><span>Ganados–perdidos</span><b>${r.gan}–${r.per}</b><small>${r.pen ? `${r.pen} pendientes` : "&nbsp;"}</small></div>
+        <div><span>Acertados</span><b>${r.n ? Math.round(r.gan / r.n * 100) + " %" : "—"}</b><small>de ${r.n} cerrados</small></div>
+      </div>
+      <div class="panel-b"><p class="pie-n">La soñadora de los dobles, a 1 € cada día: <b>${rs.gan}–${rs.per}</b>${rs.pen ? ` (${rs.pen} pendiente${rs.pen > 1 ? "s" : ""})` : ""} · neto <b class="${signo(rs.neto)}">${eurS(rs.neto)}</b></p></div></section>`;
+    return tiraDias(dia) + cab({
+      chip: "Método: dobles", titulo: "Los <em>dobles</em> del día", sub: `${fechaLarga(dia.fecha)} · parejas de picks, mismo importe en cada una`,
+      kpis: [kpi("Dobles", ds.length, `máximo ${cfg.max_dobles}`), kpi("Por doble", eur(imp), `${Math.round(cfg.stake_doble * 100)} % de la banca`, "acc"),
+        kpi("En juego", eur(total), `${b.saldo ? Math.round(total / b.saldo * 100) : 0} % de la banca`), kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
+    }) + (ds.length ? `<div class="boletos">${cards}${cardSo}</div>` : `<section class="panel vacio"><h2>Hoy no hay dobles</h2><p class="muted">Ningún pick cumple los requisitos (fiabilidad ≥ 62 % y cuota ≥ 1,30).</p></section>`)
+      + seguimiento + `<section class="panel reglas"><div class="panel-h">Reglas del método</div><div class="panel-b"><ul>
+        <li>Cada pick va como mucho en un doble, y nunca dos del mismo partido.</li>
+        <li>Mismo importe en todos: el ${Math.round(cfg.stake_doble * 100)} % de la banca actual, redondeado a 0,50 €. Si la banca sube, sube; si baja, baja. Nunca se recarga para recuperar.</li>
+        <li>Máximo ${cfg.max_dobles} dobles al día y nunca más del ${Math.round(cfg.tope_diario * 100)} % de la banca en juego.</li>
+        <li>Si en tu casa la cuota del doble sale más de un 10 % por debajo de la de aquí, no lo juegues.</li>
+        <li>Apunta cada doble con «La he jugado» y la cuota real: se cierra solo con los resultados.</li>
+        <li>Cuota mínima de cada pick: 1,25. Por debajo se acierta igual pero no paga (decisión del 10/12/2026).</li>
+        <li>La soñadora de los dobles se quitó el 11/12/2026 (ganó 1 de 15). Los días anteriores la conservan en el historial.</li>
+      </ul></div></section>`;
+  }
+
+  // ---------- soñadoras (desde el 03/12/2026): por partido, una clásica + una de remates a puerta ----------
+  // En el JSON: "sonadoras": [{id, nombre, descripcion, selecciones: [{ref: "id-de-un-pick", tipo: "clasica"} | {pick completo con tipo: "clasica"|"remates"}]}]
+  function sonadorasDelDia(dia) {
+    const cfg = st.cfg, porId = Object.fromEntries((dia.picks || []).map(p => [p.id, p]));
+    return (dia.sonadoras || []).map(s => {
+      const lista = (s.selecciones || []).map(x => x.ref ? (porId[x.ref] ? { ...porId[x.ref], ...x, id: x.ref } : null) : x).filter(Boolean)
+        .sort((a, z) => (a.hora || "").localeCompare(z.hora || "") || (a.local + a.visitante).localeCompare(z.local + z.visitante) || (a.tipo === "remates") - (z.tipo === "remates"));
+      const estado = estadoComb(lista);
+      const cuotaPub = lista.reduce((t, p) => t * p.cuota, 1);
+      const cuotaFinal = lista.filter(p => p.resultado !== "nulo").reduce((t, p) => t * p.cuota, 1);
+      const pa = lista.reduce((t, p) => t * probAj(p.prob, p.cuota, cfg), 1);
+      return { ...s, lista, estado, pa, cuota: estado === "ganada" ? cuotaFinal : cuotaPub, cuotaPub };
+    }).filter(s => s.lista.length);
+  }
+  function vistaSonadoras(dia, b) {
+    const cfg = st.cfg, ss = sonadorasDelDia(dia), imp = redondeo(b.saldo * cfg.sonadora_remates_pct);
+    const partidos = s => new Set(s.lista.map(p => p.local + "|" + p.visitante)).size;
+    const cards = ss.map(s => boleto({
+      cls: "oro", titulo: esc(s.nombre), sub: esc(s.descripcion || ""), cuota: s.cuota, estado: estadoVisible(s.estado, s.lista), lista: s.lista,
+      pie: [["Acierta", pct(s.pa), `1 de cada ${Math.round(1 / s.pa)}`], ["Apostar", eur(imp), `${Math.round(cfg.sonadora_remates_pct * 100)} % de la banca, aparte`], ["Cobras", eur(imp * s.cuotaPub), "si salen todas", "ret"]],
+      form: formJugar("sonadora", dia.fecha + "-son-" + s.id, `${s.nombre} (${s.lista.length} selecciones, ${partidos(s)} partidos)`, imp, s.cuotaPub, s.pa),
+    })).join("");
+    // seguimiento: todas las soñadoras publicadas a 1 € y el acierto de cada tipo de selección
+    const todas = st.dias.flatMap(d => sonadorasDelDia(d));
+    const r = cuentaPrueba(todas);
+    const piernas = todas.flatMap(s => s.lista);
+    const tasa = t => { const l = piernas.filter(p => (p.tipo || "clasica") === t && (p.resultado === "acierto" || p.resultado === "fallo")); const a = l.filter(p => p.resultado === "acierto").length;
+      return { n: l.length, a, txt: l.length ? Math.round(a / l.length * 100) + " %" : "—" }; };
+    const tc = tasa("clasica"), tr = (() => { const l = piernas.filter(p => (p.tipo || "clasica") !== "clasica" && (p.resultado === "acierto" || p.resultado === "fallo")); const a = l.filter(p => p.resultado === "acierto").length;
+      return { n: l.length, a, txt: l.length ? Math.round(a / l.length * 100) + " %" : "—" }; })();
+    const seguimiento = `<section class="panel"><div class="panel-h">Cómo van las soñadoras<span class="r">a 1 € cada una</span></div>
+      <div class="stat-g">
+        <div><span>Ganadas–perdidas</span><b>${r.gan}–${r.per}</b><small>${r.pen ? `${r.pen} pendiente${r.pen > 1 ? "s" : ""}` : "&nbsp;"}</small></div>
+        <div><span>Neto a 1 €</span><b class="${signo(r.neto)}">${eurS(r.neto)}</b><small>las jugaras o no</small></div>
+        <div><span>Clásicas acertadas</span><b>${tc.txt}</b><small>${tc.n ? `${tc.a} de ${tc.n}` : "sin resultados aún"}</small></div>
+        <div><span>Especiales acertadas</span><b>${tr.txt}</b><small>${tr.n ? `${tr.a} de ${tr.n}` : "sin resultados aún"}</small></div>
+      </div></section>`;
+    return tiraDias(dia) + cab({
+      chip: "Nuevo · Soñadoras", titulo: "Las <em>soñadoras</em>", sub: `${fechaLarga(dia.fecha)} · dos selecciones por partido: la clásica y la mejor del resto de mercados`,
+      kpis: [kpi("Soñadoras", ss.length), kpi("Cuota", ss.length ? cuo(ss[0].cuotaPub) : "—", ss.length ? `${ss[0].lista.length} selecciones` : "", "acc"),
+        kpi("Apostar", eur(imp), `${Math.round(cfg.sonadora_remates_pct * 100)} % de la banca`), kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
+    }) + (ss.length ? `<div class="boletos">${cards}</div>` : `<section class="panel vacio"><h2>Este día no hay soñadora</h2><p class="muted">Salen desde el 3 de diciembre, los días con partidos que tengan mercados de córners, tarjetas, remates o jugadores.</p></section>`)
+      + seguimiento + `<section class="panel reglas"><div class="panel-h">Cómo funciona</div><div class="panel-b"><ul>
+        <li>Por cada partido, dos selecciones: la <b>clásica</b> (quién gana, goles, empate no válido…) y la <b>especial</b>: la más sólida de todo lo demás (córners, tarjetas, tiros y remates a puerta del equipo o de un jugador, tarjeta de un jugador, goleador…).</li>
+        <li>La especial sale de repasar todos los mercados de Winamax de la noche anterior con los datos de cada equipo y jugador. Jugadores, solo si son titulares seguros.</li>
+        <li>Si Winamax no da esos mercados de un partido (pasa en la Copa del Rey), ese partido va solo con la clásica.</li>
+        <li>Las dos del mismo partido se juntan con «Crea tu apuesta». Si tu casa no deja juntarlas, quita la especial de ese partido y corrige la cuota al guardarla.</li>
+        <li>Es un capricho aparte del método: el ${Math.round(cfg.sonadora_remates_pct * 100)} % de la banca, redondeado a 0,50 €, y no cuenta para el tope diario.</li>
+      </ul></div></section>`;
+  }
+
+  const mesDe = f => f.slice(0, 7);
+  const mesBonito = m => { const [a, n] = m.split("-"); return `${MESES[+n - 1]} ${a}`; };
+  const media = arr => arr.length ? arr.reduce((t, v) => t + v, 0) / arr.length : null;
+
+  // ---------- prueba: todas las combinadas como si se hubiesen jugado (1 € cada una) ----------
+  const PRUEBA = { desde: "2026-11-12", hasta: "2026-12-12", apuesta: 1 };
+  const TIPOS = [["segura", "La segura"], ["equilibrada", "La equilibrada"], ["sonadora", "La soñadora"], ["otras", "Otras"]];
+  const eurS = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2).replace(".", ",") + " €";
+  function cuentaPrueba(lista) {
+    const dec = lista.filter(c => c.estado !== "pendiente");
+    const gan = dec.filter(c => c.estado === "ganada");
+    const jugado = dec.length * PRUEBA.apuesta;
+    const devuelto = dec.reduce((t, c) => t + (c.estado === "ganada" ? c.cuota * PRUEBA.apuesta : c.estado === "nula" ? PRUEBA.apuesta : 0), 0);
+    const neto = devuelto - jugado;
+    return { n: dec.length, gan: gan.length, per: dec.filter(c => c.estado === "perdida").length, pen: lista.length - dec.length,
+      jugado, neto, roi: jugado ? neto / jugado * 100 : null };
+  }
+  function vistaPrueba() {
+    const combs = st.dias.filter(d => d.fecha >= PRUEBA.desde && d.fecha <= PRUEBA.hasta)
+      .flatMap(d => combinadasDelDia(d).map(c => ({ ...c, fecha: d.fecha })));
+    if (!combs.length) return "";
+    const tot = cuentaPrueba(combs);
+    const tipoDe = c => TIPOS.some(([id]) => id === c.id) ? c.id : "otras";
+    const hoyISO = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+    const faltan = Math.ceil((new Date(PRUEBA.hasta) - new Date(hoyISO)) / 864e5);
+    const plazo = faltan > 0 ? `quedan ${faltan} día${faltan === 1 ? "" : "s"}` : "terminada · toca analizarla";
+    const filas = TIPOS.map(([id, nom]) => {
+      const r = cuentaPrueba(combs.filter(c => tipoDe(c) === id));
+      if (!r.n && !r.pen) return "";
+      return `<tr><td><b>${nom}</b></td><td class="num">${r.gan}–${r.per}${r.pen ? ` <span class="muted xs">(${r.pen})</span>` : ""}</td><td class="num">${r.jugado.toFixed(0)} €</td>
+        <td class="num ${signo(r.neto)}">${eurS(r.neto)}</td><td class="num ${signo(r.roi || 0)}">${roiTxt(r.roi)}</td></tr>`;
+    }).join("");
+    return `<section class="panel"><div class="panel-h">Prueba de combinadas hasta el 12/12<span class="r">${plazo}</span></div>
+      <div class="stat-g">
+        <div><span>Beneficio simulado</span><b class="${signo(tot.neto)}">${eurS(tot.neto)}</b><small>a ${PRUEBA.apuesta} € cada una</small></div>
+        <div><span>Rentabilidad</span><b class="${signo(tot.roi || 0)}">${roiTxt(tot.roi)}</b><small>sobre lo jugado</small></div>
+        <div><span>Jugado</span><b>${tot.jugado.toFixed(0)} €</b><small>${tot.n} combinadas${tot.pen ? ` · ${tot.pen} pendientes` : ""}</small></div>
+        <div><span>Acertadas</span><b>${tot.n ? Math.round(tot.gan / tot.n * 100) + " %" : "—"}</b><small>${tot.gan} de ${tot.n}</small></div>
+      </div>
+      <div class="tabla-wrap"><table class="t"><thead><tr><th>Tipo</th><th class="num">Gan–Per</th><th class="num">Jugado</th><th class="num">Neto</th><th class="num">Rent.</th></tr></thead><tbody>${filas}</tbody></table></div>
+      <div class="panel-b"><p class="pie-n">Todas las combinadas publicadas desde el 12 de noviembre, con las cuotas aproximadas. Entre paréntesis, las pendientes.</p></div></section>`;
+  }
+
+  // Lo que has jugado de verdad, día a día, con tu cuota corregida y lo que cobrarías.
+  function misApuestas() {
+    const delMes = st.apuestas.filter(a => a.fecha && mesDe(a.fecha) === st.mes);
+    if (!delMes.length) return `<section class="panel"><div class="panel-h">Mis apuestas</div><div class="panel-b"><p class="muted" style="margin:0">Aquí salen los dobles y la soñadora que marques con «La he jugado», con tu cuota. Se guardan en este móvil u ordenador.</p></div></section>`;
+    const fechas = [...new Set(delMes.map(a => a.fecha))].sort().reverse();
+    const cobro = a => a.estado === "nula" ? a.importe : a.importe * a.cuota;
+    const dias = fechas.map(f => {
+      const l = delMes.filter(a => a.fecha === f).sort((a, z) => (a.ref || "").localeCompare(z.ref || ""));
+      const so = l.filter(a => /-sonadora$/.test(a.ref || "")), db = l.filter(a => a.tipo === "doble" && !/-sonadora$/.test(a.ref || ""));
+      const filas = l.map(a => {
+        const bn = beneficio(a);
+        return `<li class="${a.estado}"><span class="d">${esc(a.descripcion)}</span>
+          <span class="r ${a.estado === "pendiente" ? "" : signo(bn)}">${a.estado === "pendiente" ? eur(a.importe * a.cuota) : (bn > 0 ? "+" : "") + eur(bn)}</span>
+          <span class="n">${eur(a.importe)} × ${cuo(a.cuota)} · <span class="est ${a.estado}">${EST_TXT[a.estado] || a.estado}</span>${a.estado === "pendiente" ? " · cobro si gana" : ""}</span></li>`;
+      }).join("");
+      const jug = l.reduce((t, a) => t + a.importe, 0);
+      const tD = db.reduce((t, a) => t + a.importe * a.cuota, 0), jD = db.reduce((t, a) => t + a.importe, 0);
+      const tS = so.reduce((t, a) => t + a.importe * a.cuota, 0), jS = so.reduce((t, a) => t + a.importe, 0);
+      const cerrado = l.every(a => a.estado !== "pendiente");
+      const real = l.reduce((t, a) => t + (a.estado === "ganada" || a.estado === "nula" ? cobro(a) : 0), 0);
+      const tot = (t, j) => `<b>${eur(t)}</b> <small class="muted">${t - j >= 0 ? "+" : ""}${eur(t - j)}</small>`;
+      const celdas = [
+        db.length ? `<div><span>${db.length === 1 ? "Si ganas el doble" : `Si ganas los ${db.length} dobles`}</span>${tot(tD, jD)}</div>` : "",
+        db.length && so.length ? `<div><span>Dobles + soñadora</span>${tot(tD + tS, jD + jS)}</div>` : "",
+        cerrado ? `<div><span>Resultado del día</span><b class="${signo(real - jug)}">${real - jug >= 0 ? "+" : ""}${eur(real - jug)}</b> <small class="muted">cobrado ${eur(real)}</small></div>` : "",
+      ].join("");
+      return `<div class="dia-h">${fechaLarga(f)}<span class="r">Jugado ${eur(jug)}</span></div><ul class="historial">${filas}</ul>${celdas ? `<div class="totales">${celdas}</div>` : ""}`;
+    }).join("");
+    return `<section class="panel"><div class="panel-h">Mis apuestas<span class="r">se cierran solas con los resultados</span></div>${dias}</section>`;
+  }
+
+  function vistaResultados() {
+    const meses = [...new Set(st.dias.map(d => mesDe(d.fecha)))].sort().reverse();
+    if (!meses.length) return vistaVacia();
+    if (!st.mes || !meses.includes(st.mes)) st.mes = meses[0];
+    const dias = st.dias.filter(d => mesDe(d.fecha) === st.mes).sort((a, b) => b.fecha.localeCompare(a.fecha));
+    const combs = dias.flatMap(d => combinadasDelDia(d).map(c => ({ ...c, fecha: d.fecha })));
+    const gan = combs.filter(c => c.estado === "ganada"), per = combs.filter(c => c.estado === "perdida"), pen = combs.filter(c => c.estado === "pendiente");
+    const picks = dias.flatMap(d => d.picks || []);
+    const pa = picks.filter(p => p.resultado === "acierto").length, pf = picks.filter(p => p.resultado === "fallo").length;
+    const decididas = gan.length + per.length;
+    const fmtC = v => v === null ? "—" : cuo(v);
+    const sel = meses.length > 1 ? `<select id="sel-mes" aria-label="Mes">${meses.map(m => `<option value="${m}" ${m === st.mes ? "selected" : ""}>${cap(mesBonito(m))}</option>`).join("")}</select>` : "";
+    const bloques = dias.map(d => {
+      const cs = combinadasDelDia(d);
+      if (!cs.length) return "";
+      const g = cs.filter(c => c.estado === "ganada").length, cerr = cs.filter(c => c.estado !== "pendiente").length;
+      return `<section class="panel"><div class="panel-h">${fechaLarga(d.fecha)}<span class="r">${cerr ? `${g} de ${cerr} ganadas` : "pendientes"}</span></div>
+        <div class="panel-b"><div class="boletos">${cs.map(c => boleto({ cls: c.id === "sonadora" ? "oro" : "", titulo: esc(c.nombre), cuota: c.cuota, estado: c.estado, lista: c.lista })).join("")}</div></div></section>`;
+    }).join("");
+    return cab({
+      chip: "Resultados", sel, titulo: "Así van las <em>combinadas</em>", sub: `${cap(mesBonito(st.mes))} · todas las publicadas, las jugaras o no`,
+      kpis: [kpi("Ganadas", gan.length, `cuota media ${fmtC(media(gan.map(c => c.cuota)))}`, "pos"), kpi("Perdidas", per.length, `cuota media ${fmtC(media(per.map(c => c.cuota)))}`, "neg"),
+        kpi("Combinadas acertadas", decididas ? Math.round(gan.length / decididas * 100) + " %" : "—", pen.length ? `${pen.length} pendientes` : ""),
+        kpi("Picks acertados", pa + pf ? Math.round(pa / (pa + pf) * 100) + " %" : "—", `${pa} de ${pa + pf}`, "acc")],
+    }) + misApuestas() + vistaPrueba()
+      + (bloques || `<section class="panel vacio"><h2>Aún no hay combinadas este mes</h2></section>`)
+      + `<p class="pie-n">Los resultados se apuntan al día siguiente de cada partido. Una combinada se gana si aciertan todas sus selecciones; si se suspende un partido, esa selección cuenta como nula y no cuenta en la cuota.</p>`;
+  }
+
+  function grafica(b) {
+    const pts = b.puntos;
+    if (pts.length < 2) return `<div class="panel-b"><p class="muted" style="margin:0">La gráfica aparece cuando cierres la primera apuesta (ganada o perdida).</p></div>`;
+    const vals = pts.map(p => p.saldo);
+    let lo = Math.min(...vals, b.inicial), hi = Math.max(...vals, b.inicial);
+    const pad = hi > lo ? (hi - lo) * 0.15 : 5; lo -= pad; hi += pad;
+    const W = 640, H = 220, L = 44, R = 12, T = 12, B = 16, n = pts.length - 1;
+    const x = i => L + (W - L - R) * i / n, y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución del saldo de la banca"><defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--odd-ink);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--odd-ink);stop-opacity:0"/></linearGradient></defs>`;
+    for (let k = 0; k <= 4; k++) { const v = lo + (hi - lo) * k / 4, yy = y(v); s += `<line class="grid-l" x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}"/><text class="eje" x="${L - 6}" y="${yy + 4}" text-anchor="end">${Math.round(v)}</text>`; }
+    s += `<line class="base-l" x1="${L}" x2="${W - R}" y1="${y(b.inicial)}" y2="${y(b.inicial)}"/>`;
+    const poly = pts.map((p, i) => `${x(i)},${y(p.saldo)}`).join(" ");
+    s += `<polygon fill="url(#ar)" points="${x(0)},${H - B} ${poly} ${x(n)},${H - B}"/><polyline class="linea" points="${poly}"/>`;
+    pts.forEach((p, i) => { s += `<g class="pt" data-i="${i}"><rect class="hit" x="${x(i) - (W - L - R) / n / 2}" y="${T}" width="${(W - L - R) / n}" height="${H - T - B}"/><circle class="punto" cx="${x(i)}" cy="${y(p.saldo)}" r="${i === n ? 5.5 : 3.5}"/></g>`; });
+    return `<div class="grafica" id="grafica">${s}</svg><div class="tip" id="tip" hidden></div></div>`;
+  }
+
+  function vistaBanca(b) {
+    const filas = [...st.apuestas].sort((a, z) => z.creada.localeCompare(a.creada)).map(a => {
+      const bn = beneficio(a);
+      const est = [["pendiente", "Pendiente"], ["ganada", "Ganada"], ["perdida", "Perdida"], ["nula", "Nula"]]
+        .map(([e, t]) => `<button class="chip ${e} ${a.estado === e ? "on" : ""}" data-estado="${e}" data-id="${esc(a.id)}" ${st.puedeEscribir ? "" : "disabled"}>${t}</button>`).join("");
+      const borrar = st.puedeEscribir ? `<button class="chip borrar ${st.borrarPend === a.id ? "confirmar" : ""}" data-borrar="${esc(a.id)}" aria-label="Borrar apuesta">${st.borrarPend === a.id ? "¿Borrar?" : "✕"}</button>` : "";
+      return `<tr><td style="white-space:nowrap">${fechaCorta(a.fecha)}</td><td>${esc(a.descripcion)}</td><td class="num">${eur(a.importe)}</td><td class="num">${cuo(a.cuota)}</td>
+        <td class="num ${signo(bn)}">${a.estado === "pendiente" ? "—" : (bn > 0 ? "+" : "") + eur(bn)}</td>
+        <td><div class="chips">${est}${borrar}</div></td></tr>`;
+    }).join("");
+    const cfg = st.cfg;
+    return cab({
+      chip: "Seguimiento", titulo: "Mi <em>banca</em>", sub: `Empezó en ${eur(b.inicial)}${cfg.banca_desde ? ` el ${fechaCorta(cfg.banca_desde)}` : ""} · cada euro apuntado, ganado o perdido`,
+      kpis: [kpi("Disponible", eur(b.disponible), `banca ${eur(b.saldo)} con lo que está en juego`, "acc"),
+        kpi("Rendimiento", (b.rend > 0 ? "+" : "") + b.rend.toFixed(1).replace(".", ",") + " %", `${b.saldo - b.inicial >= 0 ? "+" : ""}${eur(b.saldo - b.inicial)}`, b.rend > 0 ? "pos" : b.rend < 0 ? "neg" : ""),
+        kpi("En juego", eur(b.pendiente)),
+        b.real === null ? kpi("Acierto", "—", "sin apuestas cerradas") : kpi("Acierto real", Math.round(b.real) + " %", `${b.est !== null ? `estimado ${Math.round(b.est)} % · ` : ""}${b.n} cerradas`)],
+    }) + `<section class="panel"><div class="panel-h">Evolución del saldo<span class="r">línea discontinua: banca inicial</span></div>${grafica(b)}</section>
+      <section class="panel"><div class="panel-h">Mis apuestas<span class="r">${st.apuestas.length}</span></div>
+        ${filas ? `<div class="tabla-wrap"><table class="t"><thead><tr><th>Día</th><th>Apuesta</th><th class="num">Importe</th><th class="num">Cuota</th><th class="num">Resultado</th><th>Estado</th></tr></thead><tbody>${filas}</tbody></table></div>`
+          : `<div class="panel-b"><p class="muted" style="margin:0">Todavía no has guardado ninguna apuesta. En cada doble o combinada pulsa «La he jugado».</p></div>`}
+      </section>
+      <section class="panel reglas"><div class="panel-h">Cómo se calcula cuánto apostar</div><div class="panel-b"><ul>
+        <li>Dobles: el ${Math.round(cfg.stake_doble * 100)} % de la banca en cada uno, máximo ${cfg.max_dobles} al día.</li>
+        <li>Para simples y combinadas, corrijo mi probabilidad acercándola a la que da la cuota (mitad y mitad), porque mis estimaciones suelen ser optimistas.</li>
+        <li>Si probabilidad × cuota no pasa de 1, no hay valor: 0 €, aunque parezca segura.</li>
+        <li>Importe = ¼ de Kelly sobre la banca actual. Topes: ${Math.round(cfg.tope_simple * 100)} % por apuesta simple, ${Math.round(cfg.tope_combinada * 100)} % por combinada y ${Math.round(cfg.tope_diario * 100)} % en total al día.</li>
+        <li>Los ${eur(cfg.banca_inicial).replace(",00", "")} son la banca entera. Si baja, no se recarga para recuperar.</li>
+        <li>Las apuestas que apuntas se guardan en este dispositivo. Si borras los datos del navegador, se pierden.</li>
+      </ul></div></section>`;
+  }
+
+  function render() {
+    const v = vista(), b = banca(), app = document.getElementById("app");
+    document.querySelectorAll(".tabs a, .abajo a").forEach(a => a.classList.toggle("on", a.dataset.v === v));
+    document.getElementById("saldo-chip").textContent = eur(b.disponible);
+    document.getElementById("juego-chip").textContent = eur(b.pendiente);
+    const raw = st.dias.find(x => x.fecha === st.fecha) || st.dias[0];
+    document.getElementById("lado-izq").innerHTML = ladoIzq(b);
+    document.getElementById("lado-der").innerHTML = st.cargado && raw ? boletoLateral(raw, b) : "";
+    const nd = document.getElementById("n-dobles");
+    if (nd) { const n = raw ? doblesDelDia(raw).length : 0; nd.textContent = n; nd.hidden = !n; }
+    if (st.error && !st.dias.length && v !== "banca") { app.innerHTML = `<section class="panel vacio"><h2>No se pueden cargar los datos</h2><p class="muted">${esc(st.error)}</p></section>`; return; }
+    if (v === "banca") { app.innerHTML = vistaBanca(b); conectarGrafica(b); return; }
+    if (!st.cargado) return;
+    if (!st.dias.length) { app.innerHTML = vistaVacia(); return; }
+    if (v === "resultados") { app.innerHTML = vistaResultados(); return; }
+    if (v === "dobles") { app.innerHTML = vistaDobles(raw, b); return; }
+    if (v === "sonadoras") { app.innerHTML = vistaSonadoras(raw, b); return; }
+    const d = preparar(raw, b.saldo);
+    app.innerHTML = v === "combinadas" ? vistaCombinadas(d, b) : vistaPartidos(d, b);
+  }
+
+  function conectarGrafica(b) {
+    const g = document.getElementById("grafica"); if (!g) return;
+    const tip = document.getElementById("tip");
+    g.querySelectorAll(".pt").forEach(pt => {
+      const show = () => {
+        const p = b.puntos[+pt.dataset.i];
+        tip.innerHTML = `<strong>${eur(p.saldo)}</strong><br>${esc(p.etiqueta)}`; tip.hidden = false;
+        const c = pt.querySelector("circle").getBoundingClientRect(), r = g.getBoundingClientRect();
+        let xx = c.left - r.left + 10; if (xx > r.width - 230) xx = c.left - r.left - 230;
+        tip.style.left = Math.max(0, xx) + "px"; tip.style.top = Math.max(0, c.top - r.top - 24) + "px";
+      };
+      pt.addEventListener("mouseenter", show); pt.addEventListener("click", show);
+    });
+    g.addEventListener("mouseleave", () => { tip.hidden = true; });
+  }
+  // ---------- eventos ----------
+  window.addEventListener("hashchange", () => { st.borrarPend = null; render(); window.scrollTo(0, 0); });
+  document.addEventListener("change", e => {
+    if (e.target.id === "sel-fecha") { st.fecha = e.target.value; render(); }
+    if (e.target.id === "sel-mes") { st.mes = e.target.value; render(); }
+  });
+  document.addEventListener("submit", async e => {
+    const f = e.target.closest(".jugar form"); if (!f) return;
+    e.preventDefault();
+    const importe = num(f.importe.value), cuota = num(f.cuota.value);
+    if (!(importe > 0) || !(cuota > 1)) { aviso(f, "Revisa el importe y la cuota (mayor que 1)."); return; }
+    if (!st.db) { aviso(f, "No hay conexión con los datos ahora mismo."); return; }
+    const btn = f.querySelector("button"); btn.disabled = true;
+    const raw = st.dias.find(x => x.fecha === st.fecha) || st.dias[0];
+    try {
+      await st.db.collection("apuestas").add({
+        fecha: raw ? raw.fecha : "", tipo: f.dataset.tipo, ref: f.dataset.ref, descripcion: f.dataset.desc,
+        importe: +importe.toFixed(2), cuota: +cuota.toFixed(2), prob: +f.dataset.prob, estado: "pendiente", creada: new Date().toISOString(),
+      });
+      aviso(f, "Guardada. La tienes en Banca.");
+    } catch (err) { btn.disabled = false; aviso(f, err.code === "quota_exceeded" ? "No caben más apuestas guardadas." : "No se ha podido guardar. Prueba otra vez."); }
+  });
+  function aviso(f, txt) { let m = f.parentElement.querySelector(".ok-msg"); if (!m) { m = document.createElement("p"); m.className = "ok-msg"; f.parentElement.appendChild(m); } m.textContent = txt; }
+  document.addEventListener("click", async e => {
+    const bDia = e.target.closest("[data-fecha]");
+    if (bDia) {
+      st.fecha = bDia.dataset.fecha;
+      if (["resultados", "banca"].includes(vista())) location.hash = "#partidos"; else { render(); window.scrollTo(0, 0); }
+      return;
+    }
+    const bEst = e.target.closest("[data-estado]"), bBor = e.target.closest("[data-borrar]");
+    if (bEst && st.db) { st.borrarPend = null; const id = bEst.dataset.id; const a = st.apuestas.find(x => x.id === id); if (!a || a.estado === bEst.dataset.estado) return;
+      try { await st.db.doc("apuestas/" + id).update({ estado: bEst.dataset.estado }); } catch { /* el snapshot mantiene el estado real */ } }
+    if (bBor && st.db) { const id = bBor.dataset.borrar;
+      if (st.borrarPend !== id) { st.borrarPend = id; render(); return; }
+      st.borrarPend = null; try { await st.db.doc("apuestas/" + id).delete(); } catch { render(); } }
+  });
+
+  // ---------- datos ----------
+  // Picks y resultados: archivos JSON que publica la tarea diaria.
+  // Apuestas: se guardan en este dispositivo (localStorage).
+  const CLAVE = "picks-apuestas-v1";
+  const leerApuestas = () => { try { return JSON.parse(localStorage.getItem(CLAVE) || "[]"); } catch { return []; } };
+  const guardarApuestas = l => { try { localStorage.setItem(CLAVE, JSON.stringify(l)); return true; } catch { return false; } };
+  st.apuestas = leerApuestas();
+  st.db = {
+    collection: () => ({ add: async data => {
+      const l = leerApuestas(); l.push({ id: Math.random().toString(36).slice(2, 12), ...data });
+      if (!guardarApuestas(l)) throw { code: "unavailable" };
+      st.apuestas = l; render();
+    } }),
+    doc: path => {
+      const id = path.split("/")[1];
+      return {
+        update: async cambios => { const l = leerApuestas().map(a => a.id === id ? { ...a, ...cambios } : a); guardarApuestas(l); st.apuestas = l; render(); },
+        delete: async () => { const l = leerApuestas().filter(a => a.id !== id); guardarApuestas(l); st.apuestas = l; render(); },
+      };
+    },
+  };
+  // Cierra solas las apuestas apuntadas cuando el pick o la combinada ya tiene resultado.
+  function cerrarApuestas() {
+    let cambios = false;
+    const l = leerApuestas().map(a => {
+      if (a.estado !== "pendiente" || !a.fecha) return a;
+      const dia = st.dias.find(x => x.fecha === a.fecha); if (!dia) return a;
+      const id = String(a.ref || "").slice(a.fecha.length + 1);
+      let nuevo = null;
+      if (a.tipo === "combinada" || a.tipo === "doble") {
+        const c = (a.tipo === "doble" ? [...doblesDelDia(dia), sonadoraDobles(dia)].filter(Boolean) : combinadasDelDia(dia)).find(x => x.id === id);
+        if (c && c.estado !== "pendiente") nuevo = c.estado;
+      } else if (a.tipo === "sonadora") {
+        const c = sonadorasDelDia(dia).find(x => "son-" + x.id === id);
+        if (c && c.estado !== "pendiente") nuevo = c.estado;
+      } else {
+        const p = (dia.picks || []).find(x => x.id === id);
+        nuevo = p && { acierto: "ganada", fallo: "perdida", nulo: "nula" }[p.resultado];
+      }
+      if (!nuevo) return a;
+      cambios = true; return { ...a, estado: nuevo };
+    });
+    if (cambios) { guardarApuestas(l); st.apuestas = l; }
+  }
+  const v = () => "?v=" + Date.now();
+  async function cargar() {
+    try {
+      const [cfg, idx] = await Promise.all([
+        fetch("data/config.json" + v()).then(r => r.ok ? r.json() : {}),
+        fetch("data/index.json" + v()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      ]);
+      st.cfg = { ...DEF_CFG, ...cfg };
+      const fechas = (idx.dias || []).slice().sort().reverse().slice(0, 90);
+      const dias = await Promise.all(fechas.map(f => fetch(`data/dias/${f}.json` + v()).then(r => r.ok ? r.json() : null).catch(() => null)));
+      st.dias = dias.filter(Boolean);
+      if (!st.fecha || !st.dias.some(x => x.fecha === st.fecha)) st.fecha = st.dias[0]?.fecha || null;
+      st.error = null;
+      cerrarApuestas();
+    } catch { st.error = "No se han podido cargar los picks. Comprueba la conexión y recarga."; }
+    st.cargado = true; render();
+  }
+  render();
+  cargar();
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") cargar(); });
+})();
+</script>
+</body>
+</html>
