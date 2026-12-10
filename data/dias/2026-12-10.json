@@ -1,0 +1,273 @@
+{
+  "fecha": "2026-12-10",
+  "titulo": "Jueves 10 de diciembre · Europa League y Conference League",
+  "generado": "2026-12-10 09:17",
+  "nota": "Elegido por fútbol, no por cuota. Hoy NO hay archivo de Winamax de jugadores, córners y tarjetas, y no he encontrado datos fiables de córners, remates ni árbitros de estos partidos (muchas webs de estadísticas no cargan desde aquí): por eso todos los picks son de resultado o goles y no hay soñadora de dos por partido. Cuotas: las de 1X2 (Benfica, Real Sociedad, Bournemouth y NEC) son de Winamax (The Odds API). Las dobles oportunidades están ESTIMADAS con la prob justa de Pinnacle (cuota = 1 / (prob x 1,06)); las líneas de 1,5 y 3,5 goles, ESTIMADAS a partir de la mediana del «más de 2,5»; la del Hapoel, estimada con mi probabilidad. Corrige la cuota real al apuntar la apuesta. No hay alineaciones (salen una hora antes): ojo a rotaciones de Juventus, Trabzonspor, Plzeň y Real Sociedad. Partidos que he dejado fuera por 50-50: Lyon-Union, Salzburgo-Sparta, Anderlecht-Hoffenheim, Rennes-Dinamo, Jagiellonia-Palace, Milan-Sunderland, Friburgo-Panathinaikos, Brann-Braga, Copenhague-Lugano, Sint-Truiden-Ajax y AGF-Twente.",
+  "picks": [
+    {
+      "id": "ben-ofi",
+      "hora": "21:00",
+      "competicion": "Europa League",
+      "local": "Benfica",
+      "visitante": "OFI Creta",
+      "seleccion": "Gana el Benfica",
+      "mercado": "1X2",
+      "cuota": 1.08,
+      "prob": 0.82,
+      "motivo": "El Benfica es quinto con 12 puntos y quiere el top 8; en casa lo ha ganado todo (cinco de cinco). El OFI va 21.º con 6 puntos y viene de tres derrotas en sus últimos cinco partidos.",
+      "riesgo": "No he encontrado bajas confirmadas. Si el Benfica rota pensando en la liga, el partido puede costar. Cuota de Winamax.",
+      "alternativa": "Benfica: más de 1,5 goles (70 %)"
+    },
+    {
+      "id": "lev-bes",
+      "hora": "21:00",
+      "competicion": "Europa League",
+      "local": "Bayer Leverkusen",
+      "visitante": "Besiktas",
+      "seleccion": "Leverkusen o empate (doble oportunidad)",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.11,
+      "prob": 0.8,
+      "motivo": "El Leverkusen es cuarto con 12 puntos y solo ha encajado 1 gol en 5 partidos de Europa League. Llega lanzado: 3-1 al Gladbach, victoria ante el Dortmund y es segundo en la Bundesliga. El Besiktas encaja mucho fuera de casa.",
+      "riesgo": "Los partidos del Besiktas en Europa League tienen 4,4 goles de media: si marca pronto, puede complicarlo. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Más de 1,5 goles en el partido (77 %)"
+    },
+    {
+      "id": "omo-cel",
+      "hora": "18:45",
+      "competicion": "Europa League",
+      "local": "Omonia",
+      "visitante": "Celtic",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.15,
+      "prob": 0.8,
+      "motivo": "Los dos encajan mucho: el Omonia lleva 11 goles en contra en 5 partidos y el Celtic, 12. Sus tres últimos partidos europeos: Omonia 1-4 (Benfica), 1-3 (NEC) y 1-4 (Juventus); Celtic 1-2 (Celta), 3-2 (Besiktas) y 2-1 (Torreense). Los dos se juegan entrar en los 24 primeros. Cumple la regla de los últimos 3 partidos de los dos (lección del 25/11).",
+      "riesgo": "Duelo directo con miedo a perder (lección del 09/12), aunque aquí los dos encajan muchísimo. Cuota ESTIMADA.",
+      "alternativa": "Ambos marcan (62 %)"
+    },
+    {
+      "id": "az-stu",
+      "hora": "18:45",
+      "competicion": "Europa League",
+      "local": "AZ Alkmaar",
+      "visitante": "Sturm Graz",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.11,
+      "prob": 0.78,
+      "motivo": "Los tres últimos partidos europeos del AZ suman 13 goles (4-0 en Ereván, 1-2 con la Juventus y 4-2 en Praga) y los del Sturm, 10 (1-0, 2-3 y 1-3). El AZ necesita ganar para entrar en el top 8 y el Sturm está 31.º, obligado a puntuar.",
+      "riesgo": "El AZ ha perdido 3 de sus últimos 4 partidos en casa: no juego su victoria. Cuota ESTIMADA.",
+      "alternativa": "AZ o empate (77 %)"
+    },
+    {
+      "id": "rso-tor",
+      "hora": "21:00",
+      "competicion": "Europa League",
+      "local": "Real Sociedad",
+      "visitante": "Torreense",
+      "seleccion": "Gana la Real Sociedad",
+      "mercado": "1X2",
+      "cuota": 1.1,
+      "prob": 0.78,
+      "motivo": "La Real Sociedad está fuera de los 24 primeros y tiene que ganar en casa. El Torreense es de los equipos más flojos de la fase: sus partidos tienen 2,2 goles de media y suele ir por detrás.",
+      "riesgo": "No he podido confirmar el estado de Oyarzabal ni el once. Si la Real rota mucho, el partido se cierra. Cuota de Winamax.",
+      "alternativa": "Más de 1,5 goles en el partido (74 %)"
+    },
+    {
+      "id": "hbs-juv",
+      "hora": "18:45",
+      "competicion": "Europa League",
+      "local": "Hapoel Be'er Sheva",
+      "visitante": "Juventus",
+      "seleccion": "Hapoel Be'er Sheva: menos de 1,5 goles",
+      "mercado": "Goles por equipo",
+      "cuota": 1.14,
+      "prob": 0.8,
+      "motivo": "El Hapoel es penúltimo con 1 punto y solo ha marcado 2 goles en 5 partidos (0-4, 0-2, 1-2 en los tres últimos). Juega en campo neutral (Bucarest). La Juventus es segunda con 13 puntos.",
+      "riesgo": "La Juventus puede rotar (juega la Serie A en tres días). Cuota ESTIMADA: por la lección del 02/12, goles por equipo con cuota estimada no va en dobles ni en combinadas (solo en la soñadora).",
+      "alternativa": "Gana la Juventus (72 %)"
+    },
+    {
+      "id": "get-esc",
+      "hora": "18:45",
+      "competicion": "Conference League",
+      "local": "Getafe",
+      "visitante": "Inter Club d'Escaldes",
+      "seleccion": "Menos de 3,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.43,
+      "prob": 0.77,
+      "motivo": "El Getafe de Bordalás marca muy poco: perdió 0-1 con el Iberia, 0-1 con el Brighton y 1-3 con el Atlético en liga. Tiene unos 15 jugadores sanos y Mangala, sancionado. El Escaldes ganó 2-0 al Copenhague, pero perdió 1-2 y 1-3.",
+      "riesgo": "El Getafe encajó 5 con el Lugano (2-5). Cuota ESTIMADA.",
+      "alternativa": "Gana el Getafe (66 %)"
+    },
+    {
+      "id": "hea-bor",
+      "hora": "21:00",
+      "competicion": "Conference League",
+      "local": "Hearts",
+      "visitante": "Borac Banja Luka",
+      "seleccion": "Más de 1,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.15,
+      "prob": 0.76,
+      "motivo": "El Hearts está obligado a ganar (1 punto) y sus tres últimos partidos europeos sumaron 5, 4 y 2 goles. Al Borac le faltan sus dos laterales titulares (Herrera y Pascual, sancionados) y perdió 2-3 con el Atalanta y 0-2 en Mjällby.",
+      "riesgo": "El Hearts tiene muchas bajas, entre ellas Calvin Miller, su lanzador de penaltis. Cuota ESTIMADA.",
+      "alternativa": "Gana el Hearts (60 %)"
+    },
+    {
+      "id": "om-cel",
+      "hora": "18:45",
+      "competicion": "Europa League",
+      "local": "Marsella",
+      "visitante": "Celta",
+      "seleccion": "Menos de 3,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.33,
+      "prob": 0.76,
+      "motivo": "Desde la primera jornada, todos los partidos europeos del Marsella han acabado con un solo gol (3 a favor y 6 en contra en 5 partidos). Al Celta le falta Miguel Román y Hugo González llega tocado; sus partidos tienen 2,6 goles de media.",
+      "riesgo": "El Celta está casi obligado a ganar y puede abrir el partido. Cuota ESTIMADA.",
+      "alternativa": "Marsella o empate (72 %)"
+    },
+    {
+      "id": "tra-jab",
+      "hora": "18:45",
+      "competicion": "Conference League",
+      "local": "Trabzonspor",
+      "visitante": "Jablonec",
+      "seleccion": "Trabzonspor o empate (doble oportunidad)",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.09,
+      "prob": 0.76,
+      "motivo": "El Trabzonspor es octavo con 9 puntos y tiene a Salah en forma (3 goles y 3 asistencias en 4 partidos). El Jablonec juega partidos cerrados (2-0, 1-1 y 0-0 en los tres últimos).",
+      "riesgo": "Al Trabzonspor le faltan nueve jugadores y Reis puede rotar antes del derbi con el Fenerbahçe del domingo: por eso no juego su victoria seca (lección del 22/11). Arbitra John Brooks. Cuota ESTIMADA.",
+      "alternativa": "Menos de 3,5 goles (72 %)"
+    },
+    {
+      "id": "bou-plz",
+      "hora": "21:00",
+      "competicion": "Europa League",
+      "local": "Bournemouth",
+      "visitante": "Viktoria Plzeň",
+      "seleccion": "Gana el Bournemouth",
+      "mercado": "1X2",
+      "cuota": 1.21,
+      "prob": 0.74,
+      "motivo": "El Bournemouth es líder con 15 puntos (5 de 5) y lleva seis victorias seguidas en la Premier con Marco Rose. Puede ser el segundo equipo en ganar sus seis primeros partidos europeos. El Plzeň va 19.º y juega la liga dos días después: rotará.",
+      "riesgo": "Ya perdió 0-2 en casa con el Hull contra un rival encerrado (lección del 05/12). Cuota de Winamax.",
+      "alternativa": "Más de 1,5 goles en el partido (75 %)"
+    },
+    {
+      "id": "cel-oly",
+      "hora": "18:45",
+      "competicion": "Europa League",
+      "local": "Celje",
+      "visitante": "Olympiacos",
+      "seleccion": "Menos de 3,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.46,
+      "prob": 0.74,
+      "motivo": "El Olympiacos ha marcado solo 6 goles en 5 partidos y le faltan El Kaabi (su 9), Chiquinho y Bailey. Sus tres últimos: 1-0, 0-0 y 2-4. Al Celje le falta Tutyškinas (sancionado).",
+      "riesgo": "Los últimos partidos del Celje fueron abiertos (2-2, 3-2 y 0-0). Cuota ESTIMADA.",
+      "alternativa": "Olympiacos o empate (70 %)"
+    },
+    {
+      "id": "ara-nec",
+      "hora": "18:45",
+      "competicion": "Europa League",
+      "local": "Ararat-Armenia",
+      "visitante": "NEC Nijmegen",
+      "seleccion": "Gana el NEC",
+      "mercado": "1X2",
+      "cuota": 1.38,
+      "prob": 0.68,
+      "motivo": "El Ararat es último con 0 puntos, 4 goles a favor y 16 en contra. El NEC es octavo con 10 puntos y busca su cuarta victoria europea seguida (3-1, 3-1 y 4-2).",
+      "riesgo": "Viaje largo y campo difícil. Pick algo más flojo: fuera de dobles. Cuota de Winamax.",
+      "alternativa": "NEC: más de 1,5 goles (65 %)"
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "descripcion": "Las tres más sólidas, de dos mercados: victoria del Benfica, Leverkusen o empate y goles en Omonia-Celtic. Cuota aproximada 1,38.",
+      "picks": [
+        "ben-ofi",
+        "lev-bes",
+        "omo-cel"
+      ]
+    },
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Dos favoritos locales que tienen que ganar y un «menos goles» en Celje. Cuota aproximada 1,94.",
+      "picks": [
+        "bou-plz",
+        "rso-tor",
+        "cel-oly"
+      ]
+    },
+    {
+      "id": "tarde",
+      "nombre": "La de las 18:45",
+      "descripcion": "Tres partidos de la misma franja: goles en Alkmaar y «menos de 3,5» en Marsella y Getafe. Cuota aproximada 2,11.",
+      "picks": [
+        "az-stu",
+        "om-cel",
+        "get-esc"
+      ]
+    },
+    {
+      "id": "sonadora",
+      "nombre": "La soñadora",
+      "descripcion": "Un pick de cada partido bueno del día (13), Cuota aproximada 11,2. Es un capricho: cantidad mínima.",
+      "picks": [
+        "ben-ofi",
+        "lev-bes",
+        "omo-cel",
+        "az-stu",
+        "rso-tor",
+        "hbs-juv",
+        "get-esc",
+        "hea-bor",
+        "om-cel",
+        "tra-jab",
+        "bou-plz",
+        "cel-oly",
+        "ara-nec"
+      ]
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "ben-ofi",
+        "omo-cel"
+      ]
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "lev-bes",
+        "az-stu"
+      ]
+    },
+    {
+      "id": "d3",
+      "picks": [
+        "rso-tor",
+        "om-cel"
+      ]
+    },
+    {
+      "id": "d4",
+      "picks": [
+        "get-esc",
+        "hea-bor"
+      ]
+    }
+  ],
+  "sonadoras": []
+}
