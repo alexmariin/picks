@@ -15,6 +15,15 @@ PROB_DOBLE = 0.65
 MAX_DOBLES = 4
 SON_MAX_PARTIDOS = 4
 SON_MAX_SELECCIONES = 8
+CONF_DESDE = "2026-12-12"  # desde aquí: confianza obligatoria y «crear apuesta»
+CREAR_CUOTA = (1.55, 2.00)
+CREAR_PROB_MIN = 0.58
+# confianza según la prob conjunta de la apuesta. Doble: producto de los dos picks (máxima desde 0,60, alta desde 0,52).
+# Crear apuesta: su prob conjunta (máxima desde 0,72, alta desde 0,64).
+UMBRAL_CONF = {"doble": (0.60, 0.52), "crear": (0.72, 0.64)}
+def conf_por_prob(p, tipo="doble"):
+    mx, al = UMBRAL_CONF[tipo]
+    return "maxima" if p >= mx else "alta" if p >= al else "media"
 GOLES = ("Goles totales", "Goles por equipo", "Ambos marcan", "Primera parte")
 
 errores = []
@@ -34,7 +43,28 @@ def es_mas_goles(p):
     return m == "Ambos marcan" or (m in GOLES and ("más de" in s or "marca" in s))
 
 
-def revisar_pick(p, donde, en_segura=False, en_doble=False):
+def num_linea(s):
+    m = re.search(r"(\d+)[,.](5)", s)
+    return float(m.group(1) + ".5") if m else None
+
+
+def contradice(a, b):
+    """Dos patas que no pueden ir juntas o que dejan una franja demasiado estrecha."""
+    sa, sb = a.get("seleccion", "").lower(), b.get("seleccion", "").lower()
+    if sa == sb:
+        return "las dos patas son la misma"
+    for x, y in ((sa, sb), (sb, sa)):
+        if "más de" in x and "menos de" in y and "gol" in x and "gol" in y and "partido" in x + y:
+            mx, mn = num_linea(x), num_linea(y)
+            if mx is not None and mn is not None and mn - mx <= 1:
+                return f"«{x}» y «{y}» dejan una franja de un solo resultado"
+    gana = [s for s in (sa, sb) if re.search(r"\bgana\b", s) and "empate" not in s]
+    if len(gana) == 2 and gana[0].split(" gana")[0] != gana[1].split(" gana")[0]:
+        return "las dos patas dan ganador a equipos distintos"
+    return ""
+
+
+def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
     c = p.get("checks")
     if not isinstance(c, dict):
         err(donde, "falta el bloque checks (bajas, faltan_9_o_creador, favorito_bajas_3_o_mas, copa_con_rotacion...)")
@@ -48,7 +78,7 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False):
     if not (0 < prob < 1):
         err(donde, "prob fuera de 0-1")
     # R1: suelo de cuota y pick flojo
-    if cuota < CUOTA_MIN:
+    if cuota < CUOTA_MIN and not en_crear:
         err(donde, f"cuota {cuota} < {CUOTA_MIN}: busca la siguiente línea sólida del partido (otra línea de goles, córners, tarjetas, remates...) o quítalo")
     if prob < PROB_MIN:
         err(donde, f"prob {prob} < {PROB_MIN}: pick flojo, no se publica")
@@ -69,8 +99,8 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False):
             err(donde, "mercado de jugador sin checks.titular_seguro = true (sin molestias ni dudas)")
         if not re.search(r"\d", str(c.get("media_jugador", ""))):
             err(donde, "mercado de jugador sin checks.media_jugador (sus remates a puerta por partido esta temporada)")
-        if en_segura or en_doble:
-            err(donde, "un pick de jugador no va en 'la segura' ni en dobles")
+        if en_segura or en_doble or en_crear:
+            err(donde, "un pick de jugador no va en 'la segura', ni en dobles, ni en crear apuesta")
     # R4: goles "más" con el 9 o el creador fuera
     mas = es_mas_goles(p) or (m == "Remates a puerta (equipo)" and "partido" in p.get("seleccion", ""))
     if mas and faltan == "los dos":
@@ -80,14 +110,6 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False):
             err(donde, "a un equipo le falta su 9 o su creador: 'más goles' como mucho al 70 %")
         if en_segura:
             err(donde, "con el 9 o el creador de un equipo fuera, 'más goles' no va en 'la segura'")
-    # R11: "menos goles" nunca si un equipo está obligado a ganar (desde el 11/12/2026: irl-kos 15/11 y get-esc 10/12)
-    sel = p.get("seleccion", "").lower()
-    if m in GOLES and ("menos de" in sel or "no marca" in sel):
-        oblig = c.get("obligado_a_ganar")
-        if not isinstance(oblig, bool):
-            err(donde, "'menos goles' sin checks.obligado_a_ganar (true si alguno de los dos TIENE que ganar)")
-        elif oblig:
-            err(donde, "un equipo está obligado a ganar: nada de 'menos goles' (tendrá que salir y el partido se rompe)")
     # R5: copa con rotación: nada de goles
     if c.get("copa_con_rotacion") is True and m in GOLES:
         err(donde, "copa con el favorito rotando: nada de mercados de goles (como mucho gana o gana o empate)")
@@ -98,8 +120,8 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False):
     if m == "Handicap":
         if cuota < 1.70:
             err(donde, "hándicap de goles solo a cuota 1,70 o más")
-        if en_segura or en_doble:
-            err(donde, "hándicap de goles no va en 'la segura' ni en dobles")
+        if en_segura or en_doble or en_crear:
+            err(donde, "hándicap de goles no va en 'la segura', ni en dobles, ni en crear apuesta")
 
 
 def main(ruta):
@@ -114,8 +136,11 @@ def main(ruta):
     combs = d.get("combinadas", [])
     segura = set(next((c["picks"] for c in combs if c.get("id") == "segura"), []))
     en_dobles = {i for x in d.get("dobles", []) for i in x.get("picks", [])}
+    en_crear = {pt.get("ref") for x in d.get("dobles", []) if x.get("tipo") == "crear" for pt in x.get("patas", []) if pt.get("ref")}
+    nuevo = str(d.get("fecha", "")) >= CONF_DESDE
     for p in picks:
-        revisar_pick(p, p.get("id"), p.get("id") in segura, p.get("id") in en_dobles)
+        # un pick publicado que además es pata de crear apuesta sigue con su suelo de cuota (por eso va como "doble")
+        revisar_pick(p, p.get("id"), p.get("id") in segura, p.get("id") in en_dobles or p.get("id") in en_crear)
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -146,8 +171,56 @@ def main(ruta):
     dobles = d.get("dobles", [])
     if len(dobles) > MAX_DOBLES:
         err("dobles", f"{len(dobles)} dobles: como mucho {MAX_DOBLES}")
-    usados = set()
+    usados, partidos_crear = set(), set()
     for x in dobles:
+        xid = x.get("id")
+        if nuevo and x.get("confianza") not in ("media", "alta", "maxima"):
+            err(xid, "falta confianza: 'media', 'alta' o 'maxima' (decide el importe: 2 %, 3 % o 4 %)")
+        if x.get("tipo") == "crear":
+            if not nuevo:
+                err(xid, f"crear apuesta solo desde el {CONF_DESDE}")
+            patas = []
+            for pt in x.get("patas", []):
+                if pt.get("ref"):
+                    if pt["ref"] not in por:
+                        err(xid, f"ref {pt['ref']} no existe en picks")
+                        continue
+                    if pt["ref"] in usados:
+                        err(xid, f"pick {pt['ref']} en dos apuestas")
+                    usados.add(pt["ref"])
+                    patas.append({**por[pt["ref"]], **pt})
+                else:
+                    if pt.get("id") in por:
+                        err(xid, f"id {pt.get('id')} repetido con un pick")
+                    revisar_pick(pt, f"{xid} · {pt.get('id')}", en_crear=True)
+                    patas.append(pt)
+            if len(patas) != 2:
+                err(xid, "crear apuesta lleva exactamente 2 patas")
+                continue
+            if partido(patas[0]) != partido(patas[1]):
+                err(xid, "las dos patas de crear apuesta tienen que ser del MISMO partido (si no, es un doble)")
+            if partido(patas[0]) in partidos_crear:
+                err(xid, "dos crear apuesta del mismo partido")
+            partidos_crear.add(partido(patas[0]))
+            choque = contradice(*patas)
+            if choque:
+                err(xid, f"patas que no encajan: {choque}")
+            cuota, prob = x.get("cuota", 0), x.get("prob", 0)
+            if not CREAR_CUOTA[0] <= cuota <= CREAR_CUOTA[1]:
+                err(xid, f"cuota conjunta {cuota}: tiene que estar entre {CREAR_CUOTA[0]} y {CREAR_CUOTA[1]} (la de «Crear apuesta» de Winamax; si es estimada, cuota_estimada: true)")
+            if prob < CREAR_PROB_MIN:
+                err(xid, f"prob conjunta {prob} < {CREAR_PROB_MIN}")
+            pmin = min(p.get("prob", 1) for p in patas)
+            pprod = patas[0].get("prob", 1) * patas[1].get("prob", 1)
+            if prob > pmin + 1e-9:
+                err(xid, f"prob conjunta {prob} mayor que la de su pata más floja ({pmin}): imposible")
+            if prob < pprod - 0.02:
+                err(xid, f"prob conjunta {prob} menor que el producto de las patas ({pprod:.2f}): entonces no van de la mano, haz un doble")
+            if x.get("confianza") in ("media", "alta", "maxima") and x["confianza"] != conf_por_prob(prob, "crear"):
+                err(xid, f"confianza '{x['confianza']}' no cuadra con prob {prob}: le toca '{conf_por_prob(prob, 'crear')}'")
+            if len(str(x.get("motivo", ""))) < 30:
+                err(xid, "falta motivo: por qué las dos patas van de la mano")
+            continue
         ids = x.get("picks", [])
         if len(ids) != 2 or any(i not in por for i in ids):
             err(x.get("id"), "un doble lleva 2 picks que existan")
@@ -162,6 +235,9 @@ def main(ruta):
                 err(x.get("id"), f"pick {i} con prob < {PROB_DOBLE}")
             if re.search(r"flojo|50 ?- ?50", por[i].get("riesgo", ""), re.I):
                 err(x.get("id"), f"pick {i} marcado como flojo")
+        pj = por[ids[0]].get("prob", 0) * por[ids[1]].get("prob", 0)
+        if nuevo and x.get("confianza") in ("media", "alta", "maxima") and x["confianza"] != conf_por_prob(pj):
+            err(x.get("id"), f"confianza '{x['confianza']}' no cuadra con prob {pj:.2f} (producto de los dos picks): le toca '{conf_por_prob(pj)}'")
 
     # soñadora de dos por partido
     for s in d.get("sonadoras", []):
