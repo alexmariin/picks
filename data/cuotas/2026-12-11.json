@@ -1,0 +1,202 @@
+{
+  "fecha": "2026-12-11",
+  "ligas": {
+    "soccer_spain_la_liga": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Elche CF",
+          "visitante": "Sevilla",
+          "hora": "21:00",
+          "winamax": {
+            "2": 1.84,
+            "X": 3.5,
+            "1": 3.55
+          },
+          "pinnacle_justa": {
+            "2": 0.494,
+            "X": 0.266,
+            "1": 0.24,
+            "mas_2.5": 0.496,
+            "menos_2.5": 0.504
+          },
+          "mejor": {
+            "2": 2.02,
+            "X": 3.72,
+            "1": 4.2,
+            "mas_2.5": 1.99,
+            "menos_2.5": 2.0
+          },
+          "mediana": {
+            "2": 1.92,
+            "X": 3.5,
+            "1": 4.0,
+            "mas_2.5": 1.91,
+            "menos_2.5": 1.88
+          },
+          "valor_winamax": {
+            "2": -0.091,
+            "X": -0.069,
+            "1": -0.147
+          }
+        }
+      ]
+    },
+    "soccer_italy_serie_a": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Udinese",
+          "visitante": "Frosinone",
+          "hora": "20:45",
+          "winamax": {
+            "X": 3.65,
+            "1": 2.75,
+            "2": 2.1
+          },
+          "pinnacle_justa": {
+            "X": 0.262,
+            "1": 0.324,
+            "2": 0.415
+          },
+          "mejor": {
+            "X": 3.9,
+            "1": 3.2,
+            "2": 2.36,
+            "mas_2.5": 1.55,
+            "menos_2.5": 2.48
+          },
+          "mediana": {
+            "X": 3.65,
+            "1": 3.0,
+            "2": 2.2,
+            "mas_2.5": 1.55,
+            "menos_2.5": 2.46
+          },
+          "valor_winamax": {
+            "X": -0.045,
+            "1": -0.11,
+            "2": -0.129
+          }
+        }
+      ]
+    },
+    "soccer_france_ligue_one": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Auxerre",
+          "visitante": "Toulouse",
+          "hora": "20:45",
+          "winamax": {
+            "1": 3.7,
+            "X": 3.65,
+            "2": 1.78
+          },
+          "pinnacle_justa": {
+            "1": 0.233,
+            "X": 0.252,
+            "2": 0.514
+          },
+          "mejor": {
+            "1": 4.4,
+            "X": 3.9,
+            "2": 1.92,
+            "mas_2.5": 1.84,
+            "menos_2.5": 2.12
+          },
+          "mediana": {
+            "1": 4.03,
+            "X": 3.73,
+            "2": 1.85,
+            "mas_2.5": 1.75,
+            "menos_2.5": 2.06
+          },
+          "valor_winamax": {
+            "1": -0.136,
+            "X": -0.079,
+            "2": -0.085
+          }
+        }
+      ]
+    },
+    "soccer_germany_bundesliga": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Hamburger SV",
+          "visitante": "FC Schalke 04",
+          "hora": "20:30",
+          "winamax": {
+            "1": 2.15,
+            "X": 3.5,
+            "2": 2.85
+          },
+          "pinnacle_justa": {
+            "1": 0.427,
+            "X": 0.266,
+            "2": 0.307
+          },
+          "mejor": {
+            "1": 2.36,
+            "X": 3.65,
+            "2": 3.3,
+            "mas_2.5": 1.84,
+            "menos_2.5": 2.15
+          },
+          "mediana": {
+            "1": 2.25,
+            "X": 3.58,
+            "2": 3.1,
+            "mas_2.5": 1.73,
+            "menos_2.5": 2.08
+          },
+          "valor_winamax": {
+            "1": -0.082,
+            "X": -0.068,
+            "2": -0.126
+          }
+        }
+      ]
+    },
+    "soccer_spain_segunda_division": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Almería",
+          "visitante": "Albacete",
+          "hora": "20:30",
+          "winamax": {
+            "X": 3.5,
+            "2": 3.45,
+            "1": 1.76
+          },
+          "pinnacle_justa": {
+            "X": 0.246,
+            "2": 0.239,
+            "1": 0.515
+          },
+          "mejor": {
+            "X": 4.01,
+            "2": 4.45,
+            "1": 1.93,
+            "mas_2.5": 1.72,
+            "menos_2.5": 2.17
+          },
+          "mediana": {
+            "X": 3.7,
+            "2": 3.88,
+            "1": 1.82,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.07
+          },
+          "valor_winamax": {
+            "X": -0.14,
+            "2": -0.175,
+            "1": -0.093
+          }
+        }
+      ]
+    }
+  }
+}
