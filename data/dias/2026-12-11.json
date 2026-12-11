@@ -1,0 +1,257 @@
+{
+  "fecha": "2026-12-11",
+  "titulo": "Viernes 11 de diciembre · Bundesliga, Serie A, Ligue 1, LaLiga e Hypermotion",
+  "generado": "2026-12-11 09:15",
+  "nota": "Elegido por fútbol, no por cuota, y con cuota mínima de 1,25. Hoy sí hay archivo de Winamax de jugadores, córners, tiros y tarjetas: de ahí salen las cuotas reales del Frosinone (remates a puerta) y de las cuatro especiales de la soñadora. Las de doble oportunidad y empate no válido están ESTIMADAS con la prob justa de Pinnacle (The Odds API; cuota = 1 / (prob x 1,06)): corrígelas al apuntar la apuesta. Muchas webs de estadísticas no cargan desde aquí y algunas medias (árbitros, córners) son de pocos partidos: lo digo en cada riesgo. No hay alineaciones (salen una hora antes). Hoy no hay «crear apuesta» (empieza mañana, 12/12). Fuera: Genk-Lovaina (sin bajas ni estadísticas fiables) y los partidos de ligas menores.",
+  "picks": [
+    {
+      "id": "hsv-s04",
+      "hora": "20:30",
+      "competicion": "Bundesliga",
+      "local": "Hamburgo",
+      "visitante": "Schalke 04",
+      "seleccion": "Hamburgo o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.36,
+      "prob": 0.7,
+      "motivo": "El Hamburgo (11.º, 16 puntos) ha hecho 10 de sus puntos en casa y solo ha perdido 1 de 5 de local. Viene de ganar 1-2 en Berlín (Union) y de empatar 0-0 con el Bayern. El Schalke (16.º, 7 puntos) lleva 10 partidos oficiales sin ganar: 0-1 con el Dortmund, 1-8 en Paderborn y 0-0 con el Stuttgart.",
+      "riesgo": "Al Hamburgo le faltan cinco jugadores, entre ellos su 9 (Poulsen) y titulares como Remberg y Muheim: por eso no juego su victoria seca (regla dura 7), solo gana o empate. El Schalke ha marcado sus 6 goles fuera. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Schalke: menos de 4,5 córners (70 %)",
+      "checks": {
+        "bajas": "Hamburgo: fuera Omari, Remberg, Muheim, Poulsen (su 9) y Nadir; Pherai, duda por infección. Schalke: fuera Lasme, Ebimbe, Vozar, Wöber y Schallenberg; Sylla y Karaman, disponibles.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    },
+    {
+      "id": "udi-fro",
+      "hora": "20:45",
+      "competicion": "Serie A",
+      "local": "Udinese",
+      "visitante": "Frosinone",
+      "seleccion": "Frosinone: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.27,
+      "prob": 0.72,
+      "motivo": "Mercado de equipo primero (regla dura 15). El Frosinone (6.º) remata unas 20 veces por partido y fuera saca 5,8-6,0 a puerta en sus últimos partidos; la Udinese (19.ª) concede 6,4 a puerta en casa (últimos 5: Roma, Fiorentina...). Además, la Udinese juega sin su 9 (Davis) y tendrá que salir: el Frosinone tendrá espacios.",
+      "riesgo": "El Frosinone fuera flojea (1 victoria en 6) y Raimondo, su goleador, apunta al banquillo. Si marca pronto y baja el ritmo, la línea va justa (lección del 03/12): por eso la de 4,5 y no la de 5,5. Cuota de Winamax.",
+      "alternativa": "Más de 8,5 córners en el partido (72 %)",
+      "checks": {
+        "bajas": "Udinese: fuera Keinan Davis (su 9, hasta enero), Gueye, Piotrowski, Zanoli y Bertola; Zaniolo jugará de falso 9. Frosinone: Birligea fuera, Kvernadze duda y Raimondo (8 goles) no está al 100 % y apunta al banquillo.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": true
+      }
+    },
+    {
+      "id": "aux-tfc",
+      "hora": "20:45",
+      "competicion": "Ligue 1",
+      "local": "Auxerre",
+      "visitante": "Toulouse",
+      "seleccion": "Toulouse (empate no válido)",
+      "mercado": "Empate no válido",
+      "cuota": 1.37,
+      "prob": 0.66,
+      "motivo": "El Auxerre (15.º) lleva 6 partidos sin ganar (3 goles en los últimos 5) y le faltan siete jugadores, entre ellos Faivre, su creador, y Tuanzebe, sancionado. El Toulouse (12.º) solo ha perdido un partido fuera (en Marsella): 1 victoria y 4 empates. Con el empate se devuelve el dinero.",
+      "riesgo": "El Toulouse empata mucho fuera y el Auxerre necesita puntos (1 por encima del descenso). Al Toulouse le falta Nicolaisen, su central. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Más de 7,5 córners en el partido (72 %)",
+      "checks": {
+        "bajas": "Auxerre: fuera Faivre (su creador), Danois, Lamine Sy, Okoh, Sékou Fofana y Dioussé; Tuanzebe, sancionado. Archer, disponible. Toulouse: fuera Nicolaisen (central y capitán); Tengstedt y Jørgensen, disponibles.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    },
+    {
+      "id": "elc-sev",
+      "hora": "21:00",
+      "competicion": "LaLiga",
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "seleccion": "Sevilla (empate no válido)",
+      "mercado": "Empate no válido",
+      "cuota": 1.4,
+      "prob": 0.68,
+      "motivo": "El Elche (19.º, 11 puntos) no ha ganado en casa: 1 punto de 21, con 2,4 goles encajados por partido. Destituyó a Anselmi el 06/12 y hoy debuta un interino; además pierde a Buonanotte, su creador (sancionado). El Sevilla (5.º, 25 puntos) viene de 2-4 en Anoeta y 6-1 al Málaga, y fuera marca unos 2 por partido.",
+      "riesgo": "Equipo nuevo con entrenador interino: suele haber reacción. El Elche está obligado a ganar y el Sevilla jugó Copa entre semana. Duda del 9 sevillista (Romero o Stassin). Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Más de 4,5 tarjetas en el partido (68 %)",
+      "checks": {
+        "bajas": "Elche: Buonanotte (su creador) sancionado; dudas de Rubén Sánchez, Yago Santiago y Boayar; Dituro, con fiebre, apunta a jugar. Fer Niño, disponible. Sevilla: fuera Carmona, Alfon, Marcão y Sierra; Guridi, al banquillo. Duda entre Isaac Romero y Stassin en punta.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": true
+      }
+    },
+    {
+      "id": "alm-alb",
+      "hora": "20:30",
+      "competicion": "LaLiga Hypermotion",
+      "local": "Almería",
+      "visitante": "Albacete",
+      "seleccion": "Almería (empate no válido)",
+      "mercado": "Empate no válido",
+      "cuota": 1.38,
+      "prob": 0.69,
+      "motivo": "El Almería (2.º, 38 puntos) está invicto en casa: 7 victorias y 1 empate en 8 partidos. Viene de perder en Castellón (2-0) tras 13 sin perder y querrá recuperar el liderato. El Albacete (17.º) solo ha ganado 1 de 9 fuera.",
+      "riesgo": "El Albacete ha mejorado con Etxeberria (16 puntos en 9) y solo ha encajado 1 gol en sus últimos 4 partidos. Javi Muñoz, duda en el Almería. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Almería o empate (78 %, pero a cuota de 1,24)",
+      "checks": {
+        "bajas": "Almería: Javi Muñoz, duda o baja (isquiotibiales); Ely, baja; vuelven Pulido y Melamed. Albacete: fuera Obeng, Antonio Puertas y Javi Moreno; vuelve Higinio (su 9) tras lesión.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "descripcion": "Las tres más sólidas, de tres mercados distintos: Hamburgo o empate, remates a puerta del Frosinone y Almería sin empate. Cuota aproximada 2,38.",
+      "picks": [
+        "hsv-s04",
+        "udi-fro",
+        "alm-alb"
+      ]
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "hsv-s04",
+        "udi-fro"
+      ],
+      "confianza": "media"
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "alm-alb",
+        "elc-sev"
+      ],
+      "confianza": "media"
+    }
+  ],
+  "sonadoras": [
+    {
+      "id": "dos",
+      "nombre": "La soñadora: dos por partido",
+      "descripcion": "Cuota aproximada 13 (producto de todas). Es un capricho de cantidad mínima; las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax.",
+      "selecciones": [
+        {
+          "ref": "hsv-s04",
+          "tipo": "clasica"
+        },
+        {
+          "id": "hsv-s04-es",
+          "tipo": "especial",
+          "hora": "20:30",
+          "competicion": "Bundesliga",
+          "local": "Hamburgo",
+          "visitante": "Schalke 04",
+          "seleccion": "Schalke: menos de 4,5 córners",
+          "mercado": "Córners por equipo",
+          "cuota": 1.72,
+          "prob": 0.7,
+          "motivo": "El Schalke saca 3,3 córners por partido, el 17.º de la Bundesliga, y remata poco (11,9 por partido). He mirado también las tarjetas (Hempel, unas 4 por partido pero con muy pocos partidos medidos) y los córners del Hamburgo (4,4 por partido, nada claro): esto es lo más sólido.",
+          "riesgo": "Si el Hamburgo se adelanta, el Schalke tendrá que atacar y sacará más córners. Cuota de Winamax.",
+          "alternativa": "Más de 3,5 tarjetas (60 %)",
+          "checks": {
+            "bajas": "Hamburgo: fuera Omari, Remberg, Muheim, Poulsen (su 9) y Nadir; Pherai, duda por infección. Schalke: fuera Lasme, Ebimbe, Vozar, Wöber y Schallenberg; Sylla y Karaman, disponibles.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": true,
+            "copa_con_rotacion": false,
+            "obligado_a_ganar": false
+          }
+        },
+        {
+          "ref": "udi-fro",
+          "tipo": "clasica"
+        },
+        {
+          "id": "udi-fro-es",
+          "tipo": "especial",
+          "hora": "20:45",
+          "competicion": "Serie A",
+          "local": "Udinese",
+          "visitante": "Frosinone",
+          "seleccion": "Más de 8,5 córners en el partido",
+          "mercado": "Córners",
+          "cuota": 1.29,
+          "prob": 0.72,
+          "motivo": "En sus últimos 5 en casa, la Udinese tuvo 10 córners por partido (6,6 a favor y 3,4 en contra); el Frosinone fuera, 14,2 (8,8 y 5,4), y ha sacado 6 o más en 6 de sus últimos 7. Las tarjetas no me sirven (Calzavara, unas 3 por partido).",
+          "riesgo": "Medias de solo 5 partidos. Cuota de Winamax.",
+          "alternativa": "Frosinone: más de 15,5 remates (65 %)",
+          "checks": {
+            "bajas": "Udinese: fuera Keinan Davis (su 9, hasta enero), Gueye, Piotrowski, Zanoli y Bertola; Zaniolo jugará de falso 9. Frosinone: Birligea fuera, Kvernadze duda y Raimondo (8 goles) no está al 100 % y apunta al banquillo.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false,
+            "obligado_a_ganar": true
+          }
+        },
+        {
+          "ref": "elc-sev",
+          "tipo": "clasica"
+        },
+        {
+          "id": "elc-sev-es",
+          "tipo": "especial",
+          "hora": "21:00",
+          "competicion": "LaLiga",
+          "local": "Elche",
+          "visitante": "Sevilla",
+          "seleccion": "Más de 4,5 tarjetas en el partido",
+          "mercado": "Tarjetas",
+          "cuota": 1.36,
+          "prob": 0.68,
+          "motivo": "Árbitro con tarjeta: Jon Ander González Esteban lleva unas 4,7 por partido esta temporada (18 amarillas y 1 roja en 4 partidos, BeSoccer). El Sevilla ve 2,9 por partido y el Elche 2,5. El Elche, en descenso y con entrenador nuevo, tendrá que apretar. No he encontrado córners ni remates de esta temporada de los dos.",
+          "riesgo": "La media del árbitro es de pocos partidos y las webs no coinciden (de 4,5 a 5,4). Cuota de Winamax.",
+          "alternativa": "Sevilla: más de 3,5 remates a puerta (62 %)",
+          "checks": {
+            "bajas": "Elche: Buonanotte (su creador) sancionado; dudas de Rubén Sánchez, Yago Santiago y Boayar; Dituro, con fiebre, apunta a jugar. Fer Niño, disponible. Sevilla: fuera Carmona, Alfon, Marcão y Sierra; Guridi, al banquillo. Duda entre Isaac Romero y Stassin en punta.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false,
+            "obligado_a_ganar": true,
+            "arbitro": "Jon Ander González Esteban: 4,7 tarjetas por partido esta temporada (4 partidos)"
+          }
+        },
+        {
+          "ref": "aux-tfc",
+          "tipo": "clasica"
+        },
+        {
+          "id": "aux-tfc-es",
+          "tipo": "especial",
+          "hora": "20:45",
+          "competicion": "Ligue 1",
+          "local": "Auxerre",
+          "visitante": "Toulouse",
+          "seleccion": "Más de 7,5 córners en el partido",
+          "mercado": "Córners",
+          "cuota": 1.32,
+          "prob": 0.7,
+          "motivo": "El Auxerre saca 5,8 córners por partido (5.º de la Ligue 1) y el Toulouse 4,1: unos 10 entre los dos solo a favor. Tarjetas descartadas (Delajod, 3,1 por partido) y remates poco claros.",
+          "riesgo": "No tengo los córners en contra. Si el Toulouse marca pronto y se repliega, el Auxerre los saca; si marca el Auxerre, puede encerrarse. Cuota de Winamax.",
+          "alternativa": "Toulouse: más de 3,5 remates a puerta (62 %)",
+          "checks": {
+            "bajas": "Auxerre: fuera Faivre (su creador), Danois, Lamine Sy, Okoh, Sékou Fofana y Dioussé; Tuanzebe, sancionado. Archer, disponible. Toulouse: fuera Nicolaisen (central y capitán); Tengstedt y Jørgensen, disponibles.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false,
+            "obligado_a_ganar": false
+          }
+        }
+      ]
+    }
+  ]
+}
