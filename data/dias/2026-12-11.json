@@ -23,7 +23,9 @@
         "favorito_bajas_3_o_mas": true,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "1-3"
     },
     {
       "id": "udi-fro",
@@ -44,7 +46,10 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": true
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-3",
+      "dato": "Remates a puerta 5-11"
     },
     {
       "id": "aux-tfc",
@@ -65,7 +70,9 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "nulo",
+      "marcador": "1-1"
     },
     {
       "id": "elc-sev",
@@ -86,7 +93,9 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": true
-      }
+      },
+      "resultado": "nulo",
+      "marcador": "0-0"
     },
     {
       "id": "alm-alb",
@@ -107,7 +116,9 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "nulo",
+      "marcador": "3-3"
     }
   ],
   "combinadas": [
@@ -170,7 +181,10 @@
             "favorito_bajas_3_o_mas": true,
             "copa_con_rotacion": false,
             "obligado_a_ganar": false
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "1-3",
+          "dato": "Córners 7-1"
         },
         {
           "ref": "udi-fro",
@@ -196,7 +210,10 @@
             "favorito_bajas_3_o_mas": false,
             "copa_con_rotacion": false,
             "obligado_a_ganar": true
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "2-3",
+          "dato": "Córners 6-6"
         },
         {
           "ref": "elc-sev",
@@ -223,7 +240,10 @@
             "copa_con_rotacion": false,
             "obligado_a_ganar": true,
             "arbitro": "Jon Ander González Esteban: 4,7 tarjetas por partido esta temporada (4 partidos)"
-          }
+          },
+          "resultado": "fallo",
+          "marcador": "0-0",
+          "dato": "Tarjetas 2-1"
         },
         {
           "ref": "aux-tfc",
@@ -249,7 +269,10 @@
             "favorito_bajas_3_o_mas": false,
             "copa_con_rotacion": false,
             "obligado_a_ganar": false
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "1-1",
+          "dato": "Córners 4-8"
         }
       ]
     }

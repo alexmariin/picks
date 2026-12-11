@@ -124,6 +124,9 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
     # R6: favorito con 3 o más titulares fuera: ni su victoria seca ni hándicap
     if c.get("favorito_bajas_3_o_mas") is True and m in ("1X2", "Handicap"):
         err(donde, "al favorito le faltan 3 o más titulares: ni su victoria seca ni hándicap")
+    # R16: favorito con 3 o más titulares fuera: tampoco su doble oportunidad ni su empate no válido (wer-bmg 27/11, hsv-s04 11/12)
+    if c.get("favorito_bajas_3_o_mas") is True and m in ("Doble oportunidad", "Empate no válido") and c.get("pick_contra_favorito") is not True:
+        err(donde, "al favorito le faltan 3 o más titulares: tampoco su 'gana o empate' ni su 'empate no válido' (si el pick es para el rival, checks.pick_contra_favorito: true)")
     # R7: hándicap de goles en pausa
     if m == "Handicap":
         if cuota < 1.70:
