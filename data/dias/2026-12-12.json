@@ -23,7 +23,10 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "arbitro": "Peter Bankes: 4,75 amarillas por partido esta temporada (8 partidos)"
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "0-3",
+      "dato": "Tarjetas 4-2"
     },
     {
       "id": "vil-ray",
@@ -43,7 +46,10 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-0",
+      "dato": "Córners 9-5"
     },
     {
       "id": "bmg-sge",
@@ -63,7 +69,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-2"
     },
     {
       "id": "liv-lee",
@@ -84,7 +92,10 @@
         "favorito_bajas_3_o_mas": true,
         "copa_con_rotacion": false,
         "arbitro": "Stuart Attwell: 5,3 tarjetas por partido esta temporada (6 partidos de Premier)"
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "0-0",
+      "dato": "Tarjetas 2-1"
     },
     {
       "id": "ful-bre",
@@ -104,7 +115,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "0-2"
     },
     {
       "id": "vfb-fcu",
@@ -124,7 +137,10 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-1",
+      "dato": "Córners 9-3"
     },
     {
       "id": "com-bol",
@@ -144,7 +160,10 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-1",
+      "dato": "Córners 7-3"
     },
     {
       "id": "lev-ala",
@@ -164,7 +183,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "3-3"
     },
     {
       "id": "bre-tro",
@@ -184,7 +205,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "0-1"
     },
     {
       "id": "cag-ven",
@@ -204,7 +227,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "0-0"
     }
   ],
   "combinadas": [
@@ -294,7 +319,9 @@
             "faltan_9_o_creador": "ninguno",
             "favorito_bajas_3_o_mas": false,
             "copa_con_rotacion": false
-          }
+          },
+          "resultado": "fallo",
+          "marcador": "2-0"
         },
         {
           "ref": "bmg-sge",
@@ -318,7 +345,10 @@
             "faltan_9_o_creador": "ninguno",
             "favorito_bajas_3_o_mas": false,
             "copa_con_rotacion": false
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "2-2",
+          "dato": "Córners 2-12"
         },
         {
           "ref": "com-bol",
@@ -343,7 +373,9 @@
             "favorito_bajas_3_o_mas": false,
             "copa_con_rotacion": false,
             "obligado_a_ganar": false
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "2-1"
         },
         {
           "ref": "ips-new",
@@ -367,7 +399,9 @@
             "faltan_9_o_creador": "ninguno",
             "favorito_bajas_3_o_mas": false,
             "copa_con_rotacion": false
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "0-3"
         }
       ]
     }

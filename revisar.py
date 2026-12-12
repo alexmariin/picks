@@ -93,6 +93,11 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
         arb = str(c.get("arbitro", ""))
         if not re.search(r"\d", arb):
             err(donde, "tarjetas sin checks.arbitro con su media de ESTA temporada (ej. 'Gil Manzano: 5,1 por partido')")
+        # R17: "más tarjetas" solo si los DOS tienen motivo para hacer faltas (lev-bmg 05/12, elc-sev-es 11/12, liv-lee 12/12)
+        if "más de" in p.get("seleccion", "").lower():
+            riv = str(c.get("rivalidad", "")).strip().lower()
+            if not riv or riv in ("no", "ninguna", "ninguno", "false"):
+                err(donde, "'más tarjetas' sin checks.rivalidad: escribe por qué los DOS harán faltas (derbi, rivalidad, los dos se juegan algo y ninguno se va a encerrar). Si uno se encierra o se conforma con el empate, no hay pick")
     # R3: jugador solo titular seguro y con su media medida; nunca en la segura ni en dobles
     if es_jugador(p):
         if c.get("titular_seguro") is not True:
