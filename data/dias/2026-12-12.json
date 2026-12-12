@@ -1,0 +1,375 @@
+{
+  "fecha": "2026-12-12",
+  "titulo": "Sábado 12 de diciembre · Premier, LaLiga, Bundesliga, Serie A y Ligue 1",
+  "generado": "2026-12-12 10:15",
+  "nota": "Elegido por fútbol, no por cuota, y con cuota mínima de 1,25. Hoy NO hay archivo de Winamax de jugadores, córners y tarjetas: las cuotas de córners y tarjetas están ESTIMADAS (1 / (prob x 1,10)) y las de doble oportunidad, empate no válido y menos de 3,5 con la prob justa de Pinnacle (The Odds API; 1 / (prob x 1,06)); la de más de 2,5 del Villarreal es la mediana del mercado. Corrígelas al apuntar la apuesta. Las webs de estadísticas no cargan desde aquí: los datos salen de previas (Squawka, Scores24, Statz, SportsGambler) y algunas medias son de pocos partidos. Fuera: Málaga-Barça (al Barça le faltan Pedri, Yamal y De Jong y su victoria paga 1,12), Betis-Racing (Betis sin Lo Celso, Ceballos ni Fornals: lección del 09/12), City-Chelsea y PSG-Paris FC (líneas sólidas por debajo de 1,25), Angers-Estrasburgo y Niza-Lens (muchas bajas en los dos), Le Havre-Le Mans y Lecce-Sassuolo (sin datos fiables) y el resto de Bundesliga (la liga que peor nos va). Hoy no hay «crear apuesta»: ningún partido tiene dos patas que vayan de la mano a 1,55 o más con la prob necesaria. No hay alineaciones (salen una hora antes).",
+  "picks": [
+    {
+      "id": "ips-new",
+      "hora": "16:00",
+      "competicion": "Premier League",
+      "local": "Ipswich",
+      "visitante": "Newcastle",
+      "seleccion": "Más de 3,5 tarjetas en el partido",
+      "mercado": "Tarjetas",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "Árbitro tarjetero medido esta temporada: Peter Bankes, 4,75 amarillas por partido en 8 partidos de Premier. El Newcastle es el equipo con más tarjetas de la liga (2,93 por partido) y ha visto 5 o más en 8 de sus últimos 9; en 5 de los 6 últimos del Ipswich hubo más de 4,5. El Ipswich (17.º, 4 derrotas en 5) tendrá que apretar en casa.",
+      "riesgo": "Muestra de árbitro de 8 partidos; la línea está más de 1 tarjeta por debajo de su media (lección del 11/12). Cuota ESTIMADA (1 / (prob x 1,10)): la real de Winamax suele ser algo mayor.",
+      "alternativa": "Newcastle o empate (70 %)",
+      "checks": {
+        "bajas": "Ipswich: fuera Palacios; Furlong, duda. Newcastle: una baja en ataque sin confirmar.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "arbitro": "Peter Bankes: 4,75 amarillas por partido esta temporada (8 partidos)"
+      }
+    },
+    {
+      "id": "vil-ray",
+      "hora": "16:15",
+      "competicion": "LaLiga",
+      "local": "Villarreal",
+      "visitante": "Rayo Vallecano",
+      "seleccion": "Villarreal: más de 4,5 córners",
+      "mercado": "Córners por equipo",
+      "cuota": 1.3,
+      "prob": 0.7,
+      "motivo": "El Villarreal saca 7,3 córners por partido en casa en sus últimos partidos (6,3 en total) y el Rayo concede 5,7 por partido. El Villarreal llega con 5 victorias seguidas y el Rayo encajó 0-5 en Bilbao el miércoles. Elijo córners y no su victoria (1,60): regla dura 15, mercados de equipo primero.",
+      "riesgo": "Si el Villarreal marca pronto y baja el ritmo, saca menos córners (lección del 05/12); por eso la línea es 4,5 y no 5,5. Jugó el martes en Champions: puede rotar algo. Cuota ESTIMADA.",
+      "alternativa": "Más de 2,5 goles (64 %)",
+      "checks": {
+        "bajas": "Villarreal: fuera Diatta, Saliba, Buchanan y Unai López (sancionado); Renato Veiga, duda. Ataque completo. Rayo: Batalla, Sadick y Luiz Felipe (las fuentes no coinciden).",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "bmg-sge",
+      "hora": "18:30",
+      "competicion": "Bundesliga",
+      "local": "Borussia Mönchengladbach",
+      "visitante": "Eintracht Frankfurt",
+      "seleccion": "Eintracht Frankfurt o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.39,
+      "prob": 0.7,
+      "motivo": "El Gladbach es colista (5 puntos), el peor local de la liga (1 punto en casa) y encaja 2,67 goles por partido; Blessin, en la cuerda floja tras caer en Copa con el Darmstadt. El Frankfurt (7.º, 19 puntos) llega sin perder, con el 2-1 al Werder, y no jugó entre semana.",
+      "riesgo": "Bundesliga va 9 de 17: por eso no paso del 70 % (lección del 11/12). Al Frankfurt le falta Koch. Cuota ESTIMADA con la prob justa de Pinnacle (1 / (prob x 1,06)).",
+      "alternativa": "Frankfurt: más de 4,5 córners (68 %)",
+      "checks": {
+        "bajas": "Gladbach: fuera Hashioka, Leopold, Leszczynski y Ullrich. Frankfurt: fuera Koch (capitán); Højlund, tocado; vuelve Doan.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "liv-lee",
+      "hora": "16:00",
+      "competicion": "Premier League",
+      "local": "Liverpool",
+      "visitante": "Leeds",
+      "seleccion": "Más de 3,5 tarjetas en el partido",
+      "mercado": "Tarjetas",
+      "cuota": 1.3,
+      "prob": 0.7,
+      "motivo": "Árbitro medido esta temporada: Stuart Attwell, 5,3 tarjetas por partido en 6 de Premier. El Liverpool comete 14,1 faltas por partido y el Leeds 13,1; el Liverpool viene de dos derrotas (0-3 en Stamford Bridge) y el Leeds, 5.º, a un punto. Partido con tensión de tabla.",
+      "riesgo": "Attwell, con 6 partidos (el mínimo de la lección del 11/12); la línea está casi 2 por debajo de su media. Si el Liverpool marca pronto y el Leeds se encierra, hay menos faltas. Cuota ESTIMADA.",
+      "alternativa": "Liverpool: más de 5,5 córners (60 %)",
+      "checks": {
+        "bajas": "Liverpool: fuera Ekitiké, Mac Allister y Barcola (sancionados los dos últimos); Van Dijk y Gravenberch, dudas. Leeds: fuera Okafor y Aaronson; Calvert-Lewin juega de 9.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "copa_con_rotacion": false,
+        "arbitro": "Stuart Attwell: 5,3 tarjetas por partido esta temporada (6 partidos de Premier)"
+      }
+    },
+    {
+      "id": "ful-bre",
+      "hora": "16:00",
+      "competicion": "Premier League",
+      "local": "Fulham",
+      "visitante": "Brentford",
+      "seleccion": "Brentford o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Fulham (16.º, 13 puntos) lleva 6 jornadas sin ganar y le faltan Bobb, Bassey (sancionado) y dos laterales. El Brentford (6.º, 22 puntos) empató 1-1 con el City y recupera a Igor Thiago, su 9.",
+      "riesgo": "Los dos suman 7 empates; derbi de Londres. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Menos de 3,5 goles (70 %)",
+      "checks": {
+        "bajas": "Fulham: fuera Bobb, Lecomte, King y Sessegnon; Bassey, sancionado; Smith Rowe y Andersen, dudas. Brentford: fuera Wilson, Milambo, Hickey y Collins; vuelve Igor Thiago (su 9) tras la sanción.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "vfb-fcu",
+      "hora": "15:30",
+      "competicion": "Bundesliga",
+      "local": "VfB Stuttgart",
+      "visitante": "Union Berlin",
+      "seleccion": "Stuttgart: más de 4,5 córners",
+      "mercado": "Córners por equipo",
+      "cuota": 1.3,
+      "prob": 0.7,
+      "motivo": "El Stuttgart saca unos 6,4 córners en casa y el Union concede 7,2 fuera (y saca muy pocos). El Union es 17.º con 7 puntos, lleva 8 partidos sin ganar, no gana fuera y estrena entrenador (Thorup): se encerrará. El Stuttgart, en mala racha (dos derrotas), no es favorito para ir ganando cómodo, así que seguirá atacando (lección del 05/12).",
+      "riesgo": "Jugó el miércoles en Champions (0-1 con el Lille). Medias de Scores24 sin contrastar. Bundesliga: tope del 70 %. Cuota ESTIMADA.",
+      "alternativa": "Stuttgart gana (62 %)",
+      "checks": {
+        "bajas": "Stuttgart: fuera Chabot y Spalt; Mittelstädt, duda. Union: fuera Nsoki y Uduokhai (centrales) y varios carrileros.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "com-bol",
+      "hora": "20:45",
+      "competicion": "Serie A",
+      "local": "Como",
+      "visitante": "Bologna",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Como saca 6,3-7,1 córners por partido y 6 o más en 6 de sus últimos 7 en casa; concede unos 4,1. El Bologna saca 5,0-5,3 y concede 4,5-4,7 (7,4 por partido en sus últimos 5). Unos 10,5 esperados. El total del partido aguanta aunque el Como vaya ganando (lección del 05/12).",
+      "riesgo": "El Como jugó el miércoles en Sevilla y puede rotar. Cuota ESTIMADA.",
+      "alternativa": "Menos de 3,5 goles (74 %)",
+      "checks": {
+        "bajas": "Como: fuera Kean (lesión larga, ya juega Douvikas de 9), Milla y Jesús Rodríguez; Paz, disponible. Bologna: fuera Holm y Enem.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "lev-ala",
+      "hora": "14:00",
+      "competicion": "LaLiga",
+      "local": "Levante",
+      "visitante": "Alavés",
+      "seleccion": "Alavés o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.44,
+      "prob": 0.66,
+      "motivo": "El Alavés (9.º, 20 puntos) lleva 6 partidos sin perder, con victoria en el Bernabéu. El Levante (18.º, 12 puntos) lleva 6 jornadas sin ganar (4 derrotas) y su entrenador está cuestionado.",
+      "riesgo": "Boyé, su 9, es duda; el Levante en descenso jugará con todo en casa. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Más de 3,5 tarjetas (65 %, sin media del árbitro de esta temporada: no entra)",
+      "checks": {
+        "bajas": "Levante: fuera Manu Sánchez, Toljan y Oriol Rey. Alavés: fuera Garcés y Lander Wilson; Boyé (su 9, 7 goles), duda pero se entrenó con el grupo.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "bre-tro",
+      "hora": "20:45",
+      "competicion": "Ligue 1",
+      "local": "Brest",
+      "visitante": "Troyes",
+      "seleccion": "Brest (empate no válido)",
+      "mercado": "Empate no válido",
+      "cuota": 1.29,
+      "prob": 0.7,
+      "motivo": "El Brest (7.º, 21 puntos) ganó 4 seguidos antes de perder la última jornada. El Troyes (16.º, 11 puntos) marca 0,9 goles por partido, no marcó en 4 de sus últimos 5 fuera y le faltan 5 jugadores.",
+      "riesgo": "Si hay empate se devuelve (empate no válido va 3 de 10 con 5 nulos). Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Troyes: menos de 1,5 goles (80 %, a cuota baja)",
+      "checks": {
+        "bajas": "Brest: fuera Le Guen y Diambou. Troyes: fuera Koné, Titi, Gozzi, Le Douaron y Donkor; Boura y Ripart, dudas.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "cag-ven",
+      "hora": "15:00",
+      "competicion": "Serie A",
+      "local": "Cagliari",
+      "visitante": "Venezia",
+      "seleccion": "Cagliari o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.52,
+      "prob": 0.64,
+      "motivo": "El Venezia es colista (10 puntos) y tiene 0 puntos fuera: 6 derrotas seguidas a domicilio. El Cagliari (12.º, 16 puntos) marca poco (11 goles) pero el Venezia todavía menos fuera.",
+      "riesgo": "El Cagliari ha perdido 4 de sus últimos 5 y le faltan Mina y Mendy. Pick de 64 %: fuera de dobles. Cuota ESTIMADA con la prob justa de Pinnacle.",
+      "alternativa": "Menos de 3,5 goles (75 %, cuota por debajo de 1,25)",
+      "checks": {
+        "bajas": "Cagliari: fuera Mina, Liteta y Felici; Mendy, sancionado; Nzola, disponible. Venezia: fuera Sverko y Franjic.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "descripcion": "Tres mercados distintos: tarjetas del Ipswich-Newcastle, córners del Villarreal y Frankfurt o empate. Cuota aproximada 2,28.",
+      "picks": [
+        "ips-new",
+        "vil-ray",
+        "bmg-sge"
+      ]
+    },
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Tarjetas en Anfield, Brentford o empate, córners del Como-Bologna y Alavés o empate. Cuota aproximada 3,36.",
+      "picks": [
+        "liv-lee",
+        "ful-bre",
+        "com-bol",
+        "lev-ala"
+      ]
+    },
+    {
+      "id": "tarde",
+      "nombre": "La de la tarde y noche",
+      "descripcion": "Córners del Stuttgart (15:30), Cagliari o empate (15:00) y Brest sin empate (20:45). Cuota aproximada 2,55.",
+      "picks": [
+        "vfb-fcu",
+        "cag-ven",
+        "bre-tro"
+      ]
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "ips-new",
+        "bmg-sge"
+      ],
+      "confianza": "media"
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "vil-ray",
+        "liv-lee"
+      ],
+      "confianza": "media"
+    },
+    {
+      "id": "d3",
+      "picks": [
+        "ful-bre",
+        "vfb-fcu"
+      ],
+      "confianza": "media"
+    }
+  ],
+  "sonadoras": [
+    {
+      "id": "dos",
+      "nombre": "La soñadora: dos por partido",
+      "descripcion": "Cuota aproximada 9,7 (producto de todas). Es un capricho de cantidad mínima; las dos del mismo partido se juegan con «Crea tu apuesta» de Winamax.",
+      "selecciones": [
+        {
+          "ref": "vil-ray",
+          "tipo": "clasica"
+        },
+        {
+          "id": "vil-ray-es",
+          "hora": "16:15",
+          "competicion": "LaLiga",
+          "local": "Villarreal",
+          "visitante": "Rayo Vallecano",
+          "seleccion": "Más de 2,5 goles en el partido",
+          "mercado": "Goles totales",
+          "cuota": 1.46,
+          "prob": 0.64,
+          "motivo": "El Villarreal marca en casa y llega con 5 victorias seguidas (4-2 al Sabah); el Rayo encajó 0-5 en Bilbao. He mirado también los córners del Rayo y las tarjetas (Alberola, sin media de esta temporada): esto es lo más claro.",
+          "riesgo": "Cuota mediana del mercado (The Odds API).",
+          "alternativa": "Villarreal o empate (80 %, cuota 1,19)",
+          "checks": {
+            "bajas": "Villarreal: fuera Diatta, Saliba, Buchanan y Unai López (sancionado); Renato Veiga, duda. Ataque completo. Rayo: Batalla, Sadick y Luiz Felipe (las fuentes no coinciden).",
+            "faltan_9_o_creador": "ninguno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false
+          }
+        },
+        {
+          "ref": "bmg-sge",
+          "tipo": "clasica"
+        },
+        {
+          "id": "bmg-sge-es",
+          "hora": "18:30",
+          "competicion": "Bundesliga",
+          "local": "Borussia Mönchengladbach",
+          "visitante": "Eintracht Frankfurt",
+          "seleccion": "Eintracht Frankfurt: más de 4,5 córners",
+          "mercado": "Córners por equipo",
+          "cuota": 1.34,
+          "prob": 0.68,
+          "motivo": "El Frankfurt saca 6,25 córners por partido (3.º de la liga) y el Gladbach concede 5,6 en casa. He mirado las tarjetas (Petersen, sin media clara de esta temporada) y los goles: esto es lo más sólido.",
+          "riesgo": "Si el Frankfurt se adelanta pronto puede bajar el ritmo. Cuota ESTIMADA (1 / (prob x 1,10)).",
+          "alternativa": "Más de 1,5 goles (78 %, cuota baja)",
+          "checks": {
+            "bajas": "Gladbach: fuera Hashioka, Leopold, Leszczynski y Ullrich. Frankfurt: fuera Koch (capitán); Højlund, tocado; vuelve Doan.",
+            "faltan_9_o_creador": "ninguno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false
+          }
+        },
+        {
+          "ref": "com-bol",
+          "tipo": "clasica"
+        },
+        {
+          "id": "com-bol-es",
+          "hora": "20:45",
+          "competicion": "Serie A",
+          "local": "Como",
+          "visitante": "Bologna",
+          "seleccion": "Menos de 3,5 goles en el partido",
+          "mercado": "Goles totales",
+          "cuota": 1.27,
+          "prob": 0.74,
+          "motivo": "El Como solo ha encajado 12 goles en 15 jornadas y el Bologna 15; el Bologna viene de 0-0 en Venecia y 1-0 a la Roma. Ninguno está obligado a ganar. He mirado los córners del Como (ya en la clásica) y las tarjetas (Guida, sin media): esto es lo más sólido.",
+          "riesgo": "Cuota ESTIMADA con la prob justa de Pinnacle de más/menos 2,5.",
+          "alternativa": "Como: más de 3,5 córners (76 %, cuota baja)",
+          "checks": {
+            "bajas": "Como: fuera Kean (lesión larga, ya juega Douvikas de 9), Milla y Jesús Rodríguez; Paz, disponible. Bologna: fuera Holm y Enem.",
+            "faltan_9_o_creador": "ninguno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false,
+            "obligado_a_ganar": false
+          }
+        },
+        {
+          "ref": "ips-new",
+          "tipo": "clasica"
+        },
+        {
+          "id": "ips-new-es",
+          "hora": "16:00",
+          "competicion": "Premier League",
+          "local": "Ipswich",
+          "visitante": "Newcastle",
+          "seleccion": "Newcastle o empate",
+          "mercado": "Doble oportunidad",
+          "cuota": 1.28,
+          "prob": 0.7,
+          "motivo": "El Ipswich ha perdido 4 de sus últimos 5 y no ha dejado la portería a cero en toda la temporada. He mirado los córners (el Ipswich saca menos de 4,5 en 12 de 14, pero a cuota muy baja): esto es lo más sólido después de las tarjetas.",
+          "riesgo": "No sé si el Newcastle jugó entre semana. Cuota ESTIMADA con la prob justa de Pinnacle.",
+          "alternativa": "Ipswich: menos de 4,5 córners (80 %, cuota 1,14)",
+          "checks": {
+            "bajas": "Ipswich: fuera Palacios; Furlong, duda. Newcastle: una baja en ataque sin confirmar.",
+            "faltan_9_o_creador": "ninguno",
+            "favorito_bajas_3_o_mas": false,
+            "copa_con_rotacion": false
+          }
+        }
+      ]
+    }
+  ]
+}
