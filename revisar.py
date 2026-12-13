@@ -98,6 +98,9 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
             riv = str(c.get("rivalidad", "")).strip().lower()
             if not riv or riv in ("no", "ninguna", "ninguno", "false"):
                 err(donde, "'más tarjetas' sin checks.rivalidad: escribe por qué los DOS harán faltas (derbi, rivalidad, los dos se juegan algo y ninguno se va a encerrar). Si uno se encierra o se conforma con el empate, no hay pick")
+    # R18: "menos córners" de UN equipo, no: si el favorito marca pronto, ese equipo sale y los saca (rcl-bod-es 09/12, ars-bou 13/12)
+    if "Córners" in m and "menos de" in p.get("seleccion", "").lower() and (m == "Córners por equipo" or ":" in p.get("seleccion", "")):
+        err(donde, "'menos córners' de un equipo: no (si va por detrás, sale y los saca). Mejor el total del partido o los córners del que ataca")
     # R3: jugador solo titular seguro y con su media medida; nunca en la segura ni en dobles
     if es_jugador(p):
         if c.get("titular_seguro") is not True:

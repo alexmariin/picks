@@ -24,7 +24,10 @@
         "copa_con_rotacion": false,
         "arbitro": "Fabio Maresca: 8,0 tarjetas por partido esta temporada (1 partido; 4,6 la temporada pasada)",
         "rivalidad": "Derbi de la capital: rivalidad máxima y los dos pelean por la zona alta, ninguno se va a encerrar."
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-1",
+      "dato": "Tarjetas 4-6"
     },
     {
       "id": "atm-val",
@@ -45,7 +48,9 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "2-2"
     },
     {
       "id": "ars-bou",
@@ -65,7 +70,10 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "4-1",
+      "dato": "Córners 5-6"
     },
     {
       "id": "rso-get",
@@ -86,7 +94,9 @@
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-0"
     },
     {
       "id": "wer-b04",
@@ -106,7 +116,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "0-3"
     },
     {
       "id": "rma-osa",
@@ -126,7 +138,9 @@
         "faltan_9_o_creador": "ninguno",
         "favorito_bajas_3_o_mas": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "5-0"
     }
   ],
   "combinadas": [
