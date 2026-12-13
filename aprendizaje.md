@@ -74,8 +74,8 @@ _Actualizado con 209 picks cerrados (de 2026-11-12 a 2026-12-12)._
 | Goles por equipo | 19 | 13 | 68% | 69% | -1.82 u (-10%) |
 | Córners | 12 | 10 | 83% | 65% | +1.88 u (+16%) |
 | Ambos marcan | 9 | 5 | 56% | 61% | -0.90 u (-10%) |
-| Empate no válido | 6 | 3 | 50% | 67% | -1.74 u (-29%) |
 | Handicap | 6 | 3 | 50% | 66% | -1.52 u (-25%) |
+| Empate no válido | 6 | 3 | 50% | 67% | -1.74 u (-29%) |
 | Remates a puerta (equipo) | 5 | 5 | 100% | 76% | +0.98 u (+20%) |
 | Tarjetas | 4 | 1 | 25% | 69% | -2.74 u (-68%) |
 | Córners por equipo | 2 | 2 | 100% | 70% | +0.60 u (+30%) |
@@ -106,8 +106,8 @@ _Actualizado con 209 picks cerrados (de 2026-11-12 a 2026-12-12)._
 | LaLiga | 21 | 14 | 67% | 69% | -2.55 u (-12%) |
 | Serie A | 21 | 19 | 90% | 70% | +3.71 u (+18%) |
 | Bundesliga | 18 | 11 | 61% | 70% | -3.82 u (-21%) |
-| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Nations League A | 16 | 14 | 88% | 68% | +4.26 u (+27%) |
+| Nations League C | 16 | 12 | 75% | 69% | +1.72 u (+11%) |
 | Europa League | 15 | 11 | 73% | 74% | -1.15 u (-8%) |
 | Nations League B | 13 | 10 | 77% | 67% | +1.70 u (+13%) |
 | Ligue 1 | 11 | 6 | 55% | 72% | -3.46 u (-31%) |

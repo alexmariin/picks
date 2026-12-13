@@ -1,0 +1,173 @@
+{
+  "fecha": "2026-12-13",
+  "titulo": "Domingo 13 de diciembre · LaLiga, Premier, Serie A y Bundesliga",
+  "generado": "2026-12-13 10:20",
+  "nota": "Elegido por fútbol y con cuota mínima de 1,25. Hoy NO hay archivo de Winamax de jugadores, córners y tarjetas, y las webs de estadísticas no cargan desde aquí: los datos salen de previas (WhoScored, Sportsgambler, Scores24, Statz, Khelnow, Sports Mole). Cuotas: tarjetas del derbi y más de 2,5 de Werder-Leverkusen y Madrid-Osasuna, mediana del mercado (The Odds API); menos de 3,5 del Atlético-Valencia y córners del Bournemouth, de Scores24; menos de 3,5 de Real Sociedad-Getafe, ESTIMADA con Pinnacle. Corrígelas al apuntar. Fuera: Inter-Torino (al Inter le faltan cinco, entre ellos Çalhanoğlu), Hoffenheim-Bayern (Bayern con muchas bajas), Napoli-Milan, Lyon-OM (Turpin sin media de esta temporada), Palace-United (muchas bajas en los dos), Brighton-Everton y Villa (líneas sólidas por debajo de 1,25) y el resto sin datos fiables. Sin «crear apuesta» ni soñadora: ningún partido tiene dos patas claras a 1,55 o más, y sin datos de córners ni de remates no hay especiales al 70 %. No hay alineaciones (salen una hora antes).",
+  "picks": [
+    {
+      "id": "laz-rom",
+      "hora": "12:30",
+      "competicion": "Serie A",
+      "local": "Lazio",
+      "visitante": "Roma",
+      "seleccion": "Más de 5,5 tarjetas en el partido",
+      "mercado": "Tarjetas",
+      "cuota": 1.44,
+      "prob": 0.62,
+      "motivo": "Derbi de Roma: en los últimos años se han visto 6,5 amarillas de media en este partido. Los dos están arriba en la tabla y ninguno se conforma. Maresca sacó 8 en su único partido de Serie A esta temporada (Bolonia-Lazio).",
+      "riesgo": "La media de Maresca es de 1 solo partido; la temporada pasada fue de 4,6. Por la lección del 11/12 la línea va 2,5 por debajo de su media y 1 por debajo de la del derbi. Tarjetas va 1 de 4 en picks: prob prudente y fuera de dobles. Cuota mediana del mercado (The Odds API).",
+      "alternativa": "Más de 8,5 córners (62 %, cuota 1,52)",
+      "checks": {
+        "bajas": "Sin parte de bajas confirmado de los dos a esta hora.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "arbitro": "Fabio Maresca: 8,0 tarjetas por partido esta temporada (1 partido; 4,6 la temporada pasada)",
+        "rivalidad": "Derbi de la capital: rivalidad máxima y los dos pelean por la zona alta, ninguno se va a encerrar."
+      }
+    },
+    {
+      "id": "atm-val",
+      "hora": "14:00",
+      "competicion": "LaLiga",
+      "local": "Atlético de Madrid",
+      "visitante": "Valencia",
+      "seleccion": "Menos de 3,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.48,
+      "prob": 0.72,
+      "motivo": "El Atlético es el equipo con más porterías a cero de la liga (7) y le faltan Sørloth y Lookman arriba. El Valencia llega en buena racha (3-0 al Getafe) y aprieta, pero sin Diego López ni Canós. Pronósticos de 2-0 y 2-1.",
+      "riesgo": "El Atlético viene irregular y el Valencia puede abrir el partido. Cuota de Scores24 (Winamax no la da en la API).",
+      "alternativa": "Atlético gana (68 %, cuota 1,35)",
+      "checks": {
+        "bajas": "Atlético: fuera Sørloth y Lookman; Vázquez y Dieng, dudas. Valencia: fuera Diego López y Sergi Canós; Foulquier, duda.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    },
+    {
+      "id": "ars-bou",
+      "hora": "15:00",
+      "competicion": "Premier League",
+      "local": "Arsenal",
+      "visitante": "Bournemouth",
+      "seleccion": "Bournemouth: menos de 4,5 córners",
+      "mercado": "Córners por equipo",
+      "cuota": 1.41,
+      "prob": 0.7,
+      "motivo": "El Bournemouth sacó menos de 4,5 córners en 6 de sus últimas 7 visitas al Arsenal. El Arsenal concede muy pocos córners y tendrá el balón: saca 5,2 por partido y en sus 4 últimos no se pasó de 9,5 en total.",
+      "riesgo": "El Arsenal viene de un bache; si el Bournemouth se pone a atacar, puede sumar córners. Cuota de Scores24.",
+      "alternativa": "Arsenal gana (58 %, cuota 1,60)",
+      "checks": {
+        "bajas": "Arsenal: vuelve Rice. Bournemouth: fuera Juanlu, Tóth y Araujo; vuelven Tavernier y Kluivert.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "rso-get",
+      "hora": "18:30",
+      "competicion": "LaLiga",
+      "local": "Real Sociedad",
+      "visitante": "Getafe",
+      "seleccion": "Menos de 3,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.27,
+      "prob": 0.76,
+      "motivo": "El Getafe es el peor visitante de la liga y marca muy poco; juega cerrado y corta el partido. La Real lleva 4 derrotas seguidas y le cuesta marcar. Las previas dan 2-0 y 2-1.",
+      "riesgo": "La Real sale a ganar tras 4 derrotas; si marca pronto, el Getafe tiene que abrirse. Cuota ESTIMADA con la prob justa de Pinnacle (1 / (prob x 1,06)).",
+      "alternativa": "Real Sociedad o empate (84 %, cuota baja)",
+      "checks": {
+        "bajas": "Real Sociedad: Zubeldia, sancionado; Barrenetxea, lesionado; Yangel Herrera, duda. Getafe: Boselli, sancionado; Femenía, lesionado.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    },
+    {
+      "id": "wer-b04",
+      "hora": "19:30",
+      "competicion": "Bundesliga",
+      "local": "Werder Bremen",
+      "visitante": "Bayer Leverkusen",
+      "seleccion": "Más de 2,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.38,
+      "prob": 0.66,
+      "motivo": "Dos de arriba (Leverkusen 3.º, Werder 6.º) con dos goleadores en forma: Schick lleva 13 y Füllkrug 11 (3 en los últimos 5). El Werder no pierde en casa y sale a por el partido. Casi todas las previas dan 3 o más goles.",
+      "riesgo": "Al Werder le faltan dos delanteros (no Füllkrug). Bundesliga es la liga que peor nos va: prob por debajo del 70 % (lección del 11/12). Cuota mediana del mercado.",
+      "alternativa": "Ambos marcan (62 %)",
+      "checks": {
+        "bajas": "Werder: dos delanteros de rotación fuera; Füllkrug, disponible. Leverkusen: sin bajas relevantes conocidas.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "rma-osa",
+      "hora": "21:00",
+      "competicion": "LaLiga",
+      "local": "Real Madrid",
+      "visitante": "Osasuna",
+      "seleccion": "Más de 2,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.25,
+      "prob": 0.72,
+      "motivo": "El Real Madrid lleva 39 goles en liga y sus partidos promedian 3,3 goles. El Osasuna ha perdido 5 de sus 7 salidas. Mbappé lleva 14 goles. Las previas dan 3-0, 3-1 y 2-0.",
+      "riesgo": "El Madrid dejó la portería a cero en las 3 últimas visitas del Osasuna (la del curso pasado, 1-0). Se da por hecho que juega Mbappé. Cuota mediana del mercado, justo en el mínimo.",
+      "alternativa": "Más de 9,5 córners (62 %, cuota 1,50)",
+      "checks": {
+        "bajas": "Real Madrid: sin parte de bajas confirmado; Mbappé, en el once probable. Osasuna: sin bajas relevantes conocidas; Budimir, 10 goles.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "descripcion": "Menos de 3,5 en Anoeta y en el Metropolitano y pocos córners del Bournemouth. Cuota aproximada 2,65.",
+      "picks": [
+        "rso-get",
+        "atm-val",
+        "ars-bou"
+      ]
+    },
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Goles en el Bernabéu y en Bremen y tarjetas en el derbi de Roma. Cuota aproximada 2,48.",
+      "picks": [
+        "rma-osa",
+        "wer-b04",
+        "laz-rom"
+      ]
+    }
+  ],
+  "dobles": [
+    {
+      "id": "d1",
+      "picks": [
+        "rso-get",
+        "ars-bou"
+      ],
+      "confianza": "alta"
+    },
+    {
+      "id": "d2",
+      "picks": [
+        "atm-val",
+        "rma-osa"
+      ],
+      "confianza": "media"
+    }
+  ],
+  "sonadoras": []
+}
