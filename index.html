@@ -349,8 +349,8 @@ table.t tbody tr:hover { background: var(--panel-2); }
 @media (max-width: 860px) {
   .tabs-bar { display: none; }
   .top-in { height: 54px; padding: 0 14px; }
-  .abajo { display: grid; grid-template-columns: repeat(6, 1fr); position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 30; background: var(--navy); border-radius: 18px; padding: 4px; box-shadow: var(--shadow-up); }
-  .abajo a { display: grid; justify-items: center; gap: 3px; padding: 8px 2px 7px; border-radius: 14px; text-decoration: none; color: var(--on-navy-2); font-size: 10.5px; font-weight: 600; transition: background .2s, color .2s; }
+  .abajo { display: grid; grid-template-columns: repeat(7, 1fr); position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 30; background: var(--navy); border-radius: 18px; padding: 4px; box-shadow: var(--shadow-up); }
+  .abajo a { display: grid; justify-items: center; gap: 3px; padding: 8px 1px 7px; border-radius: 14px; text-decoration: none; color: var(--on-navy-2); font-size: 9.5px; font-weight: 600; transition: background .2s, color .2s; }
   .abajo a svg { width: 21px; height: 21px; }
   .abajo a.on { color: var(--acc-ink); background: var(--acc); }
   .cuenta .c-b.jugado { display: none; }
@@ -394,6 +394,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
       <a href="#dobles" data-v="dobles">Apuestas<span class="n" id="n-dobles" hidden></span></a>
       <a href="#combinadas" data-v="combinadas">Combinadas</a>
       <a href="#sonadoras" data-v="sonadoras">Soñadoras<span class="n nuevo">Nuevo</span></a>
+      <a href="#otros" data-v="otros">Otros deportes<span class="n nuevo">Prueba</span></a>
       <a href="#resultados" data-v="resultados">Resultados</a>
       <a href="#banca" data-v="banca">Mi banca</a>
     </nav>
@@ -418,6 +419,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
   <a href="#dobles" data-v="dobles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="13" height="9" rx="1.5"/><rect x="8.5" y="10" width="13" height="9" rx="1.5"/></svg>Apuestas</a>
   <a href="#combinadas" data-v="combinadas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></svg>Combis</a>
   <a href="#sonadoras" data-v="sonadoras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>Soñad.</a>
+  <a href="#otros" data-v="otros"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg>Otros</a>
   <a href="#resultados" data-v="resultados"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-11M2.5 20.5h19"/></svg>Resultados</a>
   <a href="#banca" data-v="banca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14.5h2"/></svg>Banca</a>
 </nav>
@@ -516,7 +518,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
   }
 
   // ---------- piezas ----------
-  const vista = () => ["partidos", "dobles", "combinadas", "sonadoras", "resultados", "banca"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "partidos";
+  const vista = () => ["partidos", "dobles", "combinadas", "sonadoras", "otros", "resultados", "banca"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "partidos";
   const ICO_BALON = `<svg viewBox="0 0 32 32" aria-hidden="true"><use href="#balon"/></svg>`;
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   const fechaLarga = f => { const d = fd(f); return isNaN(d) ? f : cap(`${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]}`); };
@@ -916,6 +918,54 @@ table.t tbody tr:hover { background: var(--panel-2); }
       <div class="panel-b"><div class="boletos">${cards}</div></div></section>`;
   }
 
+  // ---------- otros deportes: PRUEBA SIN DINERO (desde el 15/12/2026; reglas en otros.md) ----------
+  // data/otros.json: {"picks": [{id, fecha, hora, deporte: "tenis"|"baloncesto", competicion, local, visitante, seleccion,
+  //   mercado, cuota, cuota_contraria, prob, motivo, riesgo, nota?, resultado?, marcador?}]}
+  const DEP_TXT = { tenis: "Tenis", baloncesto: "Baloncesto" };
+  function cuentaOtros(l) {
+    const dec = l.filter(p => p.resultado === "acierto" || p.resultado === "fallo");
+    const a = dec.filter(p => p.resultado === "acierto");
+    const neto = a.reduce((t, p) => t + p.cuota - 1, 0) - (dec.length - a.length);
+    // lo que «daba la cuota»: prob implícita sin el margen de la casa
+    const impl = dec.reduce((t, p) => { const m = p.cuota_contraria > 1 ? 1 / p.cuota + 1 / p.cuota_contraria : 1; return t + (1 / p.cuota) / m; }, 0);
+    return { n: dec.length, a: a.length, neto, pReal: dec.length ? a.length / dec.length : null, pCuota: dec.length ? impl / dec.length : null,
+      pend: l.filter(p => !p.resultado).length };
+  }
+  const pctTxt = x => x === null ? "—" : Math.round(x * 100) + " %";
+  function filaOtro(p) {
+    const m = p.cuota_contraria > 1 ? 1 / p.cuota + 1 / p.cuota_contraria - 1 : null;
+    return `<li class="leg ${p.resultado || ""}"><span class="leg-i" aria-hidden="true">${ICO_RES[p.resultado] || ""}</span>
+      <div class="leg-t"><b><span class="tipo-l">${DEP_TXT[p.deporte] || esc(p.deporte || "")}</span>${esc(p.seleccion)}</b>
+        <span>${esc(p.local)} – ${esc(p.visitante)} · ${fechaCorta(p.fecha)} ${p.marcador ? `· <strong>${esc(p.marcador)}</strong>` : esc(p.hora || "")} · ${esc(p.competicion || "")}</span>
+        <details class="nota-dia"><summary>Por qué · ${pct(p.prob)} según el análisis${m !== null ? ` · margen de la casa ${(m * 100).toFixed(1).replace(".", ",")} %` : ""}</summary>
+          <p>${esc(p.motivo || "")}${p.riesgo ? `<br><b>Riesgo:</b> ${esc(p.riesgo)}` : ""}${p.nota ? `<br><span class="muted">${esc(p.nota)}</span>` : ""}</p></details></div>
+      <span class="leg-c">${cuo(p.cuota)}</span></li>`;
+  }
+  function vistaOtros() {
+    const todos = (st.otros || []).slice().sort((a, z) => (z.fecha + (z.hora || "")).localeCompare(a.fecha + (a.hora || "")));
+    const r = cuentaOtros(todos);
+    const pend = todos.filter(p => !p.resultado).reverse(), cerr = todos.filter(p => p.resultado).slice(0, 40);
+    const porDep = ["tenis", "baloncesto"].map(dp => { const c = cuentaOtros(todos.filter(p => p.deporte === dp));
+      return `<div><span>${DEP_TXT[dp]}</span><b>${c.n ? `${c.a} de ${c.n}` : "—"}</b><small>${c.n ? `${pctTxt(c.pReal)} real · ${pctTxt(c.pCuota)} la cuota · ${eurS(c.neto)}` : "sin resultados aún"}</small></div>`; }).join("");
+    const dif = r.pReal !== null ? Math.round((r.pReal - r.pCuota) * 100) : null;
+    return cab({
+      chip: "Prueba sin dinero", titulo: "Otros <em>deportes</em>",
+      sub: "Tenis ATP/WTA y baloncesto (Euroliga y ACB). Picks sueltos, nada de combinadas. Solo se apunta, no se juega: si después de varios cientos acierta más que la cuota, decides tú.",
+      kpis: [kpi("Acierto", pctTxt(r.pReal), r.n ? `${r.a} de ${r.n}` : "sin resultados aún"),
+        kpi("Lo que decía la cuota", pctTxt(r.pCuota), dif === null ? "" : `${dif > 0 ? "+" : ""}${dif} puntos`, dif > 0 ? "acc" : ""),
+        kpi("Neto a 1 €", eurS(r.neto), "por pick, las jugaras o no"), kpi("Pendientes", r.pend)],
+    }) + `<section class="panel"><div class="panel-h">Por deporte</div><div class="stat-g">${porDep}</div></section>
+      <section class="panel"><div class="panel-h">Pendientes<span class="r">${pend.length}</span></div>
+        ${pend.length ? `<ul class="legs">${pend.map(filaOtro).join("")}</ul>` : `<div class="panel-b"><p class="muted xs" style="margin:0">No hay picks pendientes. La rutina de las 9:00 los añade cuando hay algo claro (en diciembre el tenis está de vacaciones hasta finales de mes).</p></div>`}</section>
+      ${cerr.length ? `<section class="panel"><div class="panel-h">Últimos resultados<span class="r">${cerr.length}</span></div><ul class="legs">${cerr.map(filaOtro).join("")}</ul></section>` : ""}
+      <section class="panel reglas"><div class="panel-h">Reglas de la prueba</div><div class="panel-b"><ul>
+        <li>Tenis: solo ATP, WTA y Grand Slam, mercado ganador del partido. Nada de Challenger, ITF ni previas (ahí están casi todos los amaños).</li>
+        <li>Baloncesto: solo Euroliga y ACB; ganador, hándicap o total de puntos, con la prórroga incluida.</li>
+        <li>Cuota entre 1,25 y 2,20, como mucho 4 picks al día y nunca si la casa cobra más de un 7 % de margen en ese mercado.</li>
+        <li>Fuera: tenis de mesa, caballos, NBA, NFL, NHL, dardos, snooker, eSports y demás (margen alto o amaños).</li>
+      </ul></div></section>`;
+  }
+
   // ---------- soñadoras (desde el 03/12/2026): por partido, una clásica + una de remates a puerta ----------
   // En el JSON: "sonadoras": [{id, nombre, descripcion, selecciones: [{ref: "id-de-un-pick", tipo: "clasica"} | {pick completo con tipo: "clasica"|"remates"}]}]
   function sonadorasDelDia(dia) {
@@ -1136,6 +1186,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
     if (v === "resultados") { app.innerHTML = vistaResultados(); return; }
     if (v === "dobles") { app.innerHTML = vistaDobles(raw, b); return; }
     if (v === "sonadoras") { app.innerHTML = vistaSonadoras(raw, b); return; }
+    if (v === "otros") { app.innerHTML = vistaOtros(); return; }
     const d = preparar(raw, b.saldo);
     app.innerHTML = v === "combinadas" ? vistaCombinadas(d, b) : vistaPartidos(d, b);
   }
@@ -1254,6 +1305,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
       const fechas = (idx.dias || []).slice().sort().reverse().slice(0, 90);
       const dias = await Promise.all(fechas.map(f => fetch(`data/dias/${f}.json` + v()).then(r => r.ok ? r.json() : null).catch(() => null)));
       st.dias = dias.filter(Boolean);
+      st.otros = await fetch("data/otros.json" + v()).then(r => r.ok ? r.json() : {}).then(j => j.picks || []).catch(() => []);
       st.semanales = await fetch("data/semanales.json" + v()).then(r => r.ok ? r.json() : {}).then(j => j.semanales || []).catch(() => []);
       if (!st.fecha || !st.dias.some(x => x.fecha === st.fecha)) st.fecha = st.dias[0]?.fecha || null;
       st.error = null;
