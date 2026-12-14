@@ -423,7 +423,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
 </nav>
 <script>
 (() => {
-  const DEF_CFG = { banca_inicial: 50, banca_desde: "", kelly_fraccion: 0.25, peso_mi_estimacion: 0.5, tope_simple: 0.05, tope_combinada: 0.02, tope_diario: 0.25, margen_casa: 0.05, stake_doble: 0.03, stake_conf: { media: 0.02, alta: 0.03, maxima: 0.04 }, conf_desde: "2026-12-12", max_dobles: 4, sencillas_desde: "2026-12-15", stake_sencilla: 0.02, casa: "bet365", dobles_desde: "2026-11-12", sonadora_dobles: 1, sonadora_remates_pct: 0.01 };
+  const DEF_CFG = { banca_inicial: 50, banca_desde: "", kelly_fraccion: 0.25, peso_mi_estimacion: 0.5, tope_simple: 0.05, tope_combinada: 0.02, tope_diario: 0.25, margen_casa: 0.05, stake_doble: 0.03, stake_conf: { media: 0.02, alta: 0.03, maxima: 0.04 }, conf_desde: "2026-12-12", max_dobles: 4, sencillas_desde: "2026-12-15", stake_sencilla: 0.02, stake_semanal: 0.01, casa: "bet365", dobles_desde: "2026-11-12", sonadora_dobles: 1, sonadora_remates_pct: 0.01 };
   const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
   const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const st = { dias: [], apuestas: [], cfg: DEF_CFG, fecha: null, mes: null, cargado: false, error: null, puedeEscribir: true, db: null, borrarPend: null };
@@ -866,7 +866,8 @@ table.t tbody tr:hover { background: var(--panel-2); }
       kpis: [kpi("Apuestas", ds.length, `máximo ${cfg.max_dobles}`), mismo ? kpi("Por apuesta", eur(imp), `${Math.round((ds[0] ? ds[0].pctB : cfg.stake_doble) * 100)} % de la banca`, "acc") : kpi("Por apuesta", `${eur(Math.min(...ds.map(x => x.imp)))}–${eur(Math.max(...ds.map(x => x.imp)))}`, "según la confianza", "acc"),
         kpi("En juego", eur(total), `${b.saldo ? Math.round(total / b.saldo * 100) : 0} % de la banca`), kpi("Disponible", eur(b.disponible), b.pendiente ? `${eur(b.pendiente)} en juego` : "")],
     }) + (ds.length ? `<div class="boletos">${cards}${cardSo}</div>` : `<section class="panel vacio"><h2>${sen ? "Hoy no hay apuestas" : "Hoy no hay dobles"}</h2><p class="muted">${sen ? "Ningún pick del día es lo bastante claro para jugarlo. Mejor no apostar que forzarlo." : "Ningún pick cumple los requisitos (fiabilidad ≥ 62 % y cuota ≥ 1,30)."}</p></section>`)
-      + seguimiento + `<section class="panel reglas"><div class="panel-h">Reglas del método</div><div class="panel-b"><ul>
+      + bloqueSemanales(b) + seguimiento + `<section class="panel reglas"><div class="panel-h">Reglas del método</div><div class="panel-b"><ul>
+        <li><b>Picks de la semana (desde el 18/12/2026):</b> uno de lunes a jueves (sale el lunes) y otro de viernes a domingo (sale el viernes). Juntan los picks que la casa ve más seguros de esos días, de partidos distintos y de la lista cerrada de mercados, hasta una cuota de unos 2. Van al ${Math.round(cfg.stake_semanal * 100)} % de la banca, aparte de las sencillas.</li>
         <li><b>Desde el 15/12/2026: apuestas sencillas en ${cfg.casa === "bet365" ? "bet365" : esc(cfg.casa)}.</b> Un pick por apuesta, como mucho ${cfg.max_dobles} al día, el ${Math.round(cfg.stake_sencilla * 100)} % de la banca actual en cada una (redondeado a 0,50 €). Se acabaron los dobles, la «crear apuesta» y el importe por confianza: con 215 picks, los dobles perdían un 30 % y la confianza alta no acertaba más.</li>
         <li>Si en bet365 la cuota sale más de un 5 % por debajo de la de aquí, no la juegues.</li>
         <li>Hasta el 14/12/2026 (historial):</li>
@@ -879,6 +880,40 @@ table.t tbody tr:hover { background: var(--panel-2); }
         <li>Cuota mínima de cada pick: 1,25. Por debajo se acierta igual pero no paga (decisión del 10/12/2026).</li>
         <li>La soñadora de los dobles se quitó el 11/12/2026 (ganó 1 de 15). Los días anteriores la conservan en el historial.</li>
       </ul></div></section>`;
+  }
+
+  // ---------- picks de la semana (desde el 18/12/2026) ----------
+  // data/semanales.json: {"semanales": [{id, tipo: "entre"|"finde", publicado, desde, hasta, titulo, nota, patas: [pick completo con "fecha"]}]}
+  const TIPO_SEM = { entre: "Pick entre semana", finde: "Pick del finde" };
+  function semanalesLista() {
+    const cfg = st.cfg;
+    return (st.semanales || []).map(s => {
+      const lista = (s.patas || []).map(p => ({ ...p, hora: `${p.fecha ? fechaCorta(p.fecha) : ""}${p.hora ? " · " + p.hora : ""}` }))
+        .sort((a, z) => (a.fecha || "").localeCompare(z.fecha || "") || (a.hora || "").localeCompare(z.hora || ""));
+      const estado = estadoComb(lista);
+      const cuotaPub = lista.reduce((t, p) => t * p.cuota, 1);
+      const cuotaFinal = lista.filter(p => p.resultado !== "nulo").reduce((t, p) => t * p.cuota, 1);
+      const pa = lista.reduce((t, p) => t * probAj(p.prob, p.cuota, cfg), 1);
+      return { ...s, lista, estado, pa, cuota: estado === "ganada" ? cuotaFinal : cuotaPub, cuotaPub };
+    }).filter(s => s.lista.length).sort((a, z) => (z.desde || "").localeCompare(a.desde || ""));
+  }
+  function bloqueSemanales(b) {
+    const cfg = st.cfg, todas = semanalesLista();
+    if (!todas.length) return "";
+    const imp = redondeo(b.saldo * cfg.stake_semanal);
+    // las pendientes y, de cada tipo, la última cerrada
+    const ver = todas.filter(s => s.estado === "pendiente");
+    for (const t of ["entre", "finde"]) { const c = todas.find(s => s.tipo === t && s.estado !== "pendiente"); if (c && !ver.includes(c)) ver.push(c); }
+    const cards = ver.map(s => boleto({
+      cls: "oro", titulo: esc(s.titulo || TIPO_SEM[s.tipo] || "Pick de la semana"),
+      sub: `${fechaCorta(s.desde)} a ${fechaCorta(s.hasta)}. ${esc(s.nota || "")}`,
+      cuota: s.cuota, estado: estadoVisible(s.estado, s.lista), lista: s.lista,
+      pie: [["Acierta", pct(s.pa), "estimación corregida"], ["Apostar", eur(imp), `${Math.round(cfg.stake_semanal * 100)} % de la banca, aparte`], ["Cobras", eur(imp * s.cuotaPub), "si salen todas", "ret"]],
+      form: formJugar("semanal", "sem-" + s.id, `${s.titulo || TIPO_SEM[s.tipo]} (${s.lista.length} selecciones)`, imp, s.cuotaPub, s.pa),
+    })).join("");
+    const r = cuentaPrueba(todas);
+    return `<section class="panel"><div class="panel-h">Picks de la semana<span class="r">${r.gan}–${r.per}${r.pen ? ` · ${r.pen} en juego` : ""} · neto a 1 € ${eurS(r.neto)}</span></div>
+      <div class="panel-b"><div class="boletos">${cards}</div></div></section>`;
   }
 
   // ---------- soñadoras (desde el 03/12/2026): por partido, una clásica + una de remates a puerta ----------
@@ -1183,7 +1218,13 @@ table.t tbody tr:hover { background: var(--panel-2); }
   function cerrarApuestas() {
     let cambios = false;
     const l = leerApuestas().map(a => {
-      if (a.estado !== "pendiente" || !a.fecha) return a;
+      if (a.estado !== "pendiente") return a;
+      if (a.tipo === "semanal") {
+        const s = semanalesLista().find(x => "sem-" + x.id === a.ref);
+        if (!s || s.estado === "pendiente") return a;
+        cambios = true; return { ...a, estado: s.estado };
+      }
+      if (!a.fecha) return a;
       const dia = st.dias.find(x => x.fecha === a.fecha); if (!dia) return a;
       const id = String(a.ref || "").slice(a.fecha.length + 1);
       let nuevo = null;
@@ -1213,6 +1254,7 @@ table.t tbody tr:hover { background: var(--panel-2); }
       const fechas = (idx.dias || []).slice().sort().reverse().slice(0, 90);
       const dias = await Promise.all(fechas.map(f => fetch(`data/dias/${f}.json` + v()).then(r => r.ok ? r.json() : null).catch(() => null)));
       st.dias = dias.filter(Boolean);
+      st.semanales = await fetch("data/semanales.json" + v()).then(r => r.ok ? r.json() : {}).then(j => j.semanales || []).catch(() => []);
       if (!st.fecha || !st.dias.some(x => x.fecha === st.fecha)) st.fecha = st.dias[0]?.fecha || null;
       st.error = null;
       cerrarApuestas();
