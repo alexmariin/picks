@@ -16,10 +16,11 @@ def picks_cerrados():
     for f in sorted((BASE / "data" / "dias").glob("*.json")):
         dia = json.loads(f.read_text(encoding="utf-8"))
         en_doble = {i for db in dia.get("dobles", []) or [] if isinstance(db, dict) for i in db.get("picks", [])}
-        hay_dobles = bool(en_doble)
+        en_sencilla = set(dia.get("sencillas", []) or [])
+        hay_dobles = bool(en_doble or en_sencilla)
         for p in dia.get("picks", []):
             if p.get("resultado") in ("acierto", "fallo"):
-                p["_en_doble"] = p["id"] in en_doble
+                p["_en_doble"] = "dentro de un doble" if p["id"] in en_doble else "en una sencilla" if p["id"] in en_sencilla else ""
                 p["_dia_con_dobles"] = hay_dobles
                 p["_fecha"] = dia["fecha"]
                 yield dia, p
@@ -135,8 +136,8 @@ def main():
     bloque = [f"_Actualizado con {n} picks cerrados (de {cerrados[0][0]['fecha'] if cerrados else '—'} a {cerrados[-1][0]['fecha'] if cerrados else '—'})._\n",
               f"**Total:** {ok} de {n} ({ok / n:.0%} real frente a {sum(p['prob'] for p in ps) / n:.0%} que dije y {casa:.0%} que daba la cuota).\n" if n else "Aún no hay picks cerrados.\n",
               "**Cómo leer «% que daba la cuota»:** es 1/cuota, lo que la casa cree (con su margen dentro). Un grupo solo es bueno de verdad si su «% real» queda POR ENCIMA de esa columna con 20 picks o más; si queda por debajo, la casa sabe más que nosotros en ese grupo y pierde dinero aunque acierte mucho.\n" if n else "",
-              tabla("Picks dentro de dobles frente a sueltos (solo días con dobles)",
-                    {k: v for k, v in por(lambda p: ("dentro de un doble" if p["_en_doble"] else "suelto") if p["_dia_con_dobles"] else "").items() if k}),
+              tabla("Picks jugados (dobles hasta el 14/12, sencillas desde el 15/12) frente a sueltos (solo días con apuestas)",
+                    {k: v for k, v in por(lambda p: (p["_en_doble"] or "suelto") if p["_dia_con_dobles"] else "").items() if k}),
               tabla("Por semana", por(lambda p: semana(p["_fecha"])), list(dict.fromkeys(semana(p["_fecha"]) for p in sorted(ps, key=lambda p: p["_fecha"])))),
               tabla("Por mercado", por(lambda p: p["mercado"])),
               tabla("Por cuota", por(lambda p: franja_cuota(p["cuota"])), ["< 1,30", "1,30 – 1,49", "1,50 – 1,79", "≥ 1,80"]),
