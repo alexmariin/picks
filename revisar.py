@@ -2,6 +2,7 @@
 
 Uso:  python3 revisar.py data/dias/AAAA-MM-DD.json
       python3 revisar.py --semanales data/semanales.json   (los picks de la semana)
+      python3 revisar.py --otros data/otros.json           (prueba sin dinero de tenis y baloncesto)
 Termina con "REVISION_OK" (código 0) o con la lista de errores y "REVISION_FALLA" (código 1).
 Si falla, NO se publica: se cambia el pick (otra línea u otro mercado del mismo partido) o se quita, y se vuelve a pasar.
 Las reglas están explicadas en aprendizaje.md (sección "Reglas duras") y en sonadoras.md.
@@ -462,8 +463,98 @@ def main_semanales(ruta):
     print("REVISION_OK")
 
 
+# OTROS DEPORTES (decisión del usuario del 15/12/2026): PRUEBA SIN DINERO de tenis ATP/WTA y baloncesto Euroliga/ACB.
+# Sale de la investigación del 15/12/2026 (otros.md): son los únicos con algo de evidencia o encaje práctico;
+# Challenger, ITF, tenis de mesa, caballos, NBA, NFL, NHL y deportes de nicho quedan fuera (margen alto o amaños).
+OTROS_DESDE = "2026-12-15"
+OTROS_COMPETICIONES = {
+    "tenis": ("ATP", "WTA", "Grand Slam", "Australian Open", "Roland Garros", "Wimbledon", "US Open", "United Cup", "Copa Davis", "Billie Jean King"),
+    "baloncesto": ("Euroliga", "ACB"),
+}
+OTROS_PROHIBIDAS = ("challenger", "itf", "utr", "exhibici", "125", "futures", "qualy", "previa")
+OTROS_MERCADOS = {
+    "tenis": ("Ganador del partido",),
+    "baloncesto": ("Ganador (prórroga incluida)", "Hándicap (prórroga incluida)", "Total de puntos (prórroga incluida)"),
+}
+OTROS_CUOTA = (1.25, 2.20)
+OTROS_PROB_MIN = 0.60
+OTROS_MARGEN_MAX = 0.07   # margen del mercado = 1/cuota + 1/cuota_contraria - 1
+OTROS_MAX_DIA = 4
+
+
+def main_otros(ruta):
+    import datetime
+    d = json.load(open(ruta, encoding="utf-8"))
+    ps = d.get("picks")
+    if not isinstance(ps, list):
+        err("otros", "el archivo es {\"picks\": [ ... ]}")
+        ps = []
+    ids, por_dia, partidos = set(), {}, set()
+    for i, p in enumerate(ps):
+        pid = p.get("id", f"#{i}")
+        donde = f"otros/{pid}"
+        if pid in ids:
+            err(donde, "id repetido")
+        ids.add(pid)
+        for c in ("id", "fecha", "hora", "deporte", "competicion", "local", "visitante", "seleccion", "mercado", "cuota", "cuota_contraria", "prob", "motivo", "riesgo"):
+            if p.get(c) in (None, ""):
+                err(donde, f"falta el campo {c}")
+        try:
+            fecha = datetime.date.fromisoformat(p.get("fecha", "")).isoformat()
+        except Exception:
+            err(donde, "fecha tiene que ser AAAA-MM-DD")
+            continue
+        if not re.fullmatch(r"\d\d:\d\d", str(p.get("hora", ""))):
+            err(donde, "hora 'HH:MM' (hora de España)")
+        if p.get("resultado") not in (None, "acierto", "fallo", "nulo"):
+            err(donde, "resultado: acierto, fallo o nulo")
+        if fecha < OTROS_DESDE:
+            continue
+        dep = p.get("deporte")
+        if dep not in OTROS_COMPETICIONES:
+            err(donde, "deporte: 'tenis' (ATP/WTA) o 'baloncesto' (Euroliga/ACB). El resto se descartó en la investigación")
+            continue
+        comp = str(p.get("competicion", ""))
+        if not any(c.lower() in comp.lower() for c in OTROS_COMPETICIONES[dep]) or any(x in comp.lower() for x in OTROS_PROHIBIDAS):
+            err(donde, f"competición «{comp}»: solo {', '.join(OTROS_COMPETICIONES[dep])} (nada de Challenger, ITF ni previas: amaños)")
+        if p.get("mercado") not in OTROS_MERCADOS[dep]:
+            err(donde, f"mercado «{p.get('mercado')}»: en {dep} solo {', '.join(OTROS_MERCADOS[dep])}")
+        c, cc, pr = p.get("cuota") or 0, p.get("cuota_contraria") or 0, p.get("prob") or 0
+        if not OTROS_CUOTA[0] <= c <= OTROS_CUOTA[1]:
+            err(donde, f"cuota {c}: entre {OTROS_CUOTA[0]} y {OTROS_CUOTA[1]}")
+        if not 0 < pr <= 1:
+            err(donde, "prob entre 0 y 1")
+        elif pr < OTROS_PROB_MIN:
+            err(donde, f"prob {pr} < {OTROS_PROB_MIN}")
+        if c > 1 and cc > 1:
+            margen = 1 / c + 1 / cc - 1
+            if margen > OTROS_MARGEN_MAX:
+                err(donde, f"margen del mercado {margen:.1%} > {OTROS_MARGEN_MAX:.0%}: la casa cobra demasiado, no se publica")
+            if margen < 0:
+                err(donde, "cuota_contraria imposible (margen negativo): revisa las cuotas")
+        else:
+            err(donde, "cuota y cuota_contraria mayores que 1 (la cuota del otro lado del mismo mercado)")
+        if re.search(r"flojo|50 ?- ?50", p.get("riesgo", ""), re.I):
+            err(donde, "marcado como flojo")
+        k = (fecha, p.get("local"), p.get("visitante"))
+        if k in partidos:
+            err(donde, "dos picks del mismo partido")
+        partidos.add(k)
+        por_dia[fecha] = por_dia.get(fecha, 0) + 1
+    for f, n in por_dia.items():
+        if n > OTROS_MAX_DIA:
+            err(f"otros/{f}", f"{n} picks ese día: como mucho {OTROS_MAX_DIA}")
+    if errores:
+        print("\n".join(errores))
+        print(f"REVISION_FALLA ({len(errores)} errores)")
+        sys.exit(1)
+    print("REVISION_OK")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "--semanales":
         main_semanales(sys.argv[2] if len(sys.argv) > 2 else "data/semanales.json")
+    elif sys.argv[1] == "--otros":
+        main_otros(sys.argv[2] if len(sys.argv) > 2 else "data/otros.json")
     else:
         main(sys.argv[1])
