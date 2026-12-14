@@ -7,8 +7,12 @@ Uso (desde la raíz del repo):
 Cada liga pedida gasta 2 consultas (mercados 1X2 y goles, región eu). El plan gratis tiene 500 al mes:
 no pidas más de 4-5 ligas al día. Si quedan menos de 60, el script no gasta más.
 
+    python3 cuotas.py casas [liga]               -> qué casas trae la API (regiones eu y uk) y si está bet365 (2 consultas)
+
 Para cada partido saca:
-- Winamax (winamax_fr; si no, winamax_de): 1X2 y más/menos 2,5 si lo ofrece.
+- Bet365 (la casa del usuario desde el 15/12/2026; antes Winamax): 1X2 y más/menos 2,5. En el JSON va en el campo
+  "winamax" por compatibilidad, con "casa": "bet365". Si la API no trae bet365, sale '—': usa la mediana y
+  marca la cuota como estimada.
 - Pinnacle: la casa más afinada del mundo. Quitándole su margen da la PROBABILIDAD JUSTA de cada resultado.
 - La mejor cuota de todas las casas y la mediana.
 - VALOR = prob_justa(Pinnacle) x cuota_Winamax - 1. Si es positivo, Winamax paga más de lo que vale de verdad.
@@ -37,6 +41,9 @@ BASE = Path(__file__).parent
 API = "https://api.the-odds-api.com/v4"
 MADRID = ZoneInfo("Europe/Madrid")
 MINIMO = 60
+# Casa donde apuesta el usuario (desde el 15/12/2026, bet365; antes Winamax). Si la API no la trae, sale '—': usa la mediana.
+CASA = os.environ.get('CASA_CUOTAS', 'bet365')
+NOMBRE = {'bet365': 'Bet365'}.get(CASA, CASA)
 
 
 def pedir(url):
@@ -64,13 +71,13 @@ def mercado(casa, clave, punto=None):
 
 def resumen(partido):
     casas = {c["key"]: c for c in partido.get("bookmakers", [])}
-    wina = casas.get("winamax_fr") or casas.get("winamax_de") or {}
+    wina = casas.get(CASA) or {}
     pinn = casas.get("pinnacle") or {}
     loc, vis = partido["home_team"], partido["away_team"]
     nombres = {loc: "1", "Draw": "X", vis: "2", "Over": "mas_2.5", "Under": "menos_2.5"}
     out = {"local": loc, "visitante": vis,
            "hora": datetime.fromisoformat(partido["commence_time"].replace("Z", "+00:00")).astimezone(MADRID).strftime("%H:%M"),
-           "winamax": {}, "pinnacle_justa": {}, "mejor": {}, "mediana": {}, "valor_winamax": {}}
+           "casa": CASA, "winamax": {}, "pinnacle_justa": {}, "mejor": {}, "mediana": {}, "valor_winamax": {}}
     for clave, punto in (("h2h", None), ("totals", 2.5)):
         w = mercado(wina, clave, punto)
         p = justas(mercado(pinn, clave, punto))
@@ -111,7 +118,7 @@ def extra(liga, texto, mercados, guardado):
     e = ev[0]
     datos, quedan = pedir(f"/sports/{liga}/events/{e['id']}/odds/?regions=eu&markets={mercados}&oddsFormat=decimal")
     casas = {c["key"]: c for c in datos.get("bookmakers", [])}
-    wina = casas.get("winamax_fr") or casas.get("winamax_de") or {}
+    wina = casas.get(CASA) or {}
     pinn = casas.get("pinnacle") or {}
     res = {"local": e["home_team"], "visitante": e["away_team"], "mercados": {}}
     print(f"\n== {e['home_team']} - {e['away_team']} · casas: {len(casas)} · consultas que quedan: {quedan}")
@@ -143,8 +150,8 @@ def extra(liga, texto, mercados, guardado):
         print(f"  [{clave}]")
         for f in filas:
             print(f"   {(f['equipo'] + ' ') if f['equipo'] else ''}{f['opcion']} {f['linea'] if f['linea'] is not None else ''}: "
-                  f"Winamax {f['winamax'] or '—'} | mediana {f['mediana']} ({f['casas']} casas) | prob justa {f['pinnacle_justa'] or '—'}"
-                  f" | valor Winamax {f['valor_winamax'] if f['valor_winamax'] is not None else '—'}")
+                  f"{NOMBRE} {f['winamax'] or '—'} | mediana {f['mediana']} ({f['casas']} casas) | prob justa {f['pinnacle_justa'] or '—'}"
+                  f" | valor {NOMBRE} {f['valor_winamax'] if f['valor_winamax'] is not None else '—'}")
     if not claves:
         print("  Ninguna casa ofrece esos mercados para este partido (no gasta consultas).")
     guardado.setdefault("extra", []).append(res)
@@ -167,6 +174,14 @@ def main():
         archivo.parent.mkdir(parents=True, exist_ok=True)
         archivo.write_text(json.dumps(guardado, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"\nGuardado en {archivo.relative_to(BASE)}")
+        return
+    if sys.argv[1] == "casas":
+        # gasta 2 consultas: qué casas trae la API en las regiones eu y uk para una liga (por defecto la Premier)
+        liga = sys.argv[2] if len(sys.argv) > 2 else "soccer_epl"
+        for reg in ("eu", "uk"):
+            datos, quedan = pedir(f"/sports/{liga}/odds/?regions={reg}&markets=h2h&oddsFormat=decimal")
+            claves = sorted({c["key"] for p in datos for c in p.get("bookmakers", [])})
+            print(f"{reg}: {', '.join(claves)}  ·  {CASA} {'SÍ' if CASA in claves else 'NO'} está  ·  quedan {quedan}")
         return
     if sys.argv[1] == "ligas":
         datos, _ = pedir("/sports/")
@@ -191,8 +206,8 @@ def main():
             print(f"{p['hora']} {p['local']} - {p['visitante']}")
             for n in ("1", "X", "2", "mas_2.5", "menos_2.5"):
                 if n in p["mediana"]:
-                    print(f"   {n:10} Winamax {p['winamax'].get(n, '—'):>5} | mejor {p['mejor'][n]:>5} | mediana {p['mediana'][n]:>5}"
-                          f" | prob justa {p['pinnacle_justa'].get(n, '—')} | valor Winamax {p['valor_winamax'].get(n, '—')}")
+                    print(f"   {n:10} {NOMBRE} {p['winamax'].get(n, '—'):>5} | mejor {p['mejor'][n]:>5} | mediana {p['mediana'][n]:>5}"
+                          f" | prob justa {p['pinnacle_justa'].get(n, '—')} | valor {NOMBRE} {p['valor_winamax'].get(n, '—')}")
         if quedan is not None and int(quedan) < MINIMO:
             print(f"AVISO: solo quedan {quedan} consultas este mes. No pido más ligas.")
             break
