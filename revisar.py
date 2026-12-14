@@ -152,6 +152,59 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
             err(donde, "hándicap de goles no va en 'la segura', ni en dobles, ni en crear apuesta")
 
 
+# LISTA CERRADA DE MERCADOS (regla dura 21, decisión del usuario del 14/12/2026, desde el 16/12/2026).
+# Con 215 picks: córners (más) +16 %, menos de 2,5 +16 %, gana o empate +7 %, remates a puerta del equipo +20 %;
+# más de 2,5 −13 %, más de 1,5 −11 %, menos de 3,5 −10 %, ambos marcan, gana por 2, empate no válido y tarjetas, peor.
+# Bajar de línea (más de 2,5 → 1,5, menos de 3,5 → 4,5, gana → gana o empate) deja la cuota en 1,05-1,17: no se juega.
+MERCADOS_CERRADOS_DESDE = "2026-12-16"
+GANA_PROB_MIN = 0.75
+
+
+def tipo_permitido(p):
+    """Devuelve (permitido, motivo, apto_para_sencilla)."""
+    mer, sel = p.get("mercado", ""), p.get("seleccion", "").lower()
+    if mer == "Doble oportunidad":
+        if "empate" in sel:
+            return True, "", True
+        return False, "doble oportunidad sin empate (12): no está en la lista", False
+    if mer == "1X2":
+        if "empate" in sel or "gana" not in sel:
+            return False, "en 1X2 solo «X gana»", False
+        return True, "", True
+    if mer == "Goles totales":
+        if re.search(r"menos de 2,5", sel):
+            return True, "", True
+        return False, "de goles del partido solo «menos de 2,5» (más de 2,5 −13 %, más de 1,5 −11 %, menos de 3,5 −10 %; bajar de línea no da cuota)", False
+    if mer == "Goles por equipo":
+        if re.search(r"más de \d", sel):
+            return True, "", False
+        return False, "de goles de un equipo solo «más de X» (y nunca en sencillas)", False
+    if mer in ("Córners", "Córners por equipo"):
+        if "más de" in sel:
+            return True, "", True
+        return False, "de córners solo «más de X»", False
+    if mer == "Remates a puerta (equipo)":
+        if "más de" in sel:
+            return True, "", True
+        return False, "de remates a puerta del equipo solo «más de X»", False
+    return False, f"el mercado «{mer}» está fuera de la lista cerrada (ambos marcan, empate no válido, hándicap, tarjetas, jugador y goleador pierden contra la cuota)", False
+
+
+def revisar_lista_cerrada(p, donde):
+    ok, motivo, _ = tipo_permitido(p)
+    if not ok:
+        err(donde, f"regla dura 21: {motivo}. Busca en el mismo partido un mercado de la lista (gana o empate, menos de 2,5, córners: más, remates a puerta del equipo: más) o deja el partido fuera")
+        return
+    if p.get("mercado") == "1X2":
+        if p.get("prob", 0) < GANA_PROB_MIN:
+            err(donde, f"regla dura 21: «gana» solo con prob {GANA_PROB_MIN} o más (desde el 03/12 acierta un 73 % con la cuota diciendo 82 %)")
+        cge = (p.get("checks") or {}).get("cuota_gana_o_empate")
+        if not isinstance(cge, (int, float)):
+            err(donde, "regla dura 21: un «gana» lleva checks.cuota_gana_o_empate (la cuota del gana o empate del mismo equipo)")
+        elif cge >= CUOTA_MIN:
+            err(donde, f"regla dura 21: el gana o empate paga {cge} (1,25 o más): juega el gana o empate, no el «gana»")
+
+
 def main(ruta):
     d = json.load(open(ruta, encoding="utf-8"))
     picks = d.get("picks", [])
@@ -169,6 +222,8 @@ def main(ruta):
     for p in picks:
         # un pick publicado que además es pata de crear apuesta sigue con su suelo de cuota (por eso va como "doble")
         revisar_pick(p, p.get("id"), p.get("id") in segura, p.get("id") in en_dobles or p.get("id") in en_crear)
+        if str(d.get("fecha", "")) >= MERCADOS_CERRADOS_DESDE:
+            revisar_lista_cerrada(p, p.get("id"))
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -221,6 +276,8 @@ def main(ruta):
                 err("sencillas", f"{i} marcado como flojo")
             if es_jugador(p) or p.get("mercado") == "Handicap":
                 err("sencillas", f"{i}: ni jugador ni hándicap en las sencillas")
+            if str(d.get("fecha", "")) >= MERCADOS_CERRADOS_DESDE and not tipo_permitido(p)[2]:
+                err("sencillas", f"{i}: en las sencillas solo gana o empate, gana, menos de 2,5, córners (más) y remates a puerta del equipo (más)")
 
     # dobles
     dobles = d.get("dobles", [])
