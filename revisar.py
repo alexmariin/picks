@@ -27,6 +27,8 @@ def conf_por_prob(p, tipo="doble"):
 GOLES = ("Goles totales", "Goles por equipo", "Ambos marcan", "Primera parte")
 # R19 (análisis del 14/12/2026): las patas de goles de los dobles acertaron 41 de 65 (63 %) con la cuota diciendo 77 %
 DOBLES_SIN_GOLES_DESDE = "2026-12-15"
+# Desde el 15/12/2026 el usuario apuesta SENCILLAS en bet365 (los dobles perdían en todas sus variantes)
+SENCILLAS_DESDE = "2026-12-15"
 
 
 def es_goles(p):
@@ -192,6 +194,33 @@ def main(ruta):
             vistos_id.add(i)
             partidos_c.add(partido(por[i]))
         vistos_partido |= partidos_c
+
+    # SENCILLAS (desde el 15/12/2026, decisión del usuario): se acabaron los dobles y la «crear apuesta».
+    # "sencillas": lista de ids de picks, como mucho 4, de partidos distintos, prob >= 0,65, nada de jugador ni hándicap.
+    if str(d.get("fecha", "")) >= SENCILLAS_DESDE:
+        if d.get("dobles"):
+            err("dobles", "desde el 15/12/2026 no hay dobles ni crear apuesta: pon las apuestas en \"sencillas\" (lista de ids de picks)")
+        sen = d.get("sencillas", [])
+        if not isinstance(sen, list):
+            err("sencillas", "tiene que ser una lista de ids de picks")
+            sen = []
+        if len(sen) > MAX_DOBLES:
+            err("sencillas", f"{len(sen)} sencillas: como mucho {MAX_DOBLES}")
+        vistos_s = set()
+        for i in sen:
+            if i not in por:
+                err("sencillas", f"pick {i} no existe")
+                continue
+            p = por[i]
+            if partido(p) in vistos_s:
+                err("sencillas", f"{i}: dos sencillas del mismo partido")
+            vistos_s.add(partido(p))
+            if p.get("prob", 0) < PROB_DOBLE:
+                err("sencillas", f"{i} con prob < {PROB_DOBLE}: en las sencillas solo van los picks más claros")
+            if re.search(r"flojo|50 ?- ?50", p.get("riesgo", ""), re.I):
+                err("sencillas", f"{i} marcado como flojo")
+            if es_jugador(p) or p.get("mercado") == "Handicap":
+                err("sencillas", f"{i}: ni jugador ni hándicap en las sencillas")
 
     # dobles
     dobles = d.get("dobles", [])
