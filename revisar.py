@@ -1,6 +1,7 @@
 """Revisa un día antes de publicarlo: formato y REGLAS DURAS (las lecciones que ya han costado dinero).
 
 Uso:  python3 revisar.py data/dias/AAAA-MM-DD.json
+      python3 revisar.py --semanales data/semanales.json   (los picks de la semana)
 Termina con "REVISION_OK" (código 0) o con la lista de errores y "REVISION_FALLA" (código 1).
 Si falla, NO se publica: se cambia el pick (otra línea u otro mercado del mismo partido) o se quita, y se vuelve a pasar.
 Las reglas están explicadas en aprendizaje.md (sección "Reglas duras") y en sonadoras.md.
@@ -387,5 +388,82 @@ def main(ruta):
     print("REVISION_OK")
 
 
+# PICKS DE LA SEMANA (decisión del usuario del 14/12/2026): uno de lunes a jueves (se publica el lunes) y otro de
+# viernes a domingo (se publica el viernes). Juntan los picks que LA CASA ve más seguros (cuota más baja) de esos días.
+# En la simulación con 5 semanas, ese criterio ganó 3 de 5; elegido por mi prob, 0 de 5.
+SEM_PATAS = (2, 5)
+SEM_CUOTA_PATA = (1.15, 1.50)
+SEM_CUOTA_TOTAL = (1.80, 3.00)
+SEM_PROB_PATA = 0.75
+SEM_DIAS = {"entre": (0, 3), "finde": (4, 6)}  # lunes=0 … domingo=6
+
+
+def main_semanales(ruta):
+    import datetime
+    d = json.load(open(ruta, encoding="utf-8"))
+    ss = d.get("semanales")
+    if not isinstance(ss, list):
+        err("semanales", "el archivo es {\"semanales\": [ ... ]}")
+        ss = []
+    ids = set()
+    for s in ss:
+        sid = s.get("id", "?")
+        if sid in ids:
+            err(sid, "id repetido")
+        ids.add(sid)
+        tipo = s.get("tipo")
+        if tipo not in SEM_DIAS:
+            err(sid, "tipo tiene que ser 'entre' (lunes a jueves) o 'finde' (viernes a domingo)")
+            continue
+        try:
+            desde, hasta = datetime.date.fromisoformat(s["desde"]), datetime.date.fromisoformat(s["hasta"])
+        except Exception:
+            err(sid, "desde y hasta tienen que ser fechas AAAA-MM-DD")
+            continue
+        lo, hi = SEM_DIAS[tipo]
+        if not (lo <= desde.weekday() <= hi and lo <= hasta.weekday() <= hi and 0 <= (hasta - desde).days <= 3):
+            err(sid, f"«{tipo}» va de {'lunes a jueves' if tipo == 'entre' else 'viernes a domingo'} de la misma semana")
+        patas = s.get("patas", [])
+        if not SEM_PATAS[0] <= len(patas) <= SEM_PATAS[1]:
+            err(sid, f"{len(patas)} patas: entre {SEM_PATAS[0]} y {SEM_PATAS[1]}")
+        partidos, cuota = set(), 1.0
+        for i, p in enumerate(patas):
+            donde = f"{sid}/{p.get('id', i)}"
+            revisar_pick(p, donde, en_doble=True, en_crear=True)
+            ok, motivo, apta = tipo_permitido(p)
+            if not ok or not apta:
+                err(donde, "regla dura 21: solo gana o empate, «X gana», menos de 2,5, córners (más) y remates a puerta del equipo (más)")
+            elif p.get("mercado") == "1X2" and p.get("prob", 0) < GANA_PROB_MIN:
+                err(donde, f"«gana» solo con prob {GANA_PROB_MIN} o más")
+            try:
+                f = datetime.date.fromisoformat(p.get("fecha", ""))
+                if not desde <= f <= hasta:
+                    err(donde, f"la pata es del {f}, fuera de {desde} a {hasta}")
+            except Exception:
+                err(donde, "cada pata lleva su fecha (AAAA-MM-DD)")
+            c = p.get("cuota", 0)
+            if not SEM_CUOTA_PATA[0] <= c <= SEM_CUOTA_PATA[1]:
+                err(donde, f"cuota {c}: cada pata entre {SEM_CUOTA_PATA[0]} y {SEM_CUOTA_PATA[1]} (las que la casa ve más seguras, sin regalar cuota)")
+            if p.get("prob", 0) < SEM_PROB_PATA:
+                err(donde, f"prob {p.get('prob')} < {SEM_PROB_PATA}: aquí solo lo más seguro de la semana")
+            if re.search(r"flojo|50 ?- ?50", p.get("riesgo", ""), re.I):
+                err(donde, "marcada como floja")
+            k = (p.get("local"), p.get("visitante"))
+            if k in partidos:
+                err(donde, "dos patas del mismo partido")
+            partidos.add(k)
+            cuota *= c or 1
+        if patas and not SEM_CUOTA_TOTAL[0] <= cuota <= SEM_CUOTA_TOTAL[1]:
+            err(sid, f"cuota total {cuota:.2f}: entre {SEM_CUOTA_TOTAL[0]} y {SEM_CUOTA_TOTAL[1]}")
+    if errores:
+        print("\n".join(errores))
+        print(f"REVISION_FALLA ({len(errores)} errores)")
+        sys.exit(1)
+    print("REVISION_OK")
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if sys.argv[1] == "--semanales":
+        main_semanales(sys.argv[2] if len(sys.argv) > 2 else "data/semanales.json")
+    else:
+        main(sys.argv[1])
