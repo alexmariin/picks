@@ -25,6 +25,13 @@ def conf_por_prob(p, tipo="doble"):
     mx, al = UMBRAL_CONF[tipo]
     return "maxima" if p >= mx else "alta" if p >= al else "media"
 GOLES = ("Goles totales", "Goles por equipo", "Ambos marcan", "Primera parte")
+# R19 (análisis del 14/12/2026): las patas de goles de los dobles acertaron 41 de 65 (63 %) con la cuota diciendo 77 %
+DOBLES_SIN_GOLES_DESDE = "2026-12-15"
+
+
+def es_goles(p):
+    m, s = p.get("mercado", ""), p.get("seleccion", "").lower()
+    return m in GOLES or m.startswith("Goles") or (" gol" in " " + s and "tarjeta" not in s and "córner" not in s and "remate" not in s)
 
 errores = []
 
@@ -254,6 +261,9 @@ def main(ruta):
                 err(x.get("id"), f"pick {i} con prob < {PROB_DOBLE}")
             if re.search(r"flojo|50 ?- ?50", por[i].get("riesgo", ""), re.I):
                 err(x.get("id"), f"pick {i} marcado como flojo")
+            # R19: en los dobles, nada de goles (desde el 15/12/2026)
+            if str(d.get("fecha", "")) >= DOBLES_SIN_GOLES_DESDE and es_goles(por[i]):
+                err(x.get("id"), f"pick {i} es de goles ({por[i].get('mercado')}): en los dobles solo resultado, córners, remates de equipo o tarjetas (regla dura 19). Déjalo suelto o en una combinada")
         pj = por[ids[0]].get("prob", 0) * por[ids[1]].get("prob", 0)
         if nuevo and x.get("confianza") in ("media", "alta", "maxima") and x["confianza"] != conf_por_prob(pj):
             err(x.get("id"), f"confianza '{x['confianza']}' no cuadra con prob {pj:.2f} (producto de los dos picks): le toca '{conf_por_prob(pj)}'")
