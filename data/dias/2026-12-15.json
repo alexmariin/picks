@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-12-15",
+  "titulo": "Martes 15 de diciembre · Copa del Rey, Copa de la Liga y Coppa Italia",
+  "generado": "2026-12-15 09:15",
+  "nota": "Día de copas: elegido por fútbol, solo de la lista cerrada de mercados y con cuota mínima de 1,25. Primer día con bet365: la API (The Odds API) NO trae bet365 ni en la región eu ni en la uk, así que las cuotas son orientativas y hay que mirar la real en bet365 al apuntar. Córners de Bolonia-Palermo: cuota de Winamax (archivo de esta noche), aproximada. Córners de City-Bradford: estimada a partir de las líneas de 9,5 y 10,5 de Winamax. Fuera: Zaragoza-Barça, Antequera-Villarreal y Zamora-Betis (el gana o empate del favorito paga 1,05-1,10, la victoria seca no llega al 75 % con rotaciones y no hay datos fiables de córners ni de remates de la Copa), Cartagena-Sevilla (Sevilla o empate a 1,18) y Europa-Málaga (los dos sin ganar y sin parte de bajas: un 50-50 de copa). Sin combinadas: solo hay dos picks. Sin soñadora: ninguna especial llega al 70 % a 1,25 o más (Haaland y los remates de jugador pagan 1,02-1,09; el resto de líneas, por debajo del 65 %). Las webs de estadísticas no cargan desde aquí: los datos salen de previas (Toffeeweb, Kickoff, Ratingbet, Footballwhispers).",
+  "picks": [
+    {
+      "id": "mci-bra",
+      "hora": "21:00",
+      "competicion": "Copa de la Liga",
+      "local": "Manchester City",
+      "visitante": "Bradford City",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.36,
+      "prob": 0.68,
+      "motivo": "Cuartos de final contra un equipo de League One en el Etihad: el City tendrá el balón casi todo el partido contra un bloque bajo. Winamax pone la línea en 9,5 (más a 1,58) y 10,5 (más a 1,94): el mercado espera unos 10 córners. El City solo ha ganado 1 de sus últimos 8 partidos, así que no es seguro que vaya ganando cómodo pronto, y el Bradford llega con 9 sin perder y saldrá a la contra (Winamax le da más de 2,5 córners a 1,64). Elijo el total del partido y no los córners del City (lección del 05/12).",
+      "riesgo": "Si el City marca pronto y baja el ritmo, se queda corto (lección del 05/12: el favorito que gana cómodo saca pocos). Copa con rotación: Foden, Rico Lewis y Rulli, titulares; sin Kovačić. No he encontrado medias de córners de esta temporada fiables: me guío por las líneas de Winamax. Cuota ESTIMADA (entre las líneas de 9,5 y 10,5 de Winamax); mira la real en bet365.",
+      "alternativa": "Manchester City: más de 6,5 remates a puerta (62 %, cuota estimada 1,45)",
+      "checks": {
+        "bajas": "City: Kovačić (lesión muscular); rotación anunciada (Rulli, Rico Lewis, Foden, Alias). Bradford: Sarcević, sancionado.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": true,
+        "obligado_a_ganar": true
+      }
+    },
+    {
+      "id": "bol-pal",
+      "hora": "21:00",
+      "competicion": "Coppa Italia",
+      "local": "Bolonia",
+      "visitante": "Palermo",
+      "seleccion": "Más de 7,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.29,
+      "prob": 0.72,
+      "motivo": "Octavos a partido único entre el 8.º de Serie A y el líder de la Serie B: partido igualado (el Bolonia, 6 sin perder; el Palermo, 27 sin perder de sus últimos 33). Ninguno se va a encerrar y los dos atacan por bandas: Winamax pone la línea principal en 9,5 (1,88 / 1,74) y el Bolonia más de 5,5 córners a 1,74. La línea de 7,5 va dos córners por debajo de lo que espera el mercado. Córners del partido va 10 de 12 (pista, poca muestra).",
+      "riesgo": "Palladino puede rotar y una ficha sin confirmar da dudas de Orsolini y Piccoli. Si el Bolonia marca pronto, el Palermo tiene que salir y sumaría córners, pero un partido trabado y lento puede quedarse en 7. Cuota de Winamax (aproximada): mira la real en bet365.",
+      "alternativa": "Palermo +3,5 en el hándicap de córners (66 %, cuota 1,43)",
+      "checks": {
+        "bajas": "Bolonia: dudas sin confirmar de Orsolini y Piccoli; posible rotación. Palermo: sin bajas relevantes conocidas.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": true,
+        "obligado_a_ganar": true
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": ["bol-pal", "mci-bra"],
+  "dobles": [],
+  "sonadoras": []
+}

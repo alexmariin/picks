@@ -82,7 +82,7 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 
 **Cómo leer «% que daba la cuota»:** es 1/cuota, lo que la casa cree (con su margen dentro). Un grupo solo es bueno de verdad si su «% real» queda POR ENCIMA de esa columna con 20 picks o más; si queda por debajo, la casa sabe más que nosotros en ese grupo y pierde dinero aunque acierte mucho.
 
-### Picks dentro de dobles frente a sueltos (solo días con dobles)
+### Picks jugados (dobles hasta el 14/12, sencillas desde el 15/12) frente a sueltos (solo días con apuestas)
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
 |---|---|---|---|---|---|---|
 | dentro de un doble | 120 | 81 | 68% | 71% | 77% | -15.20 u (-13%) |
@@ -111,8 +111,8 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | Remates a puerta (equipo) | 5 | 5 | 100% | 76% | 84% | +0.98 u (+20%) |
 | Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
 | Córners por equipo | 3 | 2 | 67% | 70% | 75% | -0.40 u (-13%) |
-| Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
 | Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
+| Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
@@ -146,10 +146,10 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | Conference League | 6 | 3 | 50% | 70% | 75% | -1.75 u (-29%) |
 | Copa del Rey | 5 | 4 | 80% | 62% | 67% | +0.84 u (+17%) |
 | Nations League D | 4 | 3 | 75% | 67% | 67% | +0.45 u (+11%) |
-| DFB-Pokal | 2 | 2 | 100% | 68% | 77% | +0.61 u (+31%) |
 | Coppa Italia | 2 | 1 | 50% | 68% | 75% | -0.75 u (-38%) |
-| Süper Lig | 1 | 1 | 100% | 77% | 87% | +0.15 u (+15%) |
+| DFB-Pokal | 2 | 2 | 100% | 68% | 77% | +0.61 u (+31%) |
 | Primeira Liga | 1 | 1 | 100% | 80% | 92% | +0.09 u (+9%) |
+| Süper Lig | 1 | 1 | 100% | 77% | 87% | +0.15 u (+15%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
