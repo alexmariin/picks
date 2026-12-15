@@ -24,7 +24,10 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": true,
         "obligado_a_ganar": true
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "5-0",
+      "dato": "Córners 7-1"
     },
     {
       "id": "bol-pal",

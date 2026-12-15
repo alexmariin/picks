@@ -40,12 +40,13 @@ Cada pick y cada especial lleva el bloque `checks` (ver sonadoras.md y el prompt
 - **Los picks que metemos en dobles son los peores**: 68 % frente al 77 % de la cuota (120 picks, -13 %). Los que se quedan sueltos esos mismos días: 76 % frente al 73 % (+3 %). Los picks que más seguros parecen a la rutina son los más sobrevalorados.
 - **Los dobles pierden en todas sus variantes**: 27 ganados y 35 perdidos, -19 u a 1 u cada uno. Con 0, 1 o 2 patas de goles: -21 %, -48 % y -15 %. Ninguno es rentable.
 - **Winamax se queda mucho**: margen medio del 11,3 % en el 1X2 (310 partidos guardados en data/cuotas) y sus cuotas son un 5,6 % más bajas que la mediana de las casas. En un doble ese margen se paga dos veces.
-- **Lo que va por encima de la cuota** (pistas, poca muestra): córners del partido (83 % frente a 72 %, 12 picks), remates a puerta de equipo (5 de 5), doble oportunidad (84 % frente a 79 %), «menos de 2,5» (75 % frente a 65 %, 16 picks), favorito visitante (86 % frente a 76 %, 28 picks), Serie A (91 % frente a 77 %, 22 picks).
+- **Lo que va por encima de la cuota** (pistas, poca muestra): córners del partido (77 % frente a 72 %, 13 picks; tras mci-bra del 15/12), remates a puerta de equipo (5 de 5), doble oportunidad (84 % frente a 79 %), «menos de 2,5» (75 % frente a 65 %, 16 picks), favorito visitante (86 % frente a 76 %, 28 picks), Serie A (91 % frente a 77 %, 22 picks).
 - **Lo que va por debajo**: «más de 2,5» (62 % frente a 72 %, 26 picks), «más de 1,5» (77 % frente a 87 %, 22 picks), tarjetas (2 de 5), empate no válido (3 de 6 y 5 nulos), hándicap (3 de 6), Ligue 1 (55 % frente a 79 %), Premier, LaLiga y Bundesliga (64-67 % frente a 76 %).
 - **Calibración**: cuando la rutina dice 70-79 %, sale un 70 % y la cuota daba un 79 %. Cuando dice 60-69 %, sale un 73 %. Las probabilidades altas están infladas: no subas de 0,75 sin un dato concreto que la casa no tenga en cuenta (bajas confirmadas a última hora, rotación anunciada).
 - **Fuentes**: desde la nube, WebFetch no abre webs de estadísticas (FotMob, FootyStats, LaLiga, Kicker, Squawka…); todo sale de resúmenes del buscador. Las medias de árbitros y equipos de pocos partidos son menos fiables: ponlo en el riesgo. Si una lección nueva se repite (segundo fallo por la misma causa), conviértela en regla dura aquí y, si se puede comprobar con los checks, añádela a revisar.py.
 
 ## Lecciones (las escribe el analista, la más nueva arriba)
+- 2026-12-15 · mci-bra (más de 8,5 córners, salieron 8: 7-1; 5-0), SENCILLA: el City marcó en el 3' y el Bradford se quedó con 10 en el 7' (roja a Pennington). Con 87 % de posesión y 19 remates, el City solo sacó 7 córners: a partir del 2-0 (33') y del 4-0 (51') bajó el ritmo y el Bradford no pasó del medio campo (1 córner). La roja fue mala suerte, pero el guion estaba en el riesgo: es la lección del 05/12 (el favorito que gana cómodo saca pocos córners), que ahora alcanza también al TOTAL del partido cuando el rival es de dos categorías menos y no va a atacar. Los checks estaban bien. Además, la sencilla iba al 68 % con una cuota (estimada) que daba un 74 %: con mi propia cuenta era peor que la casa. Haré: en un partido muy desigual (favorito que gana a cuota 1,20 o menos, o rival de otra categoría en copa), nada de «más córners» del partido salvo que la línea vaya 2 o más por debajo de la del mercado; y una sencilla no se publica si su prob es menor que 1/cuota. Si vuelve a fallar así un total de córners, pasa a regla dura.
 - 2026-12-13 · ars-bou (Bournemouth menos de 4,5 córners, salieron 6: 4-1) → REGLA DURA 18: el Arsenal marcó en el 9' y el Bournemouth salió a por el partido; fue mejor la primera media hora (18 remates contra 13). Con el Arsenal en bache (6 sin ganar, estaba en el riesgo) y Kluivert y Tavernier de vuelta (en los checks), el pequeño no se iba a encerrar. Es la misma causa que rcl-bod-es (09/12). Haré: nada de «menos córners» de un equipo; si el favorito viene en bache, tampoco espero que domine.
 - 2026-12-13 · atm-val (menos de 3,5, 2-2): los 4 goles en la primera parte, uno en propia y otro de falta tocada en la barrera (en parte mala suerte). Pero el Atlético venía de dos jornadas sin ganar y el Valencia le hizo daño a la contra (Sadiq, Danjuma). Con eve-ful (06/12, 2-2), «menos de 3,5» falla cuando el favorito llega en mala racha y tiene que ir a por el partido. Pista: con favorito en casa que lleva 2 o más sin ganar, no «menos de 3,5»; mejor su victoria o «gana o empate».
 - 2026-12-12 · liv-lee (más de 3,5 tarjetas, salieron 3: 2-1; 0-0) → REGLA DURA 17: Attwell estaba medido (5,3 en 6 partidos) y la línea iba casi 2 por debajo, pero el Leeds jugó a no perder y solo hizo 8 faltas (el Liverpool, 17). Las tres tarjetas llegaron del 78' en adelante. El checks no tenía nada sobre la rivalidad: «tensión de tabla» no es rivalidad. Es la misma causa que lev-bmg (05/12) y elc-sev-es (11/12): sin dos equipos que se peguen, no hay tarjetas. Tarjetas va 1 de 4 en picks (-68 %). Haré: tarjetas del partido solo con `checks.rivalidad` (derbi o los dos obligados) y nunca si un equipo va a encerrarse; si no, mejor los córners del que ataca (el Liverpool sacó 9).
@@ -76,9 +77,9 @@ Cada pick y cada especial lleva el bloque `checks` (ver sonadoras.md y el prompt
 
 ## Números
 <!-- STATS -->
-_Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
+_Actualizado con 216 picks cerrados (de 2026-11-12 a 2026-12-15)._
 
-**Total:** 156 de 215 (73% real frente a 70% que dije y 75% que daba la cuota).
+**Total:** 156 de 216 (72% real frente a 70% que dije y 75% que daba la cuota).
 
 **Cómo leer «% que daba la cuota»:** es 1/cuota, lo que la casa cree (con su margen dentro). Un grupo solo es bueno de verdad si su «% real» queda POR ENCIMA de esa columna con 20 picks o más; si queda por debajo, la casa sabe más que nosotros en ese grupo y pierde dinero aunque acierte mucho.
 
@@ -87,6 +88,7 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 |---|---|---|---|---|---|---|
 | dentro de un doble | 120 | 81 | 68% | 71% | 77% | -15.20 u (-13%) |
 | suelto | 58 | 44 | 76% | 67% | 73% | +1.96 u (+3%) |
+| en una sencilla | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
 
 ### Por semana
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
@@ -96,6 +98,7 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | semana del 23/11 | 38 | 22 | 58% | 66% | 71% | -7.04 u (-19%) |
 | semana del 30/11 | 55 | 41 | 75% | 72% | 80% | -3.45 u (-6%) |
 | semana del 07/12 | 49 | 37 | 76% | 74% | 80% | -2.39 u (-5%) |
+| semana del 14/12 | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
 
 ### Por mercado
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
@@ -104,10 +107,10 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | Doble oportunidad | 37 | 31 | 84% | 73% | 79% | +2.60 u (+7%) |
 | 1X2 | 35 | 28 | 80% | 69% | 76% | +2.34 u (+7%) |
 | Goles por equipo | 19 | 13 | 68% | 69% | 75% | -1.82 u (-10%) |
-| Córners | 12 | 10 | 83% | 65% | 72% | +1.88 u (+16%) |
+| Córners | 13 | 10 | 77% | 66% | 72% | +0.88 u (+7%) |
 | Ambos marcan | 9 | 5 | 56% | 61% | 63% | -0.90 u (-10%) |
-| Empate no válido | 6 | 3 | 50% | 67% | 73% | -1.74 u (-29%) |
 | Handicap | 6 | 3 | 50% | 66% | 68% | -1.52 u (-25%) |
+| Empate no válido | 6 | 3 | 50% | 67% | 73% | -1.74 u (-29%) |
 | Remates a puerta (equipo) | 5 | 5 | 100% | 76% | 84% | +0.98 u (+20%) |
 | Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
 | Córners por equipo | 3 | 2 | 67% | 70% | 75% | -0.40 u (-13%) |
@@ -118,7 +121,7 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
 |---|---|---|---|---|---|---|
 | < 1,30 | 80 | 61 | 76% | 76% | 84% | -7.69 u (-10%) |
-| 1,30 – 1,49 | 94 | 67 | 71% | 68% | 73% | -1.47 u (-2%) |
+| 1,30 – 1,49 | 95 | 67 | 71% | 68% | 73% | -2.47 u (-3%) |
 | 1,50 – 1,79 | 38 | 25 | 66% | 62% | 64% | +1.02 u (+3%) |
 | ≥ 1,80 | 3 | 3 | 100% | 56% | 55% | +2.45 u (+82%) |
 
@@ -126,7 +129,7 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
 |---|---|---|---|---|---|---|
 | < 60 % | 8 | 6 | 75% | 57% | 59% | +2.28 u (+29%) |
-| 60 – 69 % | 90 | 66 | 73% | 65% | 69% | +5.23 u (+6%) |
+| 60 – 69 % | 91 | 66 | 73% | 65% | 69% | +4.23 u (+5%) |
 | 70 – 79 % | 99 | 69 | 70% | 73% | 79% | -12.31 u (-12%) |
 | ≥ 80 % | 18 | 15 | 83% | 81% | 88% | -0.89 u (-5%) |
 
@@ -146,10 +149,11 @@ _Actualizado con 215 picks cerrados (de 2026-11-12 a 2026-12-13)._
 | Conference League | 6 | 3 | 50% | 70% | 75% | -1.75 u (-29%) |
 | Copa del Rey | 5 | 4 | 80% | 62% | 67% | +0.84 u (+17%) |
 | Nations League D | 4 | 3 | 75% | 67% | 67% | +0.45 u (+11%) |
-| Coppa Italia | 2 | 1 | 50% | 68% | 75% | -0.75 u (-38%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | 77% | +0.61 u (+31%) |
-| Primeira Liga | 1 | 1 | 100% | 80% | 92% | +0.09 u (+9%) |
+| Coppa Italia | 2 | 1 | 50% | 68% | 75% | -0.75 u (-38%) |
 | Süper Lig | 1 | 1 | 100% | 77% | 87% | +0.15 u (+15%) |
+| Copa de la Liga | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
+| Primeira Liga | 1 | 1 | 100% | 80% | 92% | +0.09 u (+9%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |
