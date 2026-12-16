@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-12-16",
+  "titulo": "Miércoles 16 de diciembre · Copa del Rey",
+  "generado": "2026-12-16 11:45",
+  "nota": "Día hecho por la tarea de respaldo del PC: la rutina de la nube bajó las cuotas pero no publicó el día. Solo un pick, sin combinadas ni sencillas: su prob no supera la que da la cuota. La cuota es ESTIMADA a partir de la mediana del mercado (bet365 no sale en la API): mira la real en bet365. Fuera: Nápoles-Fiorentina (el Nápoles o empate paga unos 1,20 y su victoria no llega al 75 %), Crystal Palace-Sunderland (el Palace puede tener tres titulares fuera: Riad, Mitchell y Sarr; regla 16), Liverpool-Bournemouth (sin Van Dijk ni Gravenberch, con rotación y tres partidos sin ganar), Girona-Alavés (50-50), Castellón-Albacete, Sant Andreu-Valencia y Rayo Majadahonda-Osasuna (el gana o empate del favorito paga menos de 1,25) y Reus-Real Sociedad y Arosa-Atlético (la victoria paga 1,10-1,25). Sin datos fiables de córners ni de remates para ningún partido de copa.",
+  "picks": [
+    {
+      "id": "mir-dep",
+      "hora": "21:00",
+      "competicion": "Copa del Rey · Dieciseisavos",
+      "local": "Mirandés",
+      "visitante": "Deportivo",
+      "seleccion": "Deportivo o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.28,
+      "prob": 0.7,
+      "motivo": "El Deportivo es de LaLiga y el Mirandés juega en Primera RFEF. El Mirandés perdió el sábado contra el Fabril, el filial del propio Deportivo. El mercado le da al Depor un 74 % de no perder (Pinnacle sin margen: 47 % gana, 27 % empate). Las previas no traen bajas importantes en ninguno de los dos. En Copa del Rey vamos 4 de 5 (pista, poca muestra).",
+      "riesgo": "Copa con rotación: el Depor puede dejar fuera a Asp Jensen, Giménez y Rubén López. Anduva en diciembre, frío y campo difícil: el de abajo se crece en casa. Pongo un 70 %, por debajo del mercado, por la rotación. Cuota ESTIMADA: mira la real en bet365.",
+      "alternativa": "Deportivo gana (unos 47 %, cuota 1,93): no llega al 75 % que pide la lista para un «gana».",
+      "checks": {
+        "bajas": "Mirandés: ninguna relevante conocida. Deportivo: ninguna relevante; Giménez vuelve tras su sanción; se esperan rotaciones (Asp Jensen, Giménez y Rubén López, según la previa de Riazor.org).",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": true,
+        "obligado_a_ganar": false
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}
