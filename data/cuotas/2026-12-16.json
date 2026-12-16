@@ -1,0 +1,298 @@
+{
+  "fecha": "2026-12-16",
+  "ligas": {
+    "soccer_spain_copa_del_rey": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Girona",
+          "visitante": "Alavés",
+          "hora": "19:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.343,
+            "X": 0.272,
+            "2": 0.385
+          },
+          "mejor": {
+            "1": 2.91,
+            "X": 3.7,
+            "2": 2.52,
+            "mas_2.5": 1.9,
+            "menos_2.5": 2.01
+          },
+          "mediana": {
+            "1": 2.72,
+            "X": 3.45,
+            "2": 2.38,
+            "mas_2.5": 1.79,
+            "menos_2.5": 1.89
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "CD Castellón",
+          "visitante": "Albacete",
+          "hora": "19:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.621,
+            "X": 0.217,
+            "2": 0.163
+          },
+          "mejor": {
+            "1": 1.58,
+            "X": 4.5,
+            "2": 6.2,
+            "mas_2.5": 1.66,
+            "menos_2.5": 2.23
+          },
+          "mediana": {
+            "1": 1.49,
+            "X": 4.3,
+            "2": 5.6,
+            "mas_2.5": 1.61,
+            "menos_2.5": 2.14
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Reus FC Reddis",
+          "visitante": "Real Sociedad",
+          "hora": "19:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.096,
+            "X": 0.149,
+            "2": 0.755
+          },
+          "mejor": {
+            "1": 11.0,
+            "X": 6.6,
+            "2": 1.29
+          },
+          "mediana": {
+            "1": 9.45,
+            "X": 6.0,
+            "2": 1.25
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Arosa",
+          "visitante": "Atlético Madrid",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.858,
+            "X": 0.094,
+            "1": 0.048
+          },
+          "mejor": {
+            "2": 1.12,
+            "X": 11.5,
+            "1": 26.0
+          },
+          "mediana": {
+            "2": 1.1,
+            "X": 9.0,
+            "1": 19.0
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Rayo Majadahonda",
+          "visitante": "CA Osasuna",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.524,
+            "1": 0.224,
+            "X": 0.252
+          },
+          "mejor": {
+            "2": 1.81,
+            "1": 5.2,
+            "X": 3.9,
+            "mas_2.5": 1.78,
+            "menos_2.5": 2.06
+          },
+          "mediana": {
+            "2": 1.75,
+            "1": 4.2,
+            "X": 3.75,
+            "mas_2.5": 1.66,
+            "menos_2.5": 2.05
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "CD Mirandés",
+          "visitante": "Deportivo La Coruña",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.27,
+            "1": 0.258,
+            "2": 0.472
+          },
+          "mejor": {
+            "X": 3.75,
+            "1": 3.95,
+            "2": 2.04,
+            "mas_2.5": 1.75,
+            "menos_2.5": 2.1
+          },
+          "mediana": {
+            "X": 3.5,
+            "1": 3.6,
+            "2": 1.93,
+            "mas_2.5": 1.73,
+            "menos_2.5": 1.95
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "UE Sant Andreu",
+          "visitante": "Valencia",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.26,
+            "1": 0.227,
+            "2": 0.513,
+            "mas_2.5": 0.496,
+            "menos_2.5": 0.504
+          },
+          "mejor": {
+            "X": 3.75,
+            "1": 4.8,
+            "2": 1.87,
+            "mas_2.5": 1.94,
+            "menos_2.5": 1.94
+          },
+          "mediana": {
+            "X": 3.6,
+            "1": 4.17,
+            "2": 1.8,
+            "mas_2.5": 1.75,
+            "menos_2.5": 1.91
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_italy_coppa_italia": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Napoli",
+          "visitante": "Fiorentina",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.571,
+            "X": 0.222,
+            "2": 0.206
+          },
+          "mejor": {
+            "1": 1.74,
+            "X": 4.4,
+            "2": 4.8,
+            "mas_2.5": 1.63,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "1": 1.67,
+            "X": 3.95,
+            "2": 4.35,
+            "mas_2.5": 1.57,
+            "menos_2.5": 2.2
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_england_efl_cup": {
+      "pedido": "09:13",
+      "partidos": [
+        {
+          "local": "Crystal Palace",
+          "visitante": "Sunderland",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.264,
+            "2": 0.265,
+            "1": 0.471,
+            "mas_2.5": 0.517,
+            "menos_2.5": 0.483
+          },
+          "mejor": {
+            "X": 3.7,
+            "2": 3.8,
+            "1": 2.1,
+            "mas_2.5": 1.98,
+            "menos_2.5": 2.01
+          },
+          "mediana": {
+            "X": 3.5,
+            "2": 3.52,
+            "1": 2.05,
+            "mas_2.5": 1.86,
+            "menos_2.5": 1.92
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Liverpool",
+          "visitante": "Bournemouth",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.268,
+            "X": 0.248,
+            "1": 0.484
+          },
+          "mejor": {
+            "2": 3.77,
+            "X": 4.11,
+            "1": 2.06,
+            "mas_2.5": 1.64,
+            "menos_2.5": 2.46
+          },
+          "mediana": {
+            "2": 3.5,
+            "X": 3.87,
+            "1": 1.94,
+            "mas_2.5": 1.6,
+            "menos_2.5": 2.31
+          },
+          "valor_winamax": {}
+        }
+      ]
+    }
+  },
+  "extra": [
+    {
+      "local": "Liverpool",
+      "visitante": "Bournemouth",
+      "mercados": {}
+    },
+    {
+      "local": "Napoli",
+      "visitante": "Fiorentina",
+      "mercados": {}
+    }
+  ]
+}
