@@ -24,7 +24,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": true,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "1-2"
     }
   ],
   "combinadas": [],

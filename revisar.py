@@ -31,6 +31,10 @@ GOLES = ("Goles totales", "Goles por equipo", "Ambos marcan", "Primera parte")
 DOBLES_SIN_GOLES_DESDE = "2026-12-15"
 # Desde el 15/12/2026 el usuario apuesta SENCILLAS en bet365 (los dobles perdían en todas sus variantes)
 SENCILLAS_DESDE = "2026-12-15"
+# R22: copa con rotación, nada de «más córners» (mci-bra y bol-pal 15/12, las dos sencillas del día: 8 y 4 córners)
+COPA_SIN_CORNERS_DESDE = "2026-12-17"
+# R23: una sencilla solo si su prob llega a lo que da la cuota (1/cuota); mci-bra 68 % a 1,36 y bol-pal 72 % a 1,29, las dos perdidas
+SENCILLA_PROB_CUOTA_DESDE = "2026-12-17"
 
 
 def es_goles(p):
@@ -226,6 +230,8 @@ def main(ruta):
         revisar_pick(p, p.get("id"), p.get("id") in segura, p.get("id") in en_dobles or p.get("id") in en_crear)
         if str(d.get("fecha", "")) >= MERCADOS_CERRADOS_DESDE:
             revisar_lista_cerrada(p, p.get("id"))
+        if str(d.get("fecha", "")) >= COPA_SIN_CORNERS_DESDE and (p.get("checks") or {}).get("copa_con_rotacion") is True and "Córners" in p.get("mercado", ""):
+            err(p.get("id"), "regla dura 22: copa con rotación, nada de córners (el once cambiado y el rival de otra categoría dejan el partido sin centros). Como mucho gana o gana o empate, o deja el partido fuera")
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -278,6 +284,8 @@ def main(ruta):
                 err("sencillas", f"{i} marcado como flojo")
             if es_jugador(p) or p.get("mercado") == "Handicap":
                 err("sencillas", f"{i}: ni jugador ni hándicap en las sencillas")
+            if str(d.get("fecha", "")) >= SENCILLA_PROB_CUOTA_DESDE and p.get("cuota", 0) > 0 and p.get("prob", 0) < round(1 / p["cuota"], 2):
+                err("sencillas", f"regla dura 23: {i} va al {p.get('prob', 0):.0%} y la cuota {p.get('cuota')} da un {1 / p['cuota']:.0%}: si no crees que aciertas más que la casa, no se apuesta")
             if str(d.get("fecha", "")) >= MERCADOS_CERRADOS_DESDE and not tipo_permitido(p)[2]:
                 err("sencillas", f"{i}: en las sencillas solo gana o empate, gana, menos de 2,5, córners (más) y remates a puerta del equipo (más)")
 
