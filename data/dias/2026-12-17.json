@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-12-17",
+  "titulo": "Jueves 17 de diciembre · Conference League",
+  "generado": "2026-12-17 09:40",
+  "nota": "Última jornada de la fase liga de la Conference: casi todos se juegan algo (top 8 directo, 9-24 repesca), así que nada de «menos de 2,5» (regla dura 11). Solo dos picks y sin combinadas (hacen falta 3). Sin sencillas: ninguno pasa la regla dura 23 (la prob tiene que llegar a lo que da la cuota) y no hay un dato propio que la casa no tenga. Cuotas ESTIMADAS a partir de la mediana del mercado (The Odds API no trae bet365 ni córners para la Conference): mira la real en bet365. No hay archivo de Winamax hoy, así que tampoco soñadora. Fuera por la lista cerrada o el suelo de 1,25: Ajax-Getafe, Midtjylland-Hajduk, CSKA-Thun, Gent-Brann, Jablonec-Iberia, Escaldes-AGF, Panathinaikos-Brighton (el gana o empate del favorito paga 1,10-1,22); Atalanta, Twente, Nordsjælland, Braga, Mónaco y Friburgo (su victoria paga menos de 1,25; sus remates a puerta, sin medias fiables de esta temporada); Lugano-Sint-Truiden, Craiova-Copenhague (el Craiova juega liga en dos días y rotará) y Pafos-Hearts (demasiado igualados). Copa del Rey: Real Ávila-Real Madrid, Granada-Athletic y Andorra-Tenerife no llegan a 1,25 en lo que se ve seguro; Cádiz-Sporting es un 50-50.",
+  "picks": [
+    {
+      "id": "bor-rig",
+      "hora": "21:00",
+      "competicion": "Conference League · Jornada 6",
+      "local": "Borac Banja Luka",
+      "visitante": "Riga",
+      "seleccion": "Borac Banja Luka o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.27,
+      "prob": 0.72,
+      "motivo": "El Riga no ha ganado ninguno de sus 5 partidos (3 empates, 11 goles encajados) y no juega su liga desde mediados de noviembre: llega sin ritmo. El Borac, en casa (Gradski stadion), ganó 1 de 5 pero marca (5 goles). El mercado le da un 74 % de no perder (Pinnacle sin margen: 49 % gana, 25 % empate).",
+      "riesgo": "Los dos necesitan ganar para soñar con el puesto 24, así que el Riga saldrá a por el partido. El Borac viene de perder 1-0 con el Hearts. Pongo un 72 %, por debajo del mercado. Cuota ESTIMADA (mediana): mira la real en bet365.",
+      "alternativa": "Borac gana (unos 49 %, cuota 1,90): no llega al 75 % que pide la lista para un «gana».",
+      "checks": {
+        "bajas": "Borac: ninguna relevante conocida. Riga: ninguna relevante conocida (las previas no traen partes de bajas).",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": true
+      }
+    },
+    {
+      "id": "crv-tra",
+      "hora": "21:00",
+      "competicion": "Conference League · Jornada 6",
+      "local": "Estrella Roja",
+      "visitante": "Trabzonspor",
+      "seleccion": "Estrella Roja o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.36,
+      "prob": 0.68,
+      "motivo": "El Estrella Roja (16.º, 8 puntos, 2 derrotas en 5) es muy fuerte en Belgrado y necesita ganar para acercarse al top 8. El Trabzonspor (3.º, 12 puntos) viene de perder con el Fenerbahçe y con un empate tiene casi hecho el top 8: no tiene por qué arriesgar. Pinnacle sin margen: 43 % local, 26 % empate.",
+      "riesgo": "El Trabzonspor está mejor en la tabla (10 goles a favor y 4 en contra) y puede hacer daño a la contra si el Estrella Roja se vuelca. Sin parte de bajas fiable de ninguno. Pongo un 68 %, algo por debajo del mercado (69 %). Cuota ESTIMADA (mediana): mira la real en bet365.",
+      "alternativa": "Estrella Roja gana (43 %, cuota 2,20): demasiado lejos del 75 %.",
+      "checks": {
+        "bajas": "Estrella Roja: ninguna relevante conocida. Trabzonspor: ninguna relevante conocida (las previas no traen partes de bajas).",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": true
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}

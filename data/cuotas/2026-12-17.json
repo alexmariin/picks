@@ -1,0 +1,626 @@
+{
+  "fecha": "2026-12-17",
+  "ligas": {
+    "soccer_uefa_europa_conference_league": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Inter Club d'Escaldes",
+          "visitante": "AGF Aarhus",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.637,
+            "X": 0.2,
+            "1": 0.163
+          },
+          "mejor": {
+            "2": 1.52,
+            "X": 4.9,
+            "1": 6.6,
+            "mas_2.5": 1.62,
+            "menos_2.5": 2.52
+          },
+          "mediana": {
+            "2": 1.48,
+            "X": 4.65,
+            "1": 5.9,
+            "mas_2.5": 1.56,
+            "menos_2.5": 2.38
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "AS Monaco",
+          "visitante": "Lincoln Red Imps FC",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {},
+          "mejor": {
+            "X": 27.0,
+            "2": 85.0,
+            "1": 1.06,
+            "mas_2.5": 1.16,
+            "menos_2.5": 4.99
+          },
+          "mediana": {
+            "X": 18.0,
+            "2": 46.0,
+            "1": 1.03,
+            "mas_2.5": 1.15,
+            "menos_2.5": 4.95
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Ajax",
+          "visitante": "Getafe",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.144,
+            "X": 0.19,
+            "1": 0.666
+          },
+          "mejor": {
+            "2": 7.5,
+            "X": 5.02,
+            "1": 1.5,
+            "mas_2.5": 1.57,
+            "menos_2.5": 2.48
+          },
+          "mediana": {
+            "2": 6.6,
+            "X": 4.93,
+            "1": 1.43,
+            "mas_2.5": 1.51,
+            "menos_2.5": 2.48
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Atalanta BC",
+          "visitante": "Mjällby AIF",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.122,
+            "1": 0.812,
+            "2": 0.066
+          },
+          "mejor": {
+            "X": 8.8,
+            "1": 1.2,
+            "2": 18.0,
+            "mas_2.5": 1.33,
+            "menos_2.5": 3.23
+          },
+          "mediana": {
+            "X": 7.3,
+            "1": 1.17,
+            "2": 14.32,
+            "mas_2.5": 1.33,
+            "menos_2.5": 3.21
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Panathinaikos FC",
+          "visitante": "Brighton and Hove Albion",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.256,
+            "1": 0.226,
+            "2": 0.518
+          },
+          "mejor": {
+            "X": 3.9,
+            "1": 4.5,
+            "2": 1.9,
+            "mas_2.5": 1.86,
+            "menos_2.5": 2.05
+          },
+          "mediana": {
+            "X": 3.74,
+            "1": 4.25,
+            "2": 1.85,
+            "mas_2.5": 1.78,
+            "menos_2.5": 2.0
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Universitatea Craiova",
+          "visitante": "FC Copenhagen",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.28,
+            "2": 0.317,
+            "1": 0.403,
+            "mas_2.5": 0.494,
+            "menos_2.5": 0.506
+          },
+          "mejor": {
+            "X": 3.5,
+            "2": 3.1,
+            "1": 2.5,
+            "mas_2.5": 1.99,
+            "menos_2.5": 1.97
+          },
+          "mediana": {
+            "X": 3.35,
+            "2": 2.94,
+            "1": 2.38,
+            "mas_2.5": 1.93,
+            "menos_2.5": 1.84
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FK Jablonec",
+          "visitante": "FC Iberia 1999",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.205,
+            "1": 0.657,
+            "2": 0.138
+          },
+          "mejor": {
+            "X": 5.0,
+            "1": 1.46,
+            "2": 7.8,
+            "mas_2.5": 1.69,
+            "menos_2.5": 2.24
+          },
+          "mediana": {
+            "X": 4.65,
+            "1": 1.43,
+            "2": 7.0,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.18
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FC Twente Enschede",
+          "visitante": "FC Kairat",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.112,
+            "1": 0.827,
+            "2": 0.061
+          },
+          "mejor": {
+            "X": 9.6,
+            "1": 1.18,
+            "2": 18.0,
+            "mas_2.5": 1.3,
+            "menos_2.5": 3.4
+          },
+          "mediana": {
+            "X": 7.9,
+            "1": 1.15,
+            "2": 15.55,
+            "mas_2.5": 1.29,
+            "menos_2.5": 3.38
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FC Lugano",
+          "visitante": "Sint Truiden",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.255,
+            "1": 0.44,
+            "2": 0.305
+          },
+          "mejor": {
+            "X": 3.95,
+            "1": 2.26,
+            "2": 3.21,
+            "mas_2.5": 1.56,
+            "menos_2.5": 2.48
+          },
+          "mediana": {
+            "X": 3.73,
+            "1": 2.15,
+            "2": 3.1,
+            "mas_2.5": 1.52,
+            "menos_2.5": 2.42
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FC Midtjylland",
+          "visitante": "Hajduk Split",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.616,
+            "X": 0.215,
+            "2": 0.169
+          },
+          "mejor": {
+            "1": 1.6,
+            "X": 4.6,
+            "2": 6.25,
+            "mas_2.5": 1.77,
+            "menos_2.5": 2.3
+          },
+          "mediana": {
+            "1": 1.53,
+            "X": 4.3,
+            "2": 5.6,
+            "mas_2.5": 1.63,
+            "menos_2.5": 2.23
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FC Nordsjaelland",
+          "visitante": "KuPS Kuopio",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.049,
+            "X": 0.092,
+            "1": 0.859
+          },
+          "mejor": {
+            "2": 25.0,
+            "X": 11.1,
+            "1": 1.14,
+            "mas_2.5": 1.29,
+            "menos_2.5": 3.46
+          },
+          "mediana": {
+            "2": 19.35,
+            "X": 9.6,
+            "1": 1.11,
+            "mas_2.5": 1.29,
+            "menos_2.5": 3.46
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "PFC CSKA Sofia",
+          "visitante": "FC Thun",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.229,
+            "1": 0.573,
+            "2": 0.197
+          },
+          "mejor": {
+            "X": 4.4,
+            "1": 1.71,
+            "2": 5.1,
+            "mas_2.5": 1.57,
+            "menos_2.5": 2.45
+          },
+          "mediana": {
+            "X": 4.1,
+            "1": 1.67,
+            "2": 4.75,
+            "mas_2.5": 1.54,
+            "menos_2.5": 2.38
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FK Borac Banja Luka",
+          "visitante": "Riga FC",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.26,
+            "X": 0.247,
+            "1": 0.494
+          },
+          "mejor": {
+            "2": 4.1,
+            "X": 4.0,
+            "1": 2.0,
+            "mas_2.5": 1.63,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "2": 3.69,
+            "X": 3.78,
+            "1": 1.9,
+            "mas_2.5": 1.54,
+            "menos_2.5": 2.38
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "FK Kauno Žalgiris",
+          "visitante": "SC Freiburg",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.154,
+            "2": 0.774,
+            "1": 0.072
+          },
+          "mejor": {
+            "X": 6.93,
+            "2": 1.25,
+            "1": 18.5,
+            "mas_2.5": 1.78,
+            "menos_2.5": 2.24
+          },
+          "mediana": {
+            "X": 6.25,
+            "2": 1.21,
+            "1": 14.0,
+            "mas_2.5": 1.7,
+            "menos_2.5": 2.2
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Gent",
+          "visitante": "SK Brann",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.544,
+            "X": 0.236,
+            "2": 0.22
+          },
+          "mejor": {
+            "1": 1.82,
+            "X": 4.35,
+            "2": 4.8,
+            "mas_2.5": 1.56,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "1": 1.72,
+            "X": 4.05,
+            "2": 4.3,
+            "mas_2.5": 1.54,
+            "menos_2.5": 2.38
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Pafos FC",
+          "visitante": "Hearts",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.358,
+            "X": 0.247,
+            "1": 0.395
+          },
+          "mejor": {
+            "2": 2.95,
+            "X": 4.0,
+            "1": 2.5,
+            "mas_2.5": 1.62,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "2": 2.68,
+            "X": 3.75,
+            "1": 2.4,
+            "mas_2.5": 1.54,
+            "menos_2.5": 2.38
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "SC Braga",
+          "visitante": "KF Egnatia",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.075,
+            "X": 0.147,
+            "1": 0.778
+          },
+          "mejor": {
+            "2": 15.5,
+            "X": 7.2,
+            "1": 1.24,
+            "mas_2.5": 1.46,
+            "menos_2.5": 2.63
+          },
+          "mediana": {
+            "2": 13.75,
+            "X": 6.45,
+            "1": 1.2,
+            "mas_2.5": 1.46,
+            "menos_2.5": 2.62
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Red Star Belgrade",
+          "visitante": "Trabzonspor",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.307,
+            "X": 0.259,
+            "1": 0.434
+          },
+          "mejor": {
+            "2": 3.25,
+            "X": 3.85,
+            "1": 2.29,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.32
+          },
+          "mediana": {
+            "2": 3.09,
+            "X": 3.55,
+            "1": 2.2,
+            "mas_2.5": 1.61,
+            "menos_2.5": 2.25
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_spain_copa_del_rey": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Andorra CF",
+          "visitante": "Tenerife",
+          "hora": "19:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.287,
+            "2": 0.243,
+            "1": 0.47
+          },
+          "mejor": {
+            "X": 3.6,
+            "2": 4.2,
+            "1": 2.08,
+            "mas_2.5": 2.09,
+            "menos_2.5": 1.75
+          },
+          "mediana": {
+            "X": 3.31,
+            "2": 3.67,
+            "1": 1.96,
+            "mas_2.5": 2.0,
+            "menos_2.5": 1.71
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Cádiz CF",
+          "visitante": "Sporting Gijón",
+          "hora": "19:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.297,
+            "2": 0.359,
+            "1": 0.344
+          },
+          "mejor": {
+            "X": 3.45,
+            "2": 2.74,
+            "1": 2.78,
+            "mas_2.5": 1.98,
+            "menos_2.5": 1.85
+          },
+          "mediana": {
+            "X": 3.21,
+            "2": 2.5,
+            "1": 2.65,
+            "mas_2.5": 1.82,
+            "menos_2.5": 1.84
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Granada CF",
+          "visitante": "Athletic Bilbao",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.249,
+            "1": 0.196,
+            "2": 0.555,
+            "mas_2.5": 0.523,
+            "menos_2.5": 0.477
+          },
+          "mejor": {
+            "X": 4.0,
+            "1": 5.3,
+            "2": 1.75,
+            "mas_2.5": 1.84,
+            "menos_2.5": 2.02
+          },
+          "mediana": {
+            "X": 3.75,
+            "1": 4.6,
+            "2": 1.67,
+            "mas_2.5": 1.7,
+            "menos_2.5": 2.0
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Real Ávila",
+          "visitante": "Real Madrid",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.037,
+            "2": 0.939,
+            "1": 0.024
+          },
+          "mejor": {
+            "X": 30.0,
+            "2": 1.05,
+            "1": 55.0
+          },
+          "mediana": {
+            "X": 17.5,
+            "2": 1.03,
+            "1": 37.0
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_france_coupe_de_france": {
+      "pedido": "09:03",
+      "partidos": []
+    }
+  },
+  "extra": [
+    {
+      "local": "Atalanta BC",
+      "visitante": "Mjällby AIF",
+      "mercados": {}
+    },
+    {
+      "local": "FC Twente Enschede",
+      "visitante": "FC Kairat",
+      "mercados": {}
+    },
+    {
+      "local": "Panathinaikos FC",
+      "visitante": "Brighton and Hove Albion",
+      "mercados": {}
+    }
+  ]
+}
