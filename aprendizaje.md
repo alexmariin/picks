@@ -48,6 +48,7 @@ Cada pick y cada especial lleva el bloque `checks` (ver sonadoras.md y el prompt
 - **Fuentes**: desde la nube, WebFetch no abre webs de estadísticas (FotMob, FootyStats, LaLiga, Kicker, Squawka…); todo sale de resúmenes del buscador. Las medias de árbitros y equipos de pocos partidos son menos fiables: ponlo en el riesgo. Si una lección nueva se repite (segundo fallo por la misma causa), conviértela en regla dura aquí y, si se puede comprobar con los checks, añádela a revisar.py.
 
 ## Lecciones (las escribe el analista, la más nueva arriba)
+- 2026-12-17 · bor-rig (Borac o empate, 0-6; no era sencilla): el Riga marcó en el 5' y en la segunda parte hizo 5 más; el Borac, ya casi fuera, se hundió (su peor derrota europea). El «favorito» había ganado 1 de 5 y venía de perder: no era favorito por fútbol, solo por jugar en casa. El checks decía «ninguna relevante conocida» sin parte de bajas: eso no es comprobar, es no saber. Conference League va 4 de 8 (50 % frente al 75 % de la cuota), casi todo con cuota ESTIMADA. Haré: en Conference y ligas pequeñas sin parte de bajas, escribir en checks.bajas «sin datos» (no «ninguna») y no dar «gana o empate» a un local que gana menos de 2 de sus 5 últimos; si se repite, regla dura.
 - 2026-12-15 · mci-bra y bol-pal (más córners del partido en copa con rotación; las DOS sencillas del día, 0 de 2) → REGLAS DURAS 22 y 23: el City marcó en el 3', el Bradford se quedó con 10 en el 7' y, a partir del 2-0, el City bajó el ritmo: 8 córners (7-1). El Bolonia rotó, Orsolini acabó en el hospital y el Palermo tuvo más balón y más ocasiones (xG 3,00 contra 1,57), pero el partido se jugó por dentro: 4 córners (1-3) con 30 remates. Los checks decían bien `copa_con_rotacion: true`, pero la regla 6 solo frenaba los goles. Con el once cambiado y un rival de otra categoría, la media de córners de la liga no vale. Además, las dos sencillas iban por debajo de lo que daba la cuota (68 % frente a 74 % y 72 % frente a 78 %): con mi propia cuenta eran peores que la casa. Haré: en copa con rotación, solo gana o gana o empate o nada; en un partido muy desigual (favorito a 1,20 o menos), «más córners» del partido solo con la línea 2 o más por debajo de la del mercado; y una sencilla solo si prob ≥ 1/cuota.
 - 2026-12-13 · ars-bou (Bournemouth menos de 4,5 córners, salieron 6: 4-1) → REGLA DURA 18: el Arsenal marcó en el 9' y el Bournemouth salió a por el partido; fue mejor la primera media hora (18 remates contra 13). Con el Arsenal en bache (6 sin ganar, estaba en el riesgo) y Kluivert y Tavernier de vuelta (en los checks), el pequeño no se iba a encerrar. Es la misma causa que rcl-bod-es (09/12). Haré: nada de «menos córners» de un equipo; si el favorito viene en bache, tampoco espero que domine.
 - 2026-12-13 · atm-val (menos de 3,5, 2-2): los 4 goles en la primera parte, uno en propia y otro de falta tocada en la barrera (en parte mala suerte). Pero el Atlético venía de dos jornadas sin ganar y el Valencia le hizo daño a la contra (Sadiq, Danjuma). Con eve-ful (06/12, 2-2), «menos de 3,5» falla cuando el favorito llega en mala racha y tiene que ir a por el partido. Pista: con favorito en casa que lleva 2 o más sin ganar, no «menos de 3,5»; mejor su victoria o «gana o empate».
@@ -79,9 +80,9 @@ Cada pick y cada especial lleva el bloque `checks` (ver sonadoras.md y el prompt
 
 ## Números
 <!-- STATS -->
-_Actualizado con 218 picks cerrados (de 2026-11-12 a 2026-12-16)._
+_Actualizado con 220 picks cerrados (de 2026-11-12 a 2026-12-17)._
 
-**Total:** 157 de 218 (72% real frente a 70% que dije y 75% que daba la cuota).
+**Total:** 158 de 220 (72% real frente a 70% que dije y 75% que daba la cuota).
 
 **Cómo leer «% que daba la cuota»:** es 1/cuota, lo que la casa cree (con su margen dentro). Un grupo solo es bueno de verdad si su «% real» queda POR ENCIMA de esa columna con 20 picks o más; si queda por debajo, la casa sabe más que nosotros en ese grupo y pierde dinero aunque acierte mucho.
 
@@ -100,13 +101,13 @@ _Actualizado con 218 picks cerrados (de 2026-11-12 a 2026-12-16)._
 | semana del 23/11 | 38 | 22 | 58% | 66% | 71% | -7.04 u (-19%) |
 | semana del 30/11 | 55 | 41 | 75% | 72% | 80% | -3.45 u (-6%) |
 | semana del 07/12 | 49 | 37 | 76% | 74% | 80% | -2.39 u (-5%) |
-| semana del 14/12 | 3 | 1 | 33% | 70% | 76% | -1.72 u (-57%) |
+| semana del 14/12 | 5 | 2 | 40% | 70% | 76% | -2.36 u (-47%) |
 
 ### Por mercado
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
 |---|---|---|---|---|---|---|
 | Goles totales | 76 | 53 | 70% | 70% | 75% | -4.30 u (-6%) |
-| Doble oportunidad | 38 | 32 | 84% | 73% | 79% | +2.88 u (+8%) |
+| Doble oportunidad | 40 | 33 | 82% | 73% | 79% | +2.24 u (+6%) |
 | 1X2 | 35 | 28 | 80% | 69% | 76% | +2.34 u (+7%) |
 | Goles por equipo | 19 | 13 | 68% | 69% | 75% | -1.82 u (-10%) |
 | Córners | 14 | 10 | 71% | 66% | 72% | -0.12 u (-1%) |
@@ -116,14 +117,14 @@ _Actualizado con 218 picks cerrados (de 2026-11-12 a 2026-12-16)._
 | Remates a puerta (equipo) | 5 | 5 | 100% | 76% | 84% | +0.98 u (+20%) |
 | Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
 | Córners por equipo | 3 | 2 | 67% | 70% | 75% | -0.40 u (-13%) |
-| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
 | Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
+| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
 |---|---|---|---|---|---|---|
-| < 1,30 | 82 | 62 | 76% | 75% | 84% | -8.41 u (-10%) |
-| 1,30 – 1,49 | 95 | 67 | 71% | 68% | 73% | -2.47 u (-3%) |
+| < 1,30 | 83 | 62 | 75% | 75% | 84% | -9.41 u (-11%) |
+| 1,30 – 1,49 | 96 | 68 | 71% | 68% | 73% | -2.11 u (-2%) |
 | 1,50 – 1,79 | 38 | 25 | 66% | 62% | 64% | +1.02 u (+3%) |
 | ≥ 1,80 | 3 | 3 | 100% | 56% | 55% | +2.45 u (+82%) |
 
@@ -131,8 +132,8 @@ _Actualizado con 218 picks cerrados (de 2026-11-12 a 2026-12-16)._
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
 |---|---|---|---|---|---|---|
 | < 60 % | 8 | 6 | 75% | 57% | 59% | +2.28 u (+29%) |
-| 60 – 69 % | 91 | 66 | 73% | 65% | 69% | +4.23 u (+5%) |
-| 70 – 79 % | 101 | 70 | 69% | 73% | 79% | -13.03 u (-13%) |
+| 60 – 69 % | 92 | 67 | 73% | 65% | 69% | +4.59 u (+5%) |
+| 70 – 79 % | 102 | 70 | 69% | 73% | 79% | -14.03 u (-14%) |
 | ≥ 80 % | 18 | 15 | 83% | 81% | 88% | -0.89 u (-5%) |
 
 ### Por competición
@@ -143,18 +144,18 @@ _Actualizado con 218 picks cerrados (de 2026-11-12 a 2026-12-16)._
 | LaLiga | 24 | 16 | 67% | 70% | 76% | -3.03 u (-13%) |
 | Serie A | 22 | 20 | 91% | 69% | 77% | +4.15 u (+19%) |
 | Bundesliga | 19 | 12 | 63% | 70% | 76% | -3.44 u (-18%) |
-| Nations League C | 16 | 12 | 75% | 69% | 69% | +1.72 u (+11%) |
 | Nations League A | 16 | 14 | 88% | 68% | 70% | +4.26 u (+27%) |
+| Nations League C | 16 | 12 | 75% | 69% | 69% | +1.72 u (+11%) |
 | Europa League | 15 | 11 | 73% | 74% | 80% | -1.15 u (-8%) |
 | Nations League B | 13 | 10 | 77% | 67% | 69% | +1.70 u (+13%) |
 | Ligue 1 | 11 | 6 | 55% | 72% | 79% | -3.46 u (-31%) |
+| Conference League | 8 | 4 | 50% | 70% | 75% | -2.39 u (-30%) |
 | Copa del Rey | 6 | 5 | 83% | 64% | 69% | +1.12 u (+19%) |
-| Conference League | 6 | 3 | 50% | 70% | 75% | -1.75 u (-29%) |
 | Nations League D | 4 | 3 | 75% | 67% | 67% | +0.45 u (+11%) |
 | Coppa Italia | 3 | 1 | 33% | 70% | 76% | -1.75 u (-58%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | 77% | +0.61 u (+31%) |
-| Copa de la Liga | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
 | Süper Lig | 1 | 1 | 100% | 77% | 87% | +0.15 u (+15%) |
+| Copa de la Liga | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
 | Primeira Liga | 1 | 1 | 100% | 80% | 92% | +0.09 u (+9%) |
 
 ### Combinadas (1 u a cada una)

@@ -24,7 +24,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": true
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "0-6"
     },
     {
       "id": "crv-tra",
@@ -46,7 +48,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": true
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-1"
     }
   ],
   "combinadas": [],
