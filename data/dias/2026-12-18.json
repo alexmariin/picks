@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-12-18",
+  "titulo": "Viernes 18 de diciembre · Serie A y Bundesliga",
+  "generado": "2026-12-18 09:06",
+  "nota": "Día corto: un solo pick y sin sencillas. Inter: más de 4,5 remates a puerta, con cuota ESTIMADA (1 / (prob x 1,10)): The Odds API no trae bet365 ni este mercado y el archivo de Winamax no tiene remates por equipo. Mira la línea real en bet365; si allí es 5,5, no la juegues. Sin sencillas: no hay ningún «gana» al 75 % y con cuota estimada no se cumple la regla 23. Sin combinadas (hacen falta 3 picks) ni soñadora (hacen falta 2 partidos claros). Fuera: Bayern-Werder (al Bayern le faltan Kane, Musiala, Neuer, Laimer y Saibari: reglas 7 y 16, y sin Kane ni Musiala tampoco sus córners); Frosinone-Lazio (a la Lazio le faltan Zaccagni, Pedraza y Šutalo: regla 16, y el gana o empate paga 1,35 con un 70 % justo); Lecce-Inter «Inter gana» (1,30: el mercado le da un 74 % y sin Çalhanoğlu ni Zieliński no llego al 75 %); Kasımpaşa-Fenerbahçe, Amedspor-Göztepe, Telstar-Willem II y Amberes-Lovaina (sin parte de bajas fiable: la lección del 17/12 dice que «sin datos» no es «ninguna»); Niza-Toulouse (Copa de Francia, rotaciones y sin datos de córners).",
+  "picks": [
+    {
+      "id": "lec-int",
+      "hora": "20:45",
+      "competicion": "Serie A · Jornada 16",
+      "local": "Lecce",
+      "visitante": "Inter",
+      "seleccion": "Inter: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Inter es el equipo que más chuta de la Serie A: 295 remates y 98 a puerta en 14 jornadas (7,0 a puerta por partido, primero de la liga, según inter.it). Es segundo con 34 puntos (10 victorias, 4 empates y 1 derrota). El Lecce perdió 2 de sus 3 últimos partidos en casa y solo marcó 1 gol en esas dos derrotas: tendrá que defender. La temporada pasada, contra este Lecce, el Inter hizo 7-9 remates a puerta en Milán. La línea va 2,5 por debajo de su media (lección del 03/12: con favorito que puede marcar pronto, la línea 0,5-1 o más por debajo).",
+      "riesgo": "Le faltan Çalhanoğlu (su creador) y Zieliński, y Carlos Augusto; con menos fútbol en el medio puede chutar menos. Si marca pronto, puede bajar el ritmo. Fuera de casa la media baja algo. Cuota ESTIMADA: mira la real en bet365 y la línea (si es 5,5, no). Pongo un 68 %.",
+      "alternativa": "Más de 8,5 córners en el partido (unos 60 %, cuota 1,45 en Winamax): los partidos del Lecce rondan los 8,6 córners, justo en la línea.",
+      "checks": {
+        "bajas": "Inter: Çalhanoğlu, Carlos Augusto, Zieliński y Diouf (los dos últimos, en duda según Tuttocampo); vuelven Bisseck y Bastoni. Lecce: Pierotti, Berisha, Ilić y Gandelman; Gaspar, en duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}

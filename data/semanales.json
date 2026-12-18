@@ -1,3 +1,84 @@
 {
-  "semanales": []
+  "semanales": [
+    {
+      "id": "2026-12-18-finde",
+      "tipo": "finde",
+      "publicado": "2026-12-18",
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20",
+      "titulo": "Pick del finde",
+      "nota": "Tres favoritos claros contra rivales en caída: Galatasaray, Real Madrid en Riazor y Arsenal. Cuotas: Arsenal, la de bet365 (1/3, según la previa de Squawka); Galatasaray y Real Madrid, la mediana del mercado (The Odds API no trae bet365): mira la real en bet365. Descartados: Barcelona (1,11, por debajo de 1,15), City-Hull (el City lleva 4 empates en 5 y el Hull es 6.º), Sevilla (seis bajas: regla 16), Brighton (marca poco: dos 0-0 seguidos), Leverkusen (el Frankfurt lleva 8 sin perder) y Konyaspor (bajas y viene de perder 3-1).",
+      "patas": [
+        {
+          "id": "gal-ala",
+          "fecha": "2026-12-19",
+          "hora": "17:00",
+          "competicion": "Süper Lig · Jornada 16",
+          "local": "Galatasaray",
+          "visitante": "Alanyaspor",
+          "seleccion": "Galatasaray gana",
+          "mercado": "1X2",
+          "cuota": 1.17,
+          "prob": 0.78,
+          "motivo": "El Galatasaray es líder con 38 puntos en 15 jornadas (12 victorias, 2 empates y 1 derrota) y lleva 9 jornadas sin perder. El Alanyaspor es 15.º con 13 puntos y en sus últimos seis partidos lleva cinco derrotas y un empate. Pinnacle le da un 80 % al Galatasaray.",
+          "riesgo": "Faltan Leão (isquiotibial) y, casi seguro, Osimhen (su máximo goleador, 9 goles); jugaría Deniz Gül. El Galatasaray ha encajado en sus últimos 5 partidos de liga en casa. Si el Alanyaspor se encierra y marca primero, se complica (regla 12): lo dejo en 78 %. Cuota: la mediana del mercado.",
+          "alternativa": "Más de 9,5 córners en el partido: sin medias de córners fiables de esta temporada.",
+          "checks": {
+            "bajas": "Galatasaray: Leão (lesionado) y Osimhen (vuelve de una lesión de rodilla, probablemente no llegue). Alanyaspor: sin datos de bajas en las previas.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "pick_contra_favorito": false,
+            "copa_con_rotacion": false,
+            "cuota_gana_o_empate": 1.03
+          }
+        },
+        {
+          "id": "dep-rma",
+          "fecha": "2026-12-20",
+          "hora": "21:00",
+          "competicion": "LaLiga · Jornada 17",
+          "local": "Deportivo",
+          "visitante": "Real Madrid",
+          "seleccion": "Real Madrid gana",
+          "mercado": "1X2",
+          "cuota": 1.23,
+          "prob": 0.76,
+          "motivo": "El Real Madrid es 2.º con 40 puntos y la defensa menos goleada (14). Viene de ganar 5-0 al Osasuna y 1-3 en Ávila en la Copa. Mbappé jugó y marcó el día 13. El Deportivo, recién ascendido, es 11.º con 19 puntos. Pinnacle le da un 78 % al Madrid. Es favorito visitante (lección: van 86 % frente a 76 % de la cuota).",
+          "riesgo": "Le faltan Huijsen, Asencio y Rodrygo. El Depor empata mucho (7 empates) y Riazor aprieta. Jugó el jueves la Copa. Lo dejo en 76 %. Cuota: la mediana del mercado.",
+          "alternativa": "Real Madrid o empate (unos 90 %, cuota 1,05): no llega a 1,15.",
+          "checks": {
+            "bajas": "Real Madrid: Huijsen (rodilla), Asencio (operado, hasta febrero) y Rodrygo; sin sancionados. Deportivo: sin datos de bajas en las previas.",
+            "faltan_9_o_creador": "ninguno",
+            "favorito_bajas_3_o_mas": false,
+            "pick_contra_favorito": false,
+            "copa_con_rotacion": false,
+            "cuota_gana_o_empate": 1.05
+          }
+        },
+        {
+          "id": "ars-mun",
+          "fecha": "2026-12-20",
+          "hora": "17:30",
+          "competicion": "Premier League · Jornada 17",
+          "local": "Arsenal",
+          "visitante": "Manchester United",
+          "seleccion": "Arsenal gana",
+          "mercado": "1X2",
+          "cuota": 1.33,
+          "prob": 0.75,
+          "motivo": "El Arsenal es líder con 34 puntos en 15 jornadas, con la mejor defensa en casa y 7 porterías a cero. El United es 19.º con 11 puntos y perdió 4 de sus últimos 5 (0-4 en Brentford y 0-4 en Anfield). Al United le faltan Šeško, Baleba y Yoro, y Lisandro Martínez es duda.",
+          "riesgo": "Falta Saka (vuelve el 27) y Zubimendi vuelve de lesión. Es un clásico con pocos goles; Pinnacle le da un 70 %. Lo dejo justo en el 75 %, por el hundimiento del United. Cuota de bet365 (1/3) según Squawka.",
+          "alternativa": "Arsenal o empate (unos 88 %, cuota 1,08): no llega a 1,15.",
+          "checks": {
+            "bajas": "Arsenal: Saka (cuádriceps); Zubimendi, probable. Manchester United: Šeško, Baleba y Yoro; Lisandro Martínez, duda; vuelven Cunha y quizá De Ligt.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "pick_contra_favorito": false,
+            "copa_con_rotacion": false,
+            "cuota_gana_o_empate": 1.08
+          }
+        }
+      ]
+    }
+  ]
 }

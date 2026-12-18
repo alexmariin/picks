@@ -1,0 +1,170 @@
+{
+  "fecha": "2026-12-18",
+  "ligas": {
+    "soccer_italy_serie_a": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Frosinone",
+          "visitante": "Lazio",
+          "hora": "18:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.3,
+            "X": 0.241,
+            "2": 0.459
+          },
+          "mejor": {
+            "1": 3.35,
+            "X": 4.2,
+            "2": 2.16,
+            "menos_2.5": 3.31,
+            "mas_2.5": 1.34
+          },
+          "mediana": {
+            "1": 3.15,
+            "X": 3.95,
+            "2": 2.08,
+            "menos_2.5": 3.28,
+            "mas_2.5": 1.33
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-18"
+        },
+        {
+          "local": "Lecce",
+          "visitante": "Inter Milan",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.101,
+            "2": 0.739,
+            "X": 0.16
+          },
+          "mejor": {
+            "1": 10.5,
+            "2": 1.33,
+            "X": 6.6,
+            "menos_2.5": 2.76,
+            "mas_2.5": 1.46
+          },
+          "mediana": {
+            "1": 9.25,
+            "2": 1.3,
+            "X": 5.95,
+            "menos_2.5": 2.74,
+            "mas_2.5": 1.46
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-18"
+        }
+      ]
+    },
+    "soccer_germany_bundesliga": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Bayern Munich",
+          "visitante": "Werder Bremen",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.124,
+            "1": 0.719,
+            "X": 0.156
+          },
+          "mejor": {
+            "2": 8.8,
+            "1": 1.37,
+            "X": 6.6,
+            "menos_2.5": 3.85,
+            "mas_2.5": 1.27
+          },
+          "mediana": {
+            "2": 7.5,
+            "1": 1.33,
+            "X": 5.95,
+            "menos_2.5": 3.83,
+            "mas_2.5": 1.27
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-18"
+        }
+      ]
+    },
+    "soccer_spain_la_liga": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_epl": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_turkey_super_league": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Amed SK",
+          "visitante": "Goztepe",
+          "hora": "18:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.32,
+            "1": 0.408,
+            "X": 0.272,
+            "menos_2.5": 0.482,
+            "mas_2.5": 0.518
+          },
+          "mejor": {
+            "2": 3.15,
+            "1": 2.44,
+            "X": 3.65,
+            "menos_2.5": 2.06,
+            "mas_2.5": 1.91
+          },
+          "mediana": {
+            "2": 2.95,
+            "1": 2.3,
+            "X": 3.41,
+            "menos_2.5": 1.96,
+            "mas_2.5": 1.8
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-18"
+        },
+        {
+          "local": "Kasimpasa SK",
+          "visitante": "Fenerbahce",
+          "hora": "18:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.134,
+            "2": 0.677,
+            "X": 0.189
+          },
+          "mejor": {
+            "1": 7.4,
+            "2": 1.49,
+            "X": 5.3,
+            "menos_2.5": 2.52,
+            "mas_2.5": 1.51
+          },
+          "mediana": {
+            "1": 6.43,
+            "2": 1.42,
+            "X": 4.75,
+            "menos_2.5": 2.32,
+            "mas_2.5": 1.49
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-18"
+        }
+      ]
+    }
+  }
+}
