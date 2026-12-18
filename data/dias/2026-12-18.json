@@ -24,7 +24,10 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "1-5",
+      "dato": "Inter: 7 remates a puerta"
     }
   ],
   "combinadas": [],
