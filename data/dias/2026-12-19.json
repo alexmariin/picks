@@ -1,0 +1,151 @@
+{
+  "fecha": "2026-12-19",
+  "titulo": "Sábado 19 de diciembre · LaLiga, Premier, Serie A y Bundesliga",
+  "generado": "2026-12-19 09:07",
+  "nota": "Seis picks y sin sencillas. The Odds API no trae bet365 hoy y no hay archivo de Winamax, así que todas las cuotas son ESTIMADAS: las de gana o empate salen de la probabilidad justa de Pinnacle (1 / (prob x 1,06)) y las de córners y remates, de mi prob (1 / (prob x 1,10)). Mira la real en bet365 antes de apuntarla. Con cuota estimada ninguna sencilla cumple la regla 23 (la prob tiene que llegar a lo que da la cuota), y no voy a inflar la prob para que pase: hoy no se apuesta en sencillas. Sin soñadora (no hay líneas de Winamax). Las combinadas son de capricho y con cuotas estimadas. Fuera por la lista cerrada o el suelo de 1,25: Sevilla-Racing (Sevilla o empate a 1,10; el Sevilla jugó la Copa el martes con penaltis y tiene 4-5 bajas); Valencia-Espanyol (sin Hugo Duro y casi 50-50; menos de 2,5 sin datos de goles fiables); Bournemouth-Coventry (el gana o empate paga 1,08 y su victoria se queda en un 68 %; los córners, por debajo de 10,5 en 6 de sus últimos 7 en casa); Leeds-Fulham (sin parte fiable de Calvert-Lewin); Liverpool-Tottenham (al Liverpool le faltan Gravenberch, Bradley y Ekitike, y Van Dijk es duda: regla 16); Sassuolo-Parma (duelo por no bajar: los dos tienen que ganar, regla 11; el gana o empate paga 1,19); Leverkusen-Frankfurt, Elversberg-HSV y Augsburg-Paderborn (gana o empate por debajo de 1,25 y sin datos de córners ni remates de esta temporada); Mainz-Köln (el Mainz perdió 5 de sus 6 últimos en casa: lección del 17/12); Leipzig-Dortmund (sin datos fiables de córners; más de 2,5 no está en la lista). Otros deportes: no hay tenis ATP/WTA y en la ACB no encontré cuotas fiables de los dos lados (hacen falta para medir el margen), así que hoy no hay picks.",
+  "picks": [
+    {
+      "id": "bre-new",
+      "hora": "13:30",
+      "competicion": "Premier League · Jornada 17",
+      "local": "Brentford",
+      "visitante": "Newcastle",
+      "seleccion": "Brentford o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.29,
+      "prob": 0.7,
+      "motivo": "El Brentford es 4.º con 25 puntos y llega con W D D W W, con un 1-1 ante el City y un 2-0 en Craven Cottage. El Newcastle es 9.º, no tiene a Dedic (sancionado) y fuera de casa solo ganó en Brighton e Ipswich. Pinnacle le da un 73 % de no perder.",
+      "riesgo": "Al Brentford le faltan Collins (capitán y central), Hickey, Rico Henry y Schuster: la defensa está tocada. El Newcastle saca muchos córners (más de 3,5 en 16 de sus últimos 17). Pongo un 70 %, por debajo del mercado. Cuota ESTIMADA (1 / (0,732 x 1,06)).",
+      "alternativa": "Newcastle: más de 3,5 córners (unos 72 %, cuota estimada 1,26).",
+      "checks": {
+        "bajas": "Brentford: Collins, Hickey, Rico Henry y Schuster; Callum Wilson aún no vuelve. Newcastle: Dedic (sancionado); vuelve Joelinton.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "mci-hul",
+      "hora": "16:00",
+      "competicion": "Premier League · Jornada 17",
+      "local": "Manchester City",
+      "visitante": "Hull City",
+      "seleccion": "Manchester City: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "El City hace 5,3 remates a puerta por partido y el Hull concede 5,5, con solo un 32 % de posesión media. Al Hull le falta McBurnie (7 goles, su 9), así que tendrá aún menos balón. Al City solo le falta Kovačić; Haaland ha rematado entre palos en los 15 partidos de liga. Remates a puerta del equipo va 6 de 6 (pista).",
+      "riesgo": "El Hull es 6.º, ganó 2-0 al Tottenham el lunes y lleva 6 porterías a cero: sabe encerrarse. El City empató 4 de sus últimos 5 de liga. Si marca pronto y baja el ritmo, la línea va justa (lección del 03/12): por eso 4,5 y no 5,5. Cuota ESTIMADA (1 / (0,72 x 1,10)).",
+      "alternativa": "Más de 8,5 córners en el partido (unos 62 %): el Hull se encierra y el City saca 5,6-6,3.",
+      "checks": {
+        "bajas": "Manchester City: Kovačić. Hull City: McBurnie (máximo goleador).",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "mil-com",
+      "hora": "18:00",
+      "competicion": "Serie A · Jornada 16",
+      "local": "AC Milan",
+      "visitante": "Como",
+      "seleccion": "Como: más de 4,5 córners",
+      "mercado": "Córners por equipo",
+      "cuota": 1.4,
+      "prob": 0.65,
+      "motivo": "El Como saca 6,6 córners por partido (de los más altos de la Serie A) y el Milan solo 3,67: el Milan juega partidos cerrados y de poca pelota (sus tres últimos de liga: 1-1, 1-0 y 1-0). El Como es 5.º, a 2 puntos, y si gana le adelanta: saldrá a tener la pelota.",
+      "riesgo": "Al Como le faltan Kean (su 9), Jesús Rodríguez (extremo) y Luis Milla, y Addai es duda: menos desborde por banda. No tengo los córners que concede el Milan en casa. Por eso solo un 65 %. Cuota ESTIMADA (1 / (0,65 x 1,10)).",
+      "alternativa": "Menos de 2,5 goles en el partido (unos 55 %, cuota 2,05): no llega al 60 %.",
+      "checks": {
+        "bajas": "Milan: Rabiot, Gabbia, Saelemaekers, Chukwueze, Estupiñán y Terracciano. Como: Kean, Jesús Rodríguez y Luis Milla; Addai, duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": true,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "osa-vil",
+      "hora": "18:30",
+      "competicion": "LaLiga · Jornada 17",
+      "local": "Osasuna",
+      "visitante": "Villarreal",
+      "seleccion": "Villarreal o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.33,
+      "prob": 0.68,
+      "motivo": "El Osasuna llega tocado: 5-0 en el Bernabéu y eliminado de la Copa el martes por el Rayo Majadahonda (2-1). Le faltan Bretones, Aitor Fernández, Bonel y Moi Gómez. El Villarreal ganó 3-1 a la Real Sociedad y Mikautadze (9 goles) juega. Pinnacle le da un 71 % de no perder.",
+      "riesgo": "El Villarreal también cayó en la Copa (en Antequera, por penaltis) y no tiene a Renato Veiga. En El Sadar el Osasuna se hace fuerte y Budimir juega. Favorito visitante: me quedo en el 68 % (lección del 14/11). Cuota ESTIMADA (1 / (0,707 x 1,06)).",
+      "alternativa": "Villarreal gana (unos 44 %): lejos del 75 % que pide la lista.",
+      "checks": {
+        "bajas": "Osasuna: Abel Bretones, Aitor Fernández, Asier Bonel y Moi Gómez. Villarreal: Renato Veiga; duda en la portería (Gulácsi o Luiz Júnior).",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "rom-juv",
+      "hora": "20:45",
+      "competicion": "Serie A · Jornada 16",
+      "local": "Roma",
+      "visitante": "Juventus",
+      "seleccion": "Juventus: más de 4,5 córners",
+      "mercado": "Córners por equipo",
+      "cuota": 1.3,
+      "prob": 0.7,
+      "motivo": "La Juventus es la que más córners saca de la Serie A: 7,7 por partido y 8,3 fuera de casa. Es la que va por detrás en la tabla (7.ª, a 9 puntos de la Roma) y lo normal es que tenga que perseguir: es el escenario que mejor va en córners (lección del 05/12). Elijo los de la Juve y no el total porque a la Roma le faltan Wesley, Pellegrini y tres más (lección del 22/11).",
+      "riesgo": "A la Juve le faltan Locatelli y Thuram en el centro, y Yildiz es duda por gripe. Si la Juve marca pronto, puede bajar el ritmo. Los datos de córners son de statz.ai y no los he cruzado con otra web. Cuota ESTIMADA (1 / (0,70 x 1,10)).",
+      "alternativa": "Más de 8,5 córners en el partido (unos 68 %): la Roma saca 6,9, pero le faltan cinco titulares.",
+      "checks": {
+        "bajas": "Roma: Wesley, Pellegrini, Molina, Mancini y Vásquez; Gasperini, sancionado en el banquillo. Juventus: Locatelli y Thuram; Yildiz, duda; vuelve Kolo Muani.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": true,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "bar-rso",
+      "hora": "21:00",
+      "competicion": "LaLiga · Jornada 17",
+      "local": "Barcelona",
+      "visitante": "Real Sociedad",
+      "seleccion": "Barcelona: más de 5,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.3,
+      "prob": 0.7,
+      "motivo": "El Barça es líder con 48 puntos, lleva 11 victorias seguidas (6-0 en Málaga, 4-1 al Celta, 3-0 en Zaragoza en Copa) y hace unos 8,7 remates a puerta por partido. La Real llega sin Zubeldia (sancionado), Barrenetxea ni Odriozola, y con Soler y Guedes en duda. Su victoria paga 1,14, así que juego sus remates (regla 15 y lección del 05/12).",
+      "riesgo": "No está Lamine Yamal (descanso pensando en el derbi del 2 de enero) ni De Jong, y la media de 8,7 es de principio de temporada. Si va 3-0 al descanso puede bajar el ritmo: por eso 5,5, unos 2-3 por debajo de su media. Cuota ESTIMADA (1 / (0,70 x 1,10)).",
+      "alternativa": "Barcelona: más de 5,5 córners (unos 62 %): saca 6,8, pero si va ganando pronto saca menos.",
+      "checks": {
+        "bajas": "Barcelona: Lamine Yamal, Frenkie de Jong, Bardghji y Abdelkarim; Christensen, duda; vuelve Pedri. Real Sociedad: Zubeldia (sancionado), Barrenetxea, Odriozola y Ochieng; Carlos Soler y Guedes, duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "segura",
+      "nombre": "La segura",
+      "descripcion": "Los remates a puerta del City y del Barça contra rivales que se encierran o llegan con bajas, y el Brentford en casa. Cuota aproximada 2,10 (todas estimadas).",
+      "picks": ["mci-hul", "bar-rso", "bre-new"]
+    },
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Córners de la Juve y del Como, los que más sacan de la Serie A, y el Villarreal en un Sadar tocado. Cuota aproximada 2,42 (todas estimadas).",
+      "picks": ["rom-juv", "osa-vil", "mil-com"]
+    }
+  ],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}
