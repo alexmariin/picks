@@ -30,7 +30,9 @@
             "pick_contra_favorito": false,
             "copa_con_rotacion": false,
             "cuota_gana_o_empate": 1.03
-          }
+          },
+          "resultado": "fallo",
+          "marcador": "1-1"
         },
         {
           "id": "dep-rma",

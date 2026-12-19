@@ -154,6 +154,37 @@ def revisar_pick(p, donde, en_segura=False, en_doble=False, en_crear=False):
             err(donde, "hándicap de goles no va en 'la segura', ni en dobles, ni en crear apuesta")
 
 
+
+# R24 y R25 (desde el 20/12/2026, rutina de medianoche del 19/12):
+# R24: bre-new 19/12 (Brentford o empate, 1-4) con 4 defensas fuera y el checks diciendo favorito_bajas_3_o_mas: false;
+#      antes wer-bmg 27/11 y hsv-s04 11/12. Se cuentan las bajas del equipo AL QUE SE APUESTA, sea o no favorito.
+# R25: rom-juv 19/12 (Juventus más de 4,5 córners, 3: marcó en el 18' y ganó 0-3); antes bar-cel-es 05/12 y tot-ars-es 06/12.
+#      Córners de UN equipo solo si se espera que vaya empatado o por detrás.
+NUEVAS_DESDE = "2026-12-20"
+CORNERS_EQUIPO_GANA_MIN = 1.70
+
+
+def revisar_nuevas(p, donde, fecha):
+    if str(fecha) < NUEVAS_DESDE:
+        return
+    c = p.get("checks") or {}
+    m = p.get("mercado", "")
+    if m in ("1X2", "Doble oportunidad"):
+        n = c.get("titulares_fuera_apostado")
+        if not isinstance(n, int) or isinstance(n, bool):
+            err(donde, "regla dura 24: un «gana» o «gana o empate» lleva checks.titulares_fuera_apostado (número de titulares fuera del equipo AL QUE SE APUESTA, contando los nombres de checks.bajas)")
+        elif n >= 3:
+            err(donde, f"regla dura 24: al equipo al que apuestas le faltan {n} titulares: ni su victoria ni su gana o empate, sea o no favorito")
+    if m == "Córners por equipo":
+        cg = c.get("cuota_gana_equipo_corners")
+        if not isinstance(cg, (int, float)) or isinstance(cg, bool):
+            err(donde, "regla dura 25: córners de un equipo llevan checks.cuota_gana_equipo_corners (la cuota de victoria de ESE equipo)")
+        elif cg < CORNERS_EQUIPO_GANA_MIN:
+            err(donde, f"regla dura 25: ese equipo gana a {cg} (menos de {CORNERS_EQUIPO_GANA_MIN}): si se adelanta, baja el ritmo y saca pocos córners. Mejor el total del partido o los del rival")
+        if c.get("favorito_bajas_3_o_mas") is True and c.get("pick_contra_favorito") is True:
+            err(donde, "regla dura 25: el rival (favorito) llega con 3 o más bajas: tu equipo puede ir ganando y sacar pocos córners")
+
+
 # LISTA CERRADA DE MERCADOS (regla dura 21, decisión del usuario del 14/12/2026, desde el 16/12/2026).
 # Con 215 picks: córners (más) +16 %, menos de 2,5 +16 %, gana o empate +7 %, remates a puerta del equipo +20 %;
 # más de 2,5 −13 %, más de 1,5 −11 %, menos de 3,5 −10 %, ambos marcan, gana por 2, empate no válido y tarjetas, peor.
@@ -226,6 +257,7 @@ def main(ruta):
         revisar_pick(p, p.get("id"), p.get("id") in segura, p.get("id") in en_dobles or p.get("id") in en_crear)
         if str(d.get("fecha", "")) >= MERCADOS_CERRADOS_DESDE:
             revisar_lista_cerrada(p, p.get("id"))
+        revisar_nuevas(p, p.get("id"), d.get("fecha", ""))
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -431,6 +463,7 @@ def main_semanales(ruta):
         for i, p in enumerate(patas):
             donde = f"{sid}/{p.get('id', i)}"
             revisar_pick(p, donde, en_doble=True, en_crear=True)
+            revisar_nuevas(p, donde, s.get("publicado", s.get("desde", "")))
             ok, motivo, apta = tipo_permitido(p)
             if not ok or not apta:
                 err(donde, "regla dura 21: solo gana o empate, «X gana», menos de 2,5, córners (más) y remates a puerta del equipo (más)")
