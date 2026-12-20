@@ -159,8 +159,8 @@ _Actualizado con 227 picks cerrados (de 2026-11-12 a 2026-12-19)._
 | Coppa Italia | 3 | 1 | 33% | 70% | 76% | -1.75 u (-58%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | 77% | +0.61 u (+31%) |
 | Copa de la Liga | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
-| Primeira Liga | 1 | 1 | 100% | 80% | 92% | +0.09 u (+9%) |
 | Süper Lig | 1 | 1 | 100% | 77% | 87% | +0.15 u (+15%) |
+| Primeira Liga | 1 | 1 | 100% | 80% | 92% | +0.09 u (+9%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |

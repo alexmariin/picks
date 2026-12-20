@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-12-20",
+  "titulo": "Domingo 20 de diciembre · LaLiga, Serie A y Bundesliga",
+  "generado": "2026-12-20 09:40",
+  "nota": "Cinco picks y sin sencillas. The Odds API no trae bet365 hoy y no hay archivo de Winamax, así que todas las cuotas son ESTIMADAS: las de gana o empate salen de la probabilidad justa de Pinnacle (1 / (prob x 1,06)) y las de córners y remates, de mi prob (1 / (prob x 1,10)). Mira la real en bet365 antes de apuntarla. Con cuota estimada ninguna sencilla cumple la regla 23 (la prob tiene que llegar a lo que da la cuota) y no inflo la prob para que pase: hoy no se apuesta en sencillas. Si en bet365 el Genoa o empate paga 1,40 o más, o el Real Madrid más de 4,5 remates a puerta paga 1,48 o más, ya cumplirían. Sin soñadora (no hay líneas de Winamax). Fuera: Celta-Atlético (al Atlético le faltan Julián Álvarez, Sørloth, Baena, Lookman y Hjulmand: regla 24; sus córners, lección del 27/11); Alavés-Elche (Alavés o empate a 1,19, por debajo del suelo; sin datos fiables de córners); Getafe-Levante (al Getafe le faltan 4-5 titulares, regla 24, y jugó en Ámsterdam el jueves); Brighton-Ipswich, Sunderland-Palace, Forest-Everton y Arsenal-United (lección del 19/12: en Premier solo si la prob llega a lo que da la cuota, y ninguna llega; el Brighton gana a 1,30 con Mitoma, Dunk y Ferguson fuera se queda en un 70 %); Fiorentina-Bolonia (la Fiorentina tiene que ganar, regla 11, y al Bolonia le faltan Orsolini, Ferguson y Pobega); Torino-Cagliari (Torino o empate a 1,24); Venezia-Monza (el Venezia tiene que ganar y es un 50-50); Union-Hoffenheim (Hoffenheim o empate a 1,24 y le faltan 3-4 titulares); Schalke-Gladbach (duelo de descenso, los dos tienen que ganar). Otros deportes: no hay tenis ATP/WTA y en la ACB no encontré cuotas de los dos lados en la misma casa, así que no hay picks.",
+  "picks": [
+    {
+      "id": "ray-mal",
+      "hora": "14:00",
+      "competicion": "LaLiga · Jornada 17",
+      "local": "Rayo Vallecano",
+      "visitante": "Málaga",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Rayo saca unos 5,3 córners y concede 6,1 por partido; cinco de sus últimos seis partidos llegaron a 11 o más córners. El Málaga, colista con 5 puntos, saca 4,8 y concede 3,6 en sus últimos 10. Unos 10 esperados. El Málaga tiene que salir: perdió sus últimos cinco (0-6 con el Barça, 6-1 en Sevilla).",
+      "riesgo": "Si el Rayo marca pronto y el Málaga se hunde, el partido puede morir. Al Málaga le faltan Dotor y Dani Lorenzo (sus creadores) y debuta Paco López en el banquillo. Medias de córners de webs de pronósticos, poca muestra. Cuota ESTIMADA (1 / (0,68 x 1,10)).",
+      "alternativa": "Málaga: más de 2,5 córners (unos 70 %; no la elijo porque al Rayo le faltan 3 titulares, regla 25).",
+      "checks": {
+        "bajas": "Rayo: Batalla, Luiz Felipe y Pedro Díaz (sancionado); Mujaid lesionado, Lejeune y Vertrouwd en duda. Málaga: Puga (sancionado), Dotor, Dani Lorenzo, Rafita, Salinas, Aarón Ochoa y Lobete.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "dep-rma",
+      "hora": "21:00",
+      "competicion": "LaLiga · Jornada 17",
+      "local": "Deportivo",
+      "visitante": "Real Madrid",
+      "seleccion": "Real Madrid: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Real Madrid saca 6,1 remates a puerta por partido en sus últimos 10 y 6,4 córners. Vuelven Mbappé, Bellingham y Güler, que descansaron en Copa. El Deportivo juega su tercer partido en una semana, sin su central Giménez (sancionado) y quizá sin su 9 Eddahchouri. Pick de remates porque en la mano del favorito acierta 8 de 8 (pista) y su victoria paga 1,20.",
+      "riesgo": "Si el Madrid marca pronto, baja el ritmo (lección del 20/11: la línea va 1 por debajo de lo que espero, unos 6). El Deportivo puede encerrarse. Cuota ESTIMADA (1 / (0,68 x 1,10)).",
+      "alternativa": "Más de 8,5 córners en el partido (unos 63 %).",
+      "checks": {
+        "bajas": "Deportivo: José María Giménez (sancionado), Noé Carrillo; Eddahchouri (9) duda; Yeremay con molestias. Real Madrid: Huijsen, Rodrygo y Asencio.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "gen-udi",
+      "hora": "18:00",
+      "competicion": "Serie A · Jornada 16",
+      "local": "Genoa",
+      "visitante": "Udinese",
+      "seleccion": "Genoa o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.27,
+      "prob": 0.72,
+      "motivo": "El Udinese es colista con 9 puntos (16 a favor, 33 en contra), solo ha sumado 2 puntos en sus últimas 6 salidas y ha encajado 16 goles en 7 partidos fuera. Le falta su 9, Keinan Davis, y varios titulares más (Gueye, Zanoli). El Genoa, 11.º con 17, recupera a Ostigard. Ninguno jugó entre semana. La Serie A va 22 de 25 (pista a favor).",
+      "riesgo": "El Genoa solo ganó 1 de sus 5 últimos (0-3 en Bérgamo) y el Udinese le ganó 0-2 en marzo. El Udinese tiene que puntuar y saldrá a por algo. Cuota ESTIMADA (1 / (0,743 x 1,06)).",
+      "alternativa": "Más de 8,5 córners en el partido (unos 58 %).",
+      "checks": {
+        "bajas": "Genoa: Lorenzo Colombo y Nuredini. Udinese: Keinan Davis, Idrissa Gueye, Zanoli; Bertola y Piotrowski en duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "titulares_fuera_apostado": 1
+      }
+    },
+    {
+      "id": "fri-stu",
+      "hora": "15:30",
+      "competicion": "Bundesliga · Jornada 15",
+      "local": "Friburgo",
+      "visitante": "Stuttgart",
+      "seleccion": "Friburgo o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.28,
+      "prob": 0.66,
+      "motivo": "El Friburgo es 3.º-4.º con 27 puntos, lleva 5 sin perder (4-1 en Mainz) y solo ha encajado 14 goles. El Stuttgart es 10.º con 17, venía de 3 jornadas sin ganar antes del 2-1 al Union y le faltan dos defensas (Chabot y Hendriks).",
+      "riesgo": "El Friburgo jugó el jueves en Kaunas (Conference) y su 9, Matanović (8 goles), es duda por un golpe. La Bundesliga va 12 de 19 (63 % frente al 76 % de la cuota): prob baja a propósito. Cuota ESTIMADA (1 / (0,736 x 1,06)).",
+      "alternativa": "Ninguna clara de la lista (córners sin datos fiables).",
+      "checks": {
+        "bajas": "Friburgo: Scherhant, Muslija y Ogbus; Matanović (9) duda. Stuttgart: Chabot, Hendriks y Spalt; Diehl duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "titulares_fuera_apostado": 2
+      }
+    },
+    {
+      "id": "ata-nap",
+      "hora": "20:45",
+      "competicion": "Serie A · Jornada 16",
+      "local": "Atalanta",
+      "visitante": "Nápoles",
+      "seleccion": "Atalanta o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.46,
+      "prob": 0.64,
+      "motivo": "La Atalanta llega con cinco victorias en sus últimos seis (17 goles en 5) y ha marcado 3 o más en 6 de sus 8 últimos en casa. El Nápoles está en crisis con Allegri: 3 jornadas sin ganar con 1 gol, 0-1 en casa con el Lecce y 8 sin ganar en sus últimas 9 salidas. Jugó 120 minutos de Coppa el miércoles y le faltan Buongiorno, Meret y Neres, con De Bruyne y Anguissa en duda.",
+      "riesgo": "A la Atalanta le faltan su portero Carnesecchi y Hien, y jugó la Conference el jueves. El Nápoles tiene más calidad y puede salir de la crisis en un partido. Cuota ESTIMADA (1 / (0,644 x 1,06)).",
+      "alternativa": "Nápoles: más de 3,5 córners (unos 60 %).",
+      "checks": {
+        "bajas": "Atalanta: Carnesecchi y Hien; Kessié y Raspadori en duda. Nápoles: Buongiorno, Meret y Neres; De Bruyne y Anguissa en duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "titulares_fuera_apostado": 2
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Córners en Vallecas, remates del Madrid en Riazor y el Genoa contra el colista. Tres mercados distintos. Cuota aproximada 2,28 (todas estimadas).",
+      "picks": [
+        "ray-mal",
+        "dep-rma",
+        "gen-udi"
+      ]
+    }
+  ],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}
