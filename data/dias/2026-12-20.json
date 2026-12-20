@@ -23,7 +23,10 @@
         "favorito_bajas_3_o_mas": true,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "3-2",
+      "dato": "Córners 12-7"
     },
     {
       "id": "dep-rma",
@@ -44,7 +47,10 @@
         "favorito_bajas_3_o_mas": false,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "0-3",
+      "dato": "Remates a puerta 7-6"
     },
     {
       "id": "gen-udi",
@@ -66,7 +72,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "titulares_fuera_apostado": 1
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "0-2"
     },
     {
       "id": "fri-stu",
@@ -88,7 +96,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "titulares_fuera_apostado": 2
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-1"
     },
     {
       "id": "ata-nap",
@@ -110,7 +120,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "titulares_fuera_apostado": 2
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-2"
     }
   ],
   "combinadas": [

@@ -55,7 +55,9 @@
             "pick_contra_favorito": false,
             "copa_con_rotacion": false,
             "cuota_gana_o_empate": 1.05
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "0-3"
         },
         {
           "id": "ars-mun",
@@ -78,7 +80,9 @@
             "pick_contra_favorito": false,
             "copa_con_rotacion": false,
             "cuota_gana_o_empate": 1.08
-          }
+          },
+          "resultado": "acierto",
+          "marcador": "3-2"
         }
       ]
     }

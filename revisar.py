@@ -185,6 +185,25 @@ def revisar_nuevas(p, donde, fecha):
             err(donde, "regla dura 25: el rival (favorito) llega con 3 o más bajas: tu equipo puede ir ganando y sacar pocos córners")
 
 
+# R26: gen-udi 20/12 (Genoa o empate, 0-2 con el colista; el Genoa había ganado 1 de sus 5 últimos);
+#      antes bor-rig 17/12 (Borac o empate, 0-6; 1 de 5). Desde el 21/12/2026.
+FORMA_DESDE = "2026-12-21"
+FORMA_MIN_VICTORIAS = 2
+
+
+def revisar_forma(p, donde, fecha):
+    if str(fecha) < FORMA_DESDE:
+        return
+    if p.get("mercado", "") not in ("1X2", "Doble oportunidad"):
+        return
+    c = p.get("checks") or {}
+    v = c.get("victorias_ultimos_5_apostado")
+    if not isinstance(v, int) or isinstance(v, bool):
+        err(donde, "regla dura 26: un «gana» o «gana o empate» lleva checks.victorias_ultimos_5_apostado (victorias del equipo AL QUE SE APUESTA en sus 5 últimos partidos oficiales)")
+    elif v < FORMA_MIN_VICTORIAS:
+        err(donde, f"regla dura 26: el equipo al que apuestas solo ha ganado {v} de sus 5 últimos: ni su victoria ni su gana o empate")
+
+
 # LISTA CERRADA DE MERCADOS (regla dura 21, decisión del usuario del 14/12/2026, desde el 16/12/2026).
 # Con 215 picks: córners (más) +16 %, menos de 2,5 +16 %, gana o empate +7 %, remates a puerta del equipo +20 %;
 # más de 2,5 −13 %, más de 1,5 −11 %, menos de 3,5 −10 %, ambos marcan, gana por 2, empate no válido y tarjetas, peor.
@@ -258,6 +277,7 @@ def main(ruta):
         if str(d.get("fecha", "")) >= MERCADOS_CERRADOS_DESDE:
             revisar_lista_cerrada(p, p.get("id"))
         revisar_nuevas(p, p.get("id"), d.get("fecha", ""))
+        revisar_forma(p, p.get("id"), d.get("fecha", ""))
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -464,6 +484,7 @@ def main_semanales(ruta):
             donde = f"{sid}/{p.get('id', i)}"
             revisar_pick(p, donde, en_doble=True, en_crear=True)
             revisar_nuevas(p, donde, s.get("publicado", s.get("desde", "")))
+            revisar_forma(p, donde, s.get("publicado", s.get("desde", "")))
             ok, motivo, apta = tipo_permitido(p)
             if not ok or not apta:
                 err(donde, "regla dura 21: solo gana o empate, «X gana», menos de 2,5, córners (más) y remates a puerta del equipo (más)")
