@@ -23,7 +23,10 @@
         "favorito_bajas_3_o_mas": true,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "2-1",
+      "dato": "Córners 5-3"
     },
     {
       "id": "rio-ben",
@@ -44,7 +47,10 @@
         "favorito_bajas_3_o_mas": true,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-5",
+      "dato": "Remates a puerta 3-9"
     }
   ],
   "combinadas": [],
