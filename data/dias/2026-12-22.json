@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-22",
+  "titulo": "Martes 22 de diciembre · Supercopa de Italia y Primeira Liga",
+  "generado": "2026-12-22 09:06",
+  "nota": "Martes con tres partidos: la final de la Supercopa de Italia (Inter-Lazio, en San Siro, a partido único) y dos de la Primeira Liga. Tres picks y ninguna sencilla: The Odds API no trae bet365 y no hay cuotas reales de córners ni remates (ninguna casa los ofrece en la API y no hay archivo de Winamax), así que las tres cuotas son ESTIMADAS (1 / (prob x 1,10)). Con cuota estimada la prob nunca llega a lo que da la cuota (regla 23), así que no hay sencilla. Si en bet365 los remates del Inter (más de 4,5) pagan 1,40 o más, sería apostable como sencilla; los otros dos, solo a 1,57 o más. Una combinada de tres. Sin soñadora (no hay archivo de Winamax). Fuera por la lista cerrada o por la cuota: Inter o empate (unos 1,18, por debajo del suelo), Inter gana (1,72, lo veo al 55 %, lejos del 75 % que pide la regla 21), menos de 2,5 en San Siro (final abierta: el Inter encajó 10 en 5 y la Lazio marcó 2 o más en sus 5 últimos), Braga gana (1,38 de mediana, lo veo al 65 %), Braga o empate (unos 1,07), Sporting gana (1,16) y su gana o empate (por debajo de 1,10).",
+  "picks": [
+    {
+      "id": "int-laz",
+      "hora": "21:00",
+      "competicion": "Supercopa de Italia · Final",
+      "local": "Inter",
+      "visitante": "Lazio",
+      "seleccion": "Inter: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "El Inter es el equipo de la Serie A que más remata a puerta: unos 7-8 por partido. Llega de ganar 5-1 en Lecce y juega en San Siro con Thuram y Lautaro (o Pio Esposito) arriba. La Lazio, líder, es un equipo que ataca (6-2 al Frosinone, 2 o más goles en sus 5 últimos) y deja espacios: las previas esperan un partido abierto (más de 2,5 a 1,51). Línea 2,5 por debajo de su media (lección de los remates que van justos). Remates a puerta del equipo va 10 de 10.",
+      "riesgo": "Es una final: si el Inter se pone por delante pronto, puede cerrarse y quedarse en 4. La Lazio, líder, no es un rival flojo. Cuenta a los 90 minutos (la prórroga no vale). Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365; con 1,40 o más pasaría a sencilla.",
+      "alternativa": "Más de 8,5 córners en el partido (unos 64 %, cuota estimada 1,42): el Inter saca 5,9 y concede 3,7; la Lazio saca 5,25 y concede 4,8. Unos 10 esperados.",
+      "checks": {
+        "bajas": "Inter: Carlos Augusto; Calhanoglu, Zielinski y Diouf vuelven, Calhanoglu desde el banquillo. Lazio: Sutalo; dudas de Doekhi (sóleo), Dele-Bashiru (tobillo), Pedraza y Przyborek.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "bra-vis",
+      "hora": "19:45",
+      "competicion": "Primeira Liga · Jornada 15",
+      "local": "Braga",
+      "visitante": "Académico de Viseu",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.42,
+      "prob": 0.64,
+      "motivo": "El Braga ha sacado más de 5,5 córners en 12 de sus 13 últimos partidos y el Académico concede unos 6,6 fuera de casa. En los 7 últimos partidos fuera del Académico salieron 9,1 córners de media y en 4 de sus 5 últimos hubo 11 o más. El Braga es claro favorito (1,38) contra un rival con los mismos puntos (21) que sale a jugar. Unos 10 esperados. Elijo el total y no los córners del Braga (regla 25: su victoria paga menos de 1,70).",
+      "riesgo": "Las medias de las previas no coinciden (otra da 5,5 y 4,0 por equipo). Al Braga le faltan Wind, Niakaté y Lagerbielke: si marca pronto y se protege, el total baja. Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365.",
+      "alternativa": "Braga gana (unos 65 %, mediana 1,38): por debajo del 75 % que pide la regla 21; su gana o empate paga unos 1,07.",
+      "checks": {
+        "bajas": "Braga: Niakaté y Lagerbielke (defensas), Jonas Wind y Tommy Marques; Barisic, duda. Académico: Luís Silva (sancionado), Gambor (rodilla); Rúben Pereira, Brau y Bouldini, en recuperación.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "spo-est",
+      "hora": "21:45",
+      "competicion": "Primeira Liga · Jornada 15",
+      "local": "Sporting de Portugal",
+      "visitante": "Estoril",
+      "seleccion": "Sporting de Portugal: más de 5,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.42,
+      "prob": 0.64,
+      "motivo": "El Sporting remata unas 15 veces por partido con un 40 % a puerta (unos 6 a puerta) y ha marcado 11 goles en sus dos últimos partidos de liga (Gil Vicente y Atlético). El Estoril es colista (6 puntos en 13 jornadas) y ha perdido sus 6 salidas de liga. En casa y contra el último, el Sporting debería pasar de 6 a puerta. Sporting gana paga 1,16 (por debajo del suelo): sus remates son el mercado de la lista que mejor recoge su dominio.",
+      "riesgo": "Si el Sporting va 2-0 al descanso, puede bajar el ritmo. Sin Maxi Araújo (sancionado) ni Nuno Santos. No he encontrado el parte de bajas del Estoril. Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365.",
+      "alternativa": "Más de 9,5 córners en el partido (unos 55 %): el Sporting saca unos 5 por partido; no llega.",
+      "checks": {
+        "bajas": "Sporting: Maxi Araújo (sancionado), Nuno Santos (muscular), Israel Salazar y Fabrício Garcia (ligamentos). Estoril: sin parte de bajas encontrado.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Remates del Inter en San Siro, córners en Braga y remates del Sporting contra el colista. Cuota aproximada 2,54 (todas estimadas).",
+      "picks": [
+        "int-laz",
+        "bra-vis",
+        "spo-est"
+      ]
+    }
+  ],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}

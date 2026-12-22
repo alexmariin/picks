@@ -115,10 +115,10 @@ _Actualizado con 234 picks cerrados (de 2026-11-12 a 2026-12-21)._
 | Ambos marcan | 9 | 5 | 56% | 61% | 63% | -0.90 u (-10%) |
 | Handicap | 6 | 3 | 50% | 66% | 68% | -1.52 u (-25%) |
 | Empate no válido | 6 | 3 | 50% | 67% | 73% | -1.74 u (-29%) |
-| Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
 | Córners por equipo | 5 | 3 | 60% | 69% | 75% | -1.00 u (-20%) |
-| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
+| Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
 | Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
+| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
