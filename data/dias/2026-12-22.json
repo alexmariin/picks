@@ -23,7 +23,10 @@
         "favorito_bajas_3_o_mas": false,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "1-2",
+      "dato": "Remates a puerta 5-8"
     },
     {
       "id": "bra-vis",
@@ -44,7 +47,10 @@
         "favorito_bajas_3_o_mas": true,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "3-2",
+      "dato": "Córners 10-5"
     },
     {
       "id": "spo-est",
@@ -65,7 +71,10 @@
         "favorito_bajas_3_o_mas": true,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "3-1",
+      "dato": "Remates a puerta 7-4"
     }
   ],
   "combinadas": [
