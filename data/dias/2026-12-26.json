@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-12-26",
+  "titulo": "Sábado 26 de diciembre · Premier League (Boxing Day)",
+  "generado": "2026-12-26 09:45",
+  "nota": "Boxing Day con siete partidos de Premier y cinco de la liga escocesa. Solo dos picks y ninguna sencilla. The Odds API no trae bet365: la cuota del Villa o empate es la mediana de 6 casas (1,33) y la de los remates del Liverpool es ESTIMADA (1 / (prob x 1,10)), porque ninguna casa de la API da remates. No hay archivo de Winamax. Sin combinadas (solo dos picks) y sin soñadora (no hay mercados especiales). Por qué no hay sencilla: la lección de la Premier (19/12) pide prob 0,70 como mucho y que llegue a lo que da la cuota (regla 23). El Villa o empate a 1,33 pide un 75 %; los remates, con cuota estimada, nunca llegan. Si en bet365 el Villa o empate paga 1,43 o más, o los remates del Liverpool (más de 3,5) pagan 1,47 o más, serían apostables. Fuera por la lista cerrada o por la cuota: Brighton o empate (unos 1,20), Brentford o empate (unos 1,19), Everton o empate (unos 1,21), Liverpool o empate (1,15), Liverpool gana (1,50: lo veo al 63 %, lejos del 75 %), Tottenham o empate (los dos llevan 4 jornadas sin ganar, regla 26) y Celtic gana (1,18). Fuera por falta de datos: Newcastle-City (no encontré el parte de bajas del Newcastle; los córners, más de 8,5 a unos 1,30, eran la opción), Celtic-Motherwell y Kilmarnock-Rangers (sin parte de bajas ni números de remates de esta temporada) y el resto de la liga escocesa (partidos parejos).",
+  "picks": [
+    {
+      "id": "avl-lee",
+      "hora": "13:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Aston Villa",
+      "visitante": "Leeds United",
+      "seleccion": "Aston Villa o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.33,
+      "prob": 0.7,
+      "motivo": "El Villa lleva 12 jornadas de Premier sin perder, la racha más larga de la liga, y en sus 5 últimos oficiales ganó 3 (2-1 al Everton, 6-0 en Coventry y 0-2 en Stamford Bridge con diez) y empató 2 (3-3 con el Palace, 1-1 con el PSG). No pierde con el Leeds en sus 7 últimos cara a cara de Premier. Al Leeds, 5.º y en buena racha (5 victorias en 7, 3-0 al Fulham), le faltan su capitán Ampadu (sancionado), Aaronson y Mateo Joseph. Las previas esperan un partido cerrado (Football365 y Possible11 dan empate).",
+      "riesgo": "El Leeds llega en forma y el Villa empata la mitad de sus partidos en casa y concedió 3 al Palace en Villa Park. Sin João Gomes (sancionado) en el medio. El Villa perdió sus 4 últimos partidos de Boxing Day (dato curioso, no de fútbol). Premier va por debajo de la cuota (63 % frente a 76 %): por eso prob 0,70 y no es sencilla. Cuota: mediana del mercado; mira la real en bet365.",
+      "alternativa": "Más de 8,5 córners en el partido (unos 63 %, mediana 1,50): el Villa saca 5,8 en casa y el Leeds 3,7 fuera; en los 3 últimos partidos del Villa hubo 12 o más.",
+      "checks": {
+        "bajas": "Aston Villa: João Gomes (sancionado); Okafor, duda. Leeds: Ampadu (sancionado), Aaronson y Mateo Joseph (lesionados).",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "titulares_fuera_apostado": 1,
+        "victorias_ultimos_5_apostado": 3
+      }
+    },
+    {
+      "id": "hul-liv",
+      "hora": "18:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Hull City",
+      "visitante": "Liverpool",
+      "seleccion": "Liverpool: más de 3,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Liverpool es claro favorito (1,50) y el Hull jugará con cinco atrás (5-3-2 en las alineaciones probables) y le dejará el balón. Hace una semana el City le hizo 5 remates a puerta al Hull (2-1). El Liverpool llega con Isak, Wirtz, Gakpo y Barcola arriba; en las tablas de FotMob anda entre 4,3 y 5,7 remates a puerta por partido. Línea de 3,5, uno por debajo de su media (lección de los remates que van justos). Remates a puerta del equipo va 12 de 12.",
+      "riesgo": "El Hull es 9.º y no ha perdido por más de un gol en toda la liga: se defiende bien. Al Liverpool le faltan Gravenberch, Ekitiké, Bradley y Endo, y Szoboszlai viene de estar enfermo. Las medias de remates son de resúmenes del buscador y no coinciden entre sí. Si marca pronto, puede bajar el ritmo. Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365.",
+      "alternativa": "Más de 9,5 córners en el partido (unos 60 %, mediana 1,50): el Hull se encerrará, pero en el City-Hull solo salieron 8-9.",
+      "checks": {
+        "bajas": "Hull: ninguna relevante en las previas. Liverpool: Gravenberch, Ekitiké, Conor Bradley y Endo (lesionados); Szoboszlai, duda por enfermedad.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}

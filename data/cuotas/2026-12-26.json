@@ -1,0 +1,952 @@
+{
+  "fecha": "2026-12-26",
+  "ligas": {
+    "soccer_epl": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Aston Villa",
+          "visitante": "Leeds United",
+          "hora": "13:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.449,
+            "X": 0.277,
+            "2": 0.274,
+            "mas_2.5": 0.524,
+            "menos_2.5": 0.476
+          },
+          "mejor": {
+            "1": 2.2,
+            "X": 3.7,
+            "2": 3.7,
+            "mas_2.5": 1.88,
+            "menos_2.5": 2.1
+          },
+          "mediana": {
+            "1": 2.12,
+            "X": 3.5,
+            "2": 3.4,
+            "mas_2.5": 1.81,
+            "menos_2.5": 2.0
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Tottenham Hotspur",
+          "visitante": "Bournemouth",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.302,
+            "X": 0.277,
+            "1": 0.42
+          },
+          "mejor": {
+            "2": 3.3,
+            "X": 3.67,
+            "1": 2.34,
+            "mas_2.5": 1.83,
+            "menos_2.5": 2.2
+          },
+          "mediana": {
+            "2": 3.15,
+            "X": 3.5,
+            "1": 2.25,
+            "mas_2.5": 1.74,
+            "menos_2.5": 2.08
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Ipswich Town",
+          "visitante": "Brentford",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.231,
+            "1": 0.209,
+            "2": 0.56
+          },
+          "mejor": {
+            "X": 4.35,
+            "1": 5.0,
+            "2": 1.74,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.45
+          },
+          "mediana": {
+            "X": 4.19,
+            "1": 4.63,
+            "2": 1.7,
+            "mas_2.5": 1.6,
+            "menos_2.5": 2.33
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Fulham",
+          "visitante": "Brighton and Hove Albion",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.532,
+            "1": 0.213,
+            "X": 0.255
+          },
+          "mejor": {
+            "2": 1.89,
+            "1": 4.7,
+            "X": 3.9,
+            "mas_2.5": 1.89,
+            "menos_2.5": 2.1
+          },
+          "mediana": {
+            "2": 1.82,
+            "1": 4.4,
+            "X": 3.73,
+            "mas_2.5": 1.79,
+            "menos_2.5": 2.04
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Everton",
+          "visitante": "Sunderland",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.495,
+            "X": 0.286,
+            "2": 0.219
+          },
+          "mejor": {
+            "1": 1.99,
+            "X": 3.59,
+            "2": 4.8,
+            "mas_2.5": 2.27,
+            "menos_2.5": 1.76
+          },
+          "mediana": {
+            "1": 1.91,
+            "X": 3.38,
+            "2": 4.33,
+            "mas_2.5": 2.16,
+            "menos_2.5": 1.69
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Hull City",
+          "visitante": "Liverpool",
+          "hora": "18:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.635,
+            "X": 0.198,
+            "1": 0.167
+          },
+          "mejor": {
+            "2": 1.57,
+            "X": 5.0,
+            "1": 6.6,
+            "mas_2.5": 1.42,
+            "menos_2.5": 2.92
+          },
+          "mediana": {
+            "2": 1.5,
+            "X": 4.8,
+            "1": 5.6,
+            "mas_2.5": 1.42,
+            "menos_2.5": 2.91
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Newcastle United",
+          "visitante": "Manchester City",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.266,
+            "X": 0.243,
+            "2": 0.491
+          },
+          "mejor": {
+            "1": 4.0,
+            "X": 4.2,
+            "2": 2.04,
+            "mas_2.5": 1.55,
+            "menos_2.5": 2.51
+          },
+          "mediana": {
+            "1": 3.64,
+            "X": 3.9,
+            "2": 1.91,
+            "mas_2.5": 1.54,
+            "menos_2.5": 2.5
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_spl": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "St Johnstone",
+          "visitante": "Aberdeen",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.328,
+            "X": 0.274,
+            "1": 0.398
+          },
+          "mejor": {
+            "2": 3.15,
+            "X": 3.7,
+            "1": 2.44,
+            "mas_2.5": 1.78,
+            "menos_2.5": 2.22
+          },
+          "mediana": {
+            "2": 2.9,
+            "X": 3.4,
+            "1": 2.3,
+            "mas_2.5": 1.7,
+            "menos_2.5": 2.07
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Celtic",
+          "visitante": "Motherwell",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.122,
+            "2": 0.074,
+            "1": 0.804
+          },
+          "mejor": {
+            "X": 8.8,
+            "2": 15.0,
+            "1": 1.21,
+            "mas_2.5": 1.29,
+            "menos_2.5": 3.45
+          },
+          "mediana": {
+            "X": 7.0,
+            "2": 11.5,
+            "1": 1.18,
+            "mas_2.5": 1.29,
+            "menos_2.5": 3.45
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Dundee FC",
+          "visitante": "St Mirren",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.346,
+            "1": 0.372,
+            "X": 0.282
+          },
+          "mejor": {
+            "2": 2.84,
+            "1": 2.68,
+            "X": 3.55,
+            "mas_2.5": 1.88,
+            "menos_2.5": 2.1
+          },
+          "mediana": {
+            "2": 2.65,
+            "1": 2.5,
+            "X": 3.3,
+            "mas_2.5": 1.75,
+            "menos_2.5": 1.98
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Falkirk F.C.",
+          "visitante": "Dundee United",
+          "hora": "16:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.259,
+            "2": 0.375,
+            "1": 0.366
+          },
+          "mejor": {
+            "X": 3.8,
+            "2": 2.6,
+            "1": 2.72,
+            "mas_2.5": 1.55,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "X": 3.52,
+            "2": 2.5,
+            "1": 2.55,
+            "mas_2.5": 1.52,
+            "menos_2.5": 2.35
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Kilmarnock",
+          "visitante": "Rangers",
+          "hora": "18:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.153,
+            "2": 0.746,
+            "1": 0.101
+          },
+          "mejor": {
+            "X": 6.4,
+            "2": 1.31,
+            "1": 10.5,
+            "mas_2.5": 1.44,
+            "menos_2.5": 2.68
+          },
+          "mediana": {
+            "X": 5.75,
+            "2": 1.26,
+            "1": 9.3,
+            "mas_2.5": 1.44,
+            "menos_2.5": 2.68
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_italy_serie_a": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_turkey_super_league": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_portugal_primeira_liga": {
+      "pedido": "09:03",
+      "partidos": []
+    }
+  },
+  "extra": [
+    {
+      "local": "Newcastle United",
+      "visitante": "Manchester City",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Manchester City",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.0,
+            "mejor": 2.0,
+            "pinnacle_justa": 0.468,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Manchester City",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.76,
+            "mejor": 1.76,
+            "pinnacle_justa": 0.532,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Newcastle United",
+            "linea": 4.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.88,
+            "mejor": 1.88,
+            "pinnacle_justa": 0.501,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Newcastle United",
+            "linea": 4.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.89,
+            "mejor": 1.89,
+            "pinnacle_justa": 0.499,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.46,
+            "mejor": 1.46,
+            "pinnacle_justa": 0.643,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.63,
+            "mejor": 2.63,
+            "pinnacle_justa": 0.357,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.65,
+            "mejor": 1.65,
+            "pinnacle_justa": 0.574,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.22,
+            "mejor": 2.22,
+            "pinnacle_justa": 0.426,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.83,
+            "mejor": 1.83,
+            "pinnacle_justa": 0.522,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.0,
+            "mejor": 2.0,
+            "pinnacle_justa": 0.478,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.03,
+            "mejor": 2.03,
+            "pinnacle_justa": 0.467,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.78,
+            "mejor": 1.78,
+            "pinnacle_justa": 0.533,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.3,
+            "mejor": 2.3,
+            "pinnacle_justa": 0.409,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.59,
+            "mejor": 1.59,
+            "pinnacle_justa": 0.591,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "double_chance": [
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Manchester City or Draw",
+            "winamax": null,
+            "mediana": 1.29,
+            "mejor": 1.32,
+            "pinnacle_justa": 0.367,
+            "valor_winamax": null,
+            "casas": 5
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Manchester City or Newcastle United",
+            "winamax": null,
+            "mediana": 1.27,
+            "mejor": 1.28,
+            "pinnacle_justa": 0.378,
+            "valor_winamax": null,
+            "casas": 5
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Newcastle United or Draw",
+            "winamax": null,
+            "mediana": 1.91,
+            "mejor": 1.97,
+            "pinnacle_justa": 0.255,
+            "valor_winamax": null,
+            "casas": 5
+          }
+        ]
+      }
+    },
+    {
+      "local": "Hull City",
+      "visitante": "Liverpool",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Hull City",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.61,
+            "mejor": 1.61,
+            "pinnacle_justa": 0.58,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Hull City",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.22,
+            "mejor": 2.22,
+            "pinnacle_justa": 0.42,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Liverpool",
+            "linea": 6.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.83,
+            "mejor": 1.83,
+            "pinnacle_justa": 0.513,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Liverpool",
+            "linea": 6.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.93,
+            "mejor": 1.93,
+            "pinnacle_justa": 0.487,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.5,
+            "mejor": 1.5,
+            "pinnacle_justa": 0.626,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.51,
+            "mejor": 2.51,
+            "pinnacle_justa": 0.374,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.62,
+            "mejor": 1.62,
+            "pinnacle_justa": 0.584,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.27,
+            "mejor": 2.27,
+            "pinnacle_justa": 0.416,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.83,
+            "mejor": 1.83,
+            "pinnacle_justa": 0.522,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.0,
+            "mejor": 2.0,
+            "pinnacle_justa": 0.478,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.02,
+            "mejor": 2.02,
+            "pinnacle_justa": 0.47,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.79,
+            "mejor": 1.79,
+            "pinnacle_justa": 0.53,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.22,
+            "mejor": 2.22,
+            "pinnacle_justa": 0.423,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.63,
+            "mejor": 1.63,
+            "pinnacle_justa": 0.577,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "double_chance": [
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Hull City or Draw",
+            "winamax": null,
+            "mediana": 2.56,
+            "mejor": 2.68,
+            "pinnacle_justa": 0.183,
+            "valor_winamax": null,
+            "casas": 5
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Hull City or Liverpool",
+            "winamax": null,
+            "mediana": 1.2,
+            "mejor": 1.22,
+            "pinnacle_justa": 0.402,
+            "valor_winamax": null,
+            "casas": 5
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Liverpool or Draw",
+            "winamax": null,
+            "mediana": 1.15,
+            "mejor": 1.18,
+            "pinnacle_justa": 0.415,
+            "valor_winamax": null,
+            "casas": 5
+          }
+        ]
+      }
+    },
+    {
+      "local": "Aston Villa",
+      "visitante": "Leeds United",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Aston Villa",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.14,
+            "mejor": 2.14,
+            "pinnacle_justa": 0.438,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Aston Villa",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.67,
+            "mejor": 1.67,
+            "pinnacle_justa": 0.562,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Leeds United",
+            "linea": 4.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.01,
+            "mejor": 2.01,
+            "pinnacle_justa": 0.467,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Leeds United",
+            "linea": 4.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.76,
+            "mejor": 1.76,
+            "pinnacle_justa": 0.533,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.5,
+            "mejor": 1.51,
+            "pinnacle_justa": 0.635,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.49,
+            "mejor": 2.59,
+            "pinnacle_justa": 0.365,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.61,
+            "mejor": 1.61,
+            "pinnacle_justa": 0.59,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.32,
+            "mejor": 2.32,
+            "pinnacle_justa": 0.41,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.83,
+            "mejor": 1.84,
+            "pinnacle_justa": 0.522,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.94,
+            "mejor": 2.01,
+            "pinnacle_justa": 0.478,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.05,
+            "mejor": 2.05,
+            "pinnacle_justa": 0.465,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.78,
+            "mejor": 1.78,
+            "pinnacle_justa": 0.535,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.29,
+            "mejor": 2.3,
+            "pinnacle_justa": 0.413,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.58,
+            "mejor": 1.61,
+            "pinnacle_justa": 0.587,
+            "valor_winamax": null,
+            "casas": 2
+          }
+        ],
+        "double_chance": [
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Aston Villa or Draw",
+            "winamax": null,
+            "mediana": 1.33,
+            "mejor": 1.34,
+            "pinnacle_justa": 0.363,
+            "valor_winamax": null,
+            "casas": 6
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Aston Villa or Leeds United",
+            "winamax": null,
+            "mediana": 1.31,
+            "mejor": 1.33,
+            "pinnacle_justa": 0.363,
+            "valor_winamax": null,
+            "casas": 6
+          },
+          {
+            "equipo": "",
+            "linea": null,
+            "opcion": "Leeds United or Draw",
+            "winamax": null,
+            "mediana": 1.73,
+            "mejor": 1.76,
+            "pinnacle_justa": 0.274,
+            "valor_winamax": null,
+            "casas": 6
+          }
+        ]
+      }
+    }
+  ]
+}
