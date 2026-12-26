@@ -25,7 +25,9 @@
         "copa_con_rotacion": false,
         "titulares_fuera_apostado": 1,
         "victorias_ultimos_5_apostado": 3
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "2-0"
     },
     {
       "id": "hul-liv",
@@ -46,7 +48,10 @@
         "favorito_bajas_3_o_mas": true,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "acierto",
+      "marcador": "1-1",
+      "dato": "Remates a puerta 3-7"
     }
   ],
   "combinadas": [],
