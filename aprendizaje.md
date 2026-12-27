@@ -115,10 +115,10 @@ _Actualizado con 239 picks cerrados (de 2026-11-12 a 2026-12-26)._
 | Ambos marcan | 9 | 5 | 56% | 61% | 63% | -0.90 u (-10%) |
 | Empate no válido | 6 | 3 | 50% | 67% | 73% | -1.74 u (-29%) |
 | Handicap | 6 | 3 | 50% | 66% | 68% | -1.52 u (-25%) |
-| Córners por equipo | 5 | 3 | 60% | 69% | 75% | -1.00 u (-20%) |
 | Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
-| Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
+| Córners por equipo | 5 | 3 | 60% | 69% | 75% | -1.00 u (-20%) |
 | Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
+| Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |
@@ -151,13 +151,13 @@ _Actualizado con 239 picks cerrados (de 2026-11-12 a 2026-12-26)._
 | Ligue 1 | 11 | 6 | 55% | 72% | 79% | -3.46 u (-31%) |
 | Conference League | 8 | 4 | 50% | 70% | 75% | -2.39 u (-30%) |
 | Copa del Rey | 6 | 5 | 83% | 64% | 69% | +1.12 u (+19%) |
-| Nations League D | 4 | 3 | 75% | 67% | 67% | +0.45 u (+11%) |
 | Primeira Liga | 4 | 4 | 100% | 70% | 77% | +1.23 u (+31%) |
+| Nations League D | 4 | 3 | 75% | 67% | 67% | +0.45 u (+11%) |
 | Coppa Italia | 3 | 1 | 33% | 70% | 76% | -1.75 u (-58%) |
 | DFB-Pokal | 2 | 2 | 100% | 68% | 77% | +0.61 u (+31%) |
 | Supercopa de Italia | 1 | 1 | 100% | 72% | 79% | +0.26 u (+26%) |
-| Copa de la Liga | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
 | Süper Lig | 1 | 1 | 100% | 77% | 87% | +0.15 u (+15%) |
+| Copa de la Liga | 1 | 0 | 0% | 68% | 74% | -1.00 u (-100%) |
 
 ### Combinadas (1 u a cada una)
 | Tipo | Ganadas | Perdidas | Neto |

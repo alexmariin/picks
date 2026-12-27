@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-12-27",
+  "titulo": "Domingo 27 de diciembre · Premier League",
+  "generado": "2026-12-27 09:40",
+  "nota": "Domingo con tres partidos de Premier, uno de Escocia (derbi de Edimburgo), cuatro de Bélgica y uno de Portugal. Solo dos picks y ninguna sencilla. The Odds API no trae bet365: la cuota del Forest o empate es la mediana de 5 casas (1,81) y la de los remates del Arsenal es ESTIMADA (1 / (prob x 1,10)), porque ninguna casa de la API da remates. No hay archivo de Winamax. Sin combinadas (solo dos picks) y sin soñadora (no hay mercados especiales). Por qué no hay sencilla: el Forest o empate lo veo al 60 % (pide 65 %) y los remates del Arsenal, con cuota estimada, nunca llegan a lo que da la cuota (regla 23). Si en bet365 los remates del Arsenal (más de 3,5) pagan 1,39 o más, serían apostables. Fuera por la lista cerrada o por la cuota: Chelsea o empate (unos 1,16), Chelsea gana (1,65: lo veo al 55 %, lejos del 75 %), Arsenal o empate (1,07), Arsenal gana (1,40: la lección de la Premier pide 0,70 como mucho y el «gana» necesita 0,75), Hearts o empate (1,12), Genk o empate (1,07) y Gent o empate (1,16). Más de 8,5 córners en el United-Forest no entra: faltan los dos 9 (Šeško y Wood, regla 27). Fuera por falta de datos: el derbi de Edimburgo, la liga belga y el Santa Clara-Estrela (no encontré previas ni parte de bajas de este año).",
+  "picks": [
+    {
+      "id": "mun-for",
+      "hora": "17:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Manchester United",
+      "visitante": "Nottingham Forest",
+      "seleccion": "Nottingham Forest o empate",
+      "mercado": "Doble oportunidad",
+      "cuota": 1.81,
+      "prob": 0.6,
+      "motivo": "El United llega en crisis: está a dos puntos de la salvación y viene de perder 3-2 en el Emirates. Pochettino confirmó seis bajas: Lisandro Martínez, De Ligt y Yoro (tres centrales), Baleba, Ugarte y Šeško; Mbeumo es duda tras retirarse en Londres. El Forest de Glasner lleva 5 jornadas de Premier sin perder (3-2 al Chelsea, 2-2 en Sunderland, 0-0 con el Brighton, 1-1 en Hull y 2-1 al Everton) y recupera a Murillo, McAtee y Domínguez. La casa le da al Forest o empate un 54 %; con la defensa del United rota, yo le doy un 60 %.",
+      "riesgo": "El United juega en casa y está obligado a ganar: saldrá a por el partido. Al Forest le falta Chris Wood (su 9) y tres de sus cinco últimos fueron empates: le cuesta ganar. Premier va por debajo de la cuota (63 % frente a 76 %): por eso prob 0,60 y no es sencilla. Cuota: mediana del mercado; mira la real en bet365.",
+      "alternativa": "Más de 8,5 córners en el partido (unos 62 %, mediana 1,48): no entra porque faltan los dos 9 (regla 27).",
+      "checks": {
+        "bajas": "Manchester United: Lisandro Martínez, De Ligt, Yoro, Baleba, Ugarte y Šeško; Mbeumo, duda. Nottingham Forest: Chris Wood y Savona; vuelven Murillo (sanción cumplida), McAtee y Domínguez.",
+        "faltan_9_o_creador": "los dos",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": true,
+        "copa_con_rotacion": false,
+        "titulares_fuera_apostado": 2,
+        "victorias_ultimos_5_apostado": 2
+      }
+    },
+    {
+      "id": "cry-ars",
+      "hora": "20:00",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "seleccion": "Arsenal: más de 3,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "El Arsenal es líder con seis puntos de ventaja y saca 4,7 remates a puerta por partido de Premier (5,4 en todas las competiciones). El Palace de Thomas Frank está en descenso, encajó 14 goles en sus 6 primeros partidos con él y le faltan sus dos delanteros (Mateta y Strand Larsen), Sarr, Chilwell, Timber, Ahanor, Doucouré y Riad; Mitchell es duda. Sin delanteros, el Palace tendrá poco balón y el Arsenal llegará mucho. Remates a puerta del equipo va 13 de 13 (pista, poca muestra).",
+      "riesgo": "Falta Saka (muslo; como mucho, suplente). Si el Arsenal marca pronto, puede bajar el ritmo (lección del 20/11: la línea va justa; por eso 3,5 y no 4,5). Cuota ESTIMADA (1 / (prob x 1,10)): ninguna casa de la API da remates; mira la real en bet365.",
+      "alternativa": "Arsenal gana (unos 72 %, mediana 1,40): no llega al 75 % que pide el «gana».",
+      "checks": {
+        "bajas": "Crystal Palace: Mateta, Strand Larsen, Sarr, Chilwell, Timber, Ahanor, Doucouré y Riad; Mitchell, duda. Arsenal: Saka (muslo), como mucho suplente.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}
