@@ -221,6 +221,22 @@ def revisar_sin_creadores(p, donde, fecha):
         err(donde, "regla dura 27: a los DOS equipos les falta su 9 o su creador: nada de «más córners» del partido (ath-bet 21/12, 8 córners)")
 
 
+# R28: mun-for 27/12 (Nottingham Forest o empate, 2-0) y bre-new 19/12 (Brentford o empate, 1-4); antes new-sun 06/12.
+#      En Premier los mercados de resultado van 9 de 14 (64 %) con la cuota diciendo 74 %; la liga entera, 65 % frente
+#      a 75 % con 31 picks (lección del 19/12 sin mejora en una semana). Sus remates a puerta y córners, 3 de 3 y 4 de 5.
+#      Desde el 28/12/2026.
+PREMIER_DESDE = "2026-12-28"
+
+
+def revisar_premier(p, donde, fecha):
+    if str(fecha) < PREMIER_DESDE:
+        return
+    if not str(p.get("competicion", "")).startswith("Premier League"):
+        return
+    if p.get("mercado", "") in ("1X2", "Doble oportunidad"):
+        err(donde, "regla dura 28: en Premier, ni «gana» ni «gana o empate» (64 % frente al 74 % de la cuota). Mejor sus remates a puerta o los córners, o nada")
+
+
 # LISTA CERRADA DE MERCADOS (regla dura 21, decisión del usuario del 14/12/2026, desde el 16/12/2026).
 # Con 215 picks: córners (más) +16 %, menos de 2,5 +16 %, gana o empate +7 %, remates a puerta del equipo +20 %;
 # más de 2,5 −13 %, más de 1,5 −11 %, menos de 3,5 −10 %, ambos marcan, gana por 2, empate no válido y tarjetas, peor.
@@ -296,6 +312,7 @@ def main(ruta):
         revisar_nuevas(p, p.get("id"), d.get("fecha", ""))
         revisar_forma(p, p.get("id"), d.get("fecha", ""))
         revisar_sin_creadores(p, p.get("id"), d.get("fecha", ""))
+        revisar_premier(p, p.get("id"), d.get("fecha", ""))
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -504,6 +521,7 @@ def main_semanales(ruta):
             revisar_nuevas(p, donde, s.get("publicado", s.get("desde", "")))
             revisar_forma(p, donde, s.get("publicado", s.get("desde", "")))
             revisar_sin_creadores(p, donde, s.get("publicado", s.get("desde", "")))
+            revisar_premier(p, donde, s.get("publicado", s.get("desde", "")))
             ok, motivo, apta = tipo_permitido(p)
             if not ok or not apta:
                 err(donde, "regla dura 21: solo gana o empate, «X gana», menos de 2,5, córners (más) y remates a puerta del equipo (más)")
