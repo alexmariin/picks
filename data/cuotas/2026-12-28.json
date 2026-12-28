@@ -1,0 +1,649 @@
+{
+  "fecha": "2026-12-28",
+  "nota": "lunes: partidos del 28 al 31/12 para el pick entre semana",
+  "ligas": {
+    "soccer_epl": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Tottenham Hotspur",
+          "visitante": "Brighton and Hove Albion",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.39,
+            "X": 0.284,
+            "1": 0.326,
+            "mas_2.5": 0.528,
+            "menos_2.5": 0.472
+          },
+          "mejor": {
+            "2": 2.59,
+            "X": 3.55,
+            "1": 3.05,
+            "mas_2.5": 1.93,
+            "menos_2.5": 2.09
+          },
+          "mediana": {
+            "2": 2.49,
+            "X": 3.35,
+            "1": 2.85,
+            "mas_2.5": 1.8,
+            "menos_2.5": 1.98
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-29"
+        },
+        {
+          "local": "Hull City",
+          "visitante": "Leeds United",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.268,
+            "2": 0.523,
+            "1": 0.209
+          },
+          "mejor": {
+            "X": 3.75,
+            "2": 1.89,
+            "1": 4.9,
+            "mas_2.5": 2.17,
+            "menos_2.5": 1.81
+          },
+          "mediana": {
+            "X": 3.55,
+            "2": 1.8,
+            "1": 4.4,
+            "mas_2.5": 2.03,
+            "menos_2.5": 1.75
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-29"
+        },
+        {
+          "local": "Everton",
+          "visitante": "Manchester City",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.591,
+            "X": 0.222,
+            "1": 0.187
+          },
+          "mejor": {
+            "2": 1.7,
+            "X": 4.5,
+            "1": 5.5,
+            "mas_2.5": 1.69,
+            "menos_2.5": 2.36
+          },
+          "mediana": {
+            "2": 1.62,
+            "X": 4.25,
+            "1": 5.05,
+            "mas_2.5": 1.6,
+            "menos_2.5": 2.3
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-29"
+        },
+        {
+          "local": "Fulham",
+          "visitante": "Arsenal",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.642,
+            "X": 0.213,
+            "1": 0.145
+          },
+          "mejor": {
+            "2": 1.53,
+            "X": 4.7,
+            "1": 7.4,
+            "mas_2.5": 1.81,
+            "menos_2.5": 2.21
+          },
+          "mediana": {
+            "2": 1.48,
+            "X": 4.46,
+            "1": 6.4,
+            "mas_2.5": 1.72,
+            "menos_2.5": 2.12
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Crystal Palace",
+          "visitante": "Bournemouth",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.279,
+            "2": 0.469,
+            "X": 0.253
+          },
+          "mejor": {
+            "1": 3.7,
+            "2": 2.1,
+            "X": 3.87,
+            "mas_2.5": 1.73,
+            "menos_2.5": 2.32
+          },
+          "mediana": {
+            "1": 3.48,
+            "2": 2.0,
+            "X": 3.7,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.2
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Coventry City",
+          "visitante": "Brentford",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.238,
+            "2": 0.532,
+            "X": 0.23
+          },
+          "mejor": {
+            "1": 4.4,
+            "2": 1.85,
+            "X": 4.21,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.46
+          },
+          "mediana": {
+            "1": 4.05,
+            "2": 1.8,
+            "X": 4.0,
+            "mas_2.5": 1.57,
+            "menos_2.5": 2.36
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Manchester United",
+          "visitante": "Sunderland",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.184,
+            "1": 0.605,
+            "X": 0.211
+          },
+          "mejor": {
+            "2": 5.9,
+            "1": 1.65,
+            "X": 4.6,
+            "mas_2.5": 1.72,
+            "menos_2.5": 2.35
+          },
+          "mediana": {
+            "2": 5.25,
+            "1": 1.58,
+            "X": 4.25,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.23
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Newcastle United",
+          "visitante": "Nottingham Forest",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.451,
+            "X": 0.268,
+            "2": 0.281,
+            "mas_2.5": 0.513,
+            "menos_2.5": 0.487
+          },
+          "mejor": {
+            "1": 2.24,
+            "X": 3.8,
+            "2": 3.65,
+            "mas_2.5": 1.91,
+            "menos_2.5": 2.1
+          },
+          "mediana": {
+            "1": 2.1,
+            "X": 3.55,
+            "2": 3.39,
+            "mas_2.5": 1.79,
+            "menos_2.5": 2.02
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Aston Villa",
+          "visitante": "Liverpool",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.382,
+            "1": 0.373,
+            "X": 0.245
+          },
+          "mejor": {
+            "2": 2.6,
+            "1": 2.7,
+            "X": 4.07,
+            "mas_2.5": 1.43,
+            "menos_2.5": 2.86
+          },
+          "mediana": {
+            "2": 2.41,
+            "1": 2.58,
+            "X": 3.9,
+            "mas_2.5": 1.43,
+            "menos_2.5": 2.85
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Ipswich Town",
+          "visitante": "Chelsea",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.189,
+            "X": 0.207,
+            "2": 0.604
+          },
+          "mejor": {
+            "1": 5.9,
+            "X": 4.7,
+            "2": 1.66,
+            "mas_2.5": 1.55,
+            "menos_2.5": 2.51
+          },
+          "mediana": {
+            "1": 5.05,
+            "X": 4.5,
+            "2": 1.57,
+            "mas_2.5": 1.54,
+            "menos_2.5": 2.43
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        }
+      ]
+    },
+    "soccer_spl": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "Aberdeen",
+          "visitante": "Motherwell",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.265,
+            "2": 0.311,
+            "1": 0.424
+          },
+          "mejor": {
+            "X": 3.65,
+            "2": 3.15,
+            "1": 2.25,
+            "mas_2.5": 1.71,
+            "menos_2.5": 2.2
+          },
+          "mediana": {
+            "X": 3.45,
+            "2": 3.0,
+            "1": 2.16,
+            "mas_2.5": 1.67,
+            "menos_2.5": 2.09
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Dundee United",
+          "visitante": "Celtic",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.198,
+            "1": 0.169,
+            "2": 0.634
+          },
+          "mejor": {
+            "X": 5.3,
+            "1": 6.25,
+            "2": 1.52,
+            "mas_2.5": 1.34,
+            "menos_2.5": 3.05
+          },
+          "mediana": {
+            "X": 4.8,
+            "1": 5.61,
+            "2": 1.45,
+            "mas_2.5": 1.34,
+            "menos_2.5": 3.05
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Rangers",
+          "visitante": "Dundee FC",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.065,
+            "1": 0.832,
+            "X": 0.103
+          },
+          "mejor": {
+            "2": 20.0,
+            "1": 1.16,
+            "X": 9.8,
+            "mas_2.5": 1.27,
+            "menos_2.5": 3.55
+          },
+          "mediana": {
+            "2": 15.5,
+            "1": 1.11,
+            "X": 8.2,
+            "mas_2.5": 1.27,
+            "menos_2.5": 3.55
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Kilmarnock",
+          "visitante": "Falkirk F.C.",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.255,
+            "1": 0.448,
+            "2": 0.296
+          },
+          "mejor": {
+            "X": 3.75,
+            "1": 2.16,
+            "2": 3.45,
+            "mas_2.5": 1.65,
+            "menos_2.5": 2.26
+          },
+          "mediana": {
+            "X": 3.5,
+            "1": 2.08,
+            "2": 3.19,
+            "mas_2.5": 1.61,
+            "menos_2.5": 2.19
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "St Johnstone",
+          "visitante": "Hearts",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.598,
+            "X": 0.214,
+            "1": 0.188
+          },
+          "mejor": {
+            "2": 1.61,
+            "X": 4.5,
+            "1": 5.3,
+            "mas_2.5": 1.53,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "2": 1.57,
+            "X": 4.2,
+            "1": 4.8,
+            "mas_2.5": 1.52,
+            "menos_2.5": 2.4
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        },
+        {
+          "local": "Hibernian",
+          "visitante": "St Mirren",
+          "hora": "20:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.562,
+            "X": 0.231,
+            "2": 0.207
+          },
+          "mejor": {
+            "1": 1.77,
+            "X": 4.12,
+            "2": 4.8,
+            "mas_2.5": 1.68,
+            "menos_2.5": 2.28
+          },
+          "mediana": {
+            "1": 1.65,
+            "X": 3.85,
+            "2": 4.61,
+            "mas_2.5": 1.61,
+            "menos_2.5": 2.15
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        }
+      ]
+    },
+    "soccer_turkey_super_league": {
+      "pedido": "09:04",
+      "partidos": []
+    },
+    "soccer_portugal_primeira_liga": {
+      "pedido": "09:04",
+      "partidos": [
+        {
+          "local": "CS Maritimo",
+          "visitante": "Braga",
+          "hora": "19:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.587,
+            "1": 0.175,
+            "X": 0.239,
+            "mas_2.5": 0.528,
+            "menos_2.5": 0.472
+          },
+          "mejor": {
+            "2": 1.72,
+            "1": 5.8,
+            "X": 4.1,
+            "mas_2.5": 1.86,
+            "menos_2.5": 2.08
+          },
+          "mediana": {
+            "2": 1.65,
+            "1": 5.0,
+            "X": 3.8,
+            "mas_2.5": 1.8,
+            "menos_2.5": 1.97
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-28"
+        },
+        {
+          "local": "Gil Vicente",
+          "visitante": "Arouca",
+          "hora": "19:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.241,
+            "X": 0.288,
+            "1": 0.47
+          },
+          "mejor": {
+            "2": 4.02,
+            "X": 3.45,
+            "1": 2.14,
+            "mas_2.5": 2.2,
+            "menos_2.5": 1.78
+          },
+          "mediana": {
+            "2": 3.6,
+            "X": 3.2,
+            "1": 2.03,
+            "mas_2.5": 2.06,
+            "menos_2.5": 1.7
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-28"
+        },
+        {
+          "local": "FC Porto",
+          "visitante": "Nacional",
+          "hora": "21:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.04,
+            "1": 0.876,
+            "X": 0.084
+          },
+          "mejor": {
+            "2": 30.0,
+            "1": 1.11,
+            "X": 13.5,
+            "mas_2.5": 1.32,
+            "menos_2.5": 3.2
+          },
+          "mediana": {
+            "2": 23.0,
+            "1": 1.08,
+            "X": 10.0,
+            "mas_2.5": 1.32,
+            "menos_2.5": 3.2
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-28"
+        },
+        {
+          "local": "Casa Pia",
+          "visitante": "Famalicão",
+          "hora": "19:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.395,
+            "X": 0.289,
+            "1": 0.316
+          },
+          "mejor": {
+            "2": 2.48,
+            "X": 3.35,
+            "1": 3.15,
+            "mas_2.5": 2.12,
+            "menos_2.5": 1.81
+          },
+          "mediana": {
+            "2": 2.26,
+            "X": 3.21,
+            "1": 2.98,
+            "mas_2.5": 2.01,
+            "menos_2.5": 1.72
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-29"
+        },
+        {
+          "local": "Benfica",
+          "visitante": "Sporting Lisbon",
+          "hora": "21:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.566,
+            "2": 0.211,
+            "X": 0.224
+          },
+          "mejor": {
+            "1": 1.75,
+            "2": 4.75,
+            "X": 4.25,
+            "mas_2.5": 1.52,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "1": 1.67,
+            "2": 4.25,
+            "X": 3.95,
+            "mas_2.5": 1.51,
+            "menos_2.5": 2.35
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-29"
+        },
+        {
+          "local": "Estoril",
+          "visitante": "Alverca",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.366,
+            "2": 0.351,
+            "X": 0.283,
+            "mas_2.5": 0.51,
+            "menos_2.5": 0.49
+          },
+          "mejor": {
+            "1": 2.66,
+            "2": 2.72,
+            "X": 3.45,
+            "mas_2.5": 1.88,
+            "menos_2.5": 1.96
+          },
+          "mediana": {
+            "1": 2.55,
+            "2": 2.55,
+            "X": 3.25,
+            "mas_2.5": 1.83,
+            "menos_2.5": 1.92
+          },
+          "valor_winamax": {},
+          "fecha": "2026-12-30"
+        }
+      ]
+    }
+  }
+}
