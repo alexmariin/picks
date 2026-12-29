@@ -23,7 +23,10 @@
         "favorito_bajas_3_o_mas": false,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "1-1",
+      "dato": "Córners 3-4"
     },
     {
       "id": "eve-mci",
@@ -44,7 +47,10 @@
         "favorito_bajas_3_o_mas": false,
         "pick_contra_favorito": false,
         "copa_con_rotacion": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "0-0",
+      "dato": "Remates a puerta 3-1"
     },
     {
       "id": "hul-lee",
@@ -66,7 +72,9 @@
         "pick_contra_favorito": false,
         "copa_con_rotacion": false,
         "obligado_a_ganar": false
-      }
+      },
+      "resultado": "fallo",
+      "marcador": "0-5"
     }
   ],
   "combinadas": [
@@ -114,7 +122,10 @@
             "pick_contra_favorito": false,
             "copa_con_rotacion": false,
             "cuota_gana_equipo_corners": 3.23
-          }
+          },
+          "resultado": "fallo",
+          "marcador": "1-1",
+          "dato": "Córners 3-4"
         },
         {
           "ref": "eve-mci",
@@ -140,7 +151,10 @@
             "favorito_bajas_3_o_mas": false,
             "pick_contra_favorito": false,
             "copa_con_rotacion": false
-          }
+          },
+          "resultado": "fallo",
+          "marcador": "0-0",
+          "dato": "Córners 4-4"
         }
       ]
     }

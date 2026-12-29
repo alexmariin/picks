@@ -226,6 +226,7 @@ def revisar_sin_creadores(p, donde, fecha):
 #      a 75 % con 31 picks (lección del 19/12 sin mejora en una semana). Sus remates a puerta y córners, 3 de 3 y 4 de 5.
 #      Desde el 28/12/2026.
 PREMIER_DESDE = "2026-12-28"
+PREMIER_SOLO_DESDE = "2026-12-30"
 
 
 def revisar_premier(p, donde, fecha):
@@ -235,6 +236,32 @@ def revisar_premier(p, donde, fecha):
         return
     if p.get("mercado", "") in ("1X2", "Doble oportunidad"):
         err(donde, "regla dura 28: en Premier, ni «gana» ni «gana o empate» (64 % frente al 74 % de la cuota). Mejor sus remates a puerta o los córners, o nada")
+    # Desde el 30/12/2026 se comprueba la regla 28 entera: en Premier, solo córners (más) y remates a puerta del equipo
+    # (hul-lee 29/12, menos de 2,5 en Premier publicado pese a la regla: 0-5).
+    if str(fecha) >= PREMIER_SOLO_DESDE and p.get("mercado", "") not in ("Córners", "Córners por equipo", "Remates a puerta (equipo)"):
+        err(donde, "regla dura 28: en Premier, solo córners (más) o remates a puerta del equipo (más), o nada")
+
+
+# R29: hul-lee 29/12 (menos de 2,5, 0-5; al Hull le faltaban Norton-Cuffy, Coyle y Gourna-Douath), eve-ful 06/12
+#      (menos de 3,5, 2-2; al Everton le faltaban dos defensas) y ang-rcl 28/11 (Angers menos de 1,5, 2-5; al Lens,
+#      dos defensas). Con 2 o más defensas titulares fuera en uno de los dos equipos, nada de «menos goles».
+#      checks.defensas_fuera_max: el número de defensas titulares (y mediocentro defensivo) que le faltan al equipo
+#      que más tiene fuera, contando nombres de checks.bajas. Desde el 30/12/2026.
+MENOS_DEFENSAS_DESDE = "2026-12-30"
+MENOS_DEFENSAS_MAX = 1
+
+
+def revisar_menos_defensas(p, donde, fecha):
+    if str(fecha) < MENOS_DEFENSAS_DESDE:
+        return
+    sel = p.get("seleccion", "").lower()
+    if p.get("mercado", "") not in GOLES or not ("menos de" in sel or "no marca" in sel):
+        return
+    n = (p.get("checks") or {}).get("defensas_fuera_max")
+    if not isinstance(n, int) or isinstance(n, bool):
+        err(donde, "regla dura 29: 'menos goles' sin checks.defensas_fuera_max (defensas titulares fuera del equipo que más tiene, contando nombres)")
+    elif n > MENOS_DEFENSAS_MAX:
+        err(donde, f"regla dura 29: faltan {n} defensas titulares en un equipo: nada de 'menos goles' (hul-lee 0-5, eve-ful 2-2, ang-rcl 2-5)")
 
 
 # LISTA CERRADA DE MERCADOS (regla dura 21, decisión del usuario del 14/12/2026, desde el 16/12/2026).
@@ -313,6 +340,7 @@ def main(ruta):
         revisar_forma(p, p.get("id"), d.get("fecha", ""))
         revisar_sin_creadores(p, p.get("id"), d.get("fecha", ""))
         revisar_premier(p, p.get("id"), d.get("fecha", ""))
+        revisar_menos_defensas(p, p.get("id"), d.get("fecha", ""))
 
     # combinadas: 3-4 picks, sin repetir pick ni partido, sin "la soñadora" (quitada el 10/12/2026)
     vistos_id, vistos_partido = set(), set()
@@ -522,6 +550,7 @@ def main_semanales(ruta):
             revisar_forma(p, donde, s.get("publicado", s.get("desde", "")))
             revisar_sin_creadores(p, donde, s.get("publicado", s.get("desde", "")))
             revisar_premier(p, donde, s.get("publicado", s.get("desde", "")))
+            revisar_menos_defensas(p, donde, s.get("publicado", s.get("desde", "")))
             ok, motivo, apta = tipo_permitido(p)
             if not ok or not apta:
                 err(donde, "regla dura 21: solo gana o empate, «X gana», menos de 2,5, córners (más) y remates a puerta del equipo (más)")
