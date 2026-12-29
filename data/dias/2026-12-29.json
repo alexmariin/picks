@@ -1,0 +1,148 @@
+{
+  "fecha": "2026-12-29",
+  "titulo": "Martes 29 de diciembre · Premier League",
+  "generado": "2026-12-29 09:06",
+  "nota": "Martes de Premier (tres partidos) y Primeira Liga (Benfica-Sporting y Casa Pia-Famalicão). Tres picks y NINGUNA SENCILLA: ninguno pasa con margen lo que da la cuota. En la Premier solo valen córners y remates (regla 28). The Odds API no trae bet365: las cuotas de goles y córners son medianas del mercado; la de los remates del City es ESTIMADA (1 / (prob x 1,10)); la de más de 8,5 córners en el Everton-City es de Winamax (archivo de hoy). Fuera: Benfica-Sporting (no encontré el parte de bajas del Sporting; Benfica o empate paga unos 1,16 y el Benfica gana, 1,60, no llega al 75 %), Casa Pia-Famalicão (sin previas fiables), Championship (no está en la lista de ligas). Otros deportes: hoy no hay nada claro (la Euroliga no tiene horarios confirmados y el tenis empieza el 1 de enero).",
+  "picks": [
+    {
+      "id": "tot-bha",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Tottenham",
+      "visitante": "Brighton",
+      "seleccion": "Más de 8,5 córners en el partido",
+      "mercado": "Córners",
+      "cuota": 1.39,
+      "prob": 0.72,
+      "motivo": "El Tottenham de De Zerbi es el equipo que más córners saca de la Premier: 119 en 17 jornadas (7 por partido) y 8,0 de media en sus 5 últimos en casa. El Brighton saca 94 (5,5 por partido) y 5,3 en sus 10 últimos. Los dos quieren el balón y atacan: el Brighton es 3.º y busca su 4.ª victoria seguida; el Tottenham, 11.º, juega en casa. Sumando las medias salen 12-13 córners; el mercado espera unos 10.",
+      "riesgo": "Pinnacle le da a más de 8,5 un 70 % y la cuota un 72 %: no hay margen claro, por eso no es sencilla (lección del 21/12, ath-bet). Faltan Xavi Simons y quizá Maddison de inicio, y al Brighton, Ferguson y Mitoma (Tzimas, duda). Premier: solo córners o remates (regla 28). Cuota: mediana de 2 casas (The Odds API, sin bet365); mira la real en bet365.",
+      "alternativa": "Tottenham: más de 4,5 córners (unos 68 %, mediana 1,65).",
+      "checks": {
+        "bajas": "Tottenham: Xavi Simons, Savio, Tosin Adarabioyo, Mudryk, Odobert y Dubravka; Maddison, con minutos controlados (quizá suplente); Marmoush, a prueba. Brighton: Dunk, Evan Ferguson, Mitoma, Yalcouye y Zadok Yohanna; Tzimas, duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "eve-mci",
+      "hora": "21:15",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "seleccion": "Manchester City: más de 3,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "El City de Maresca es 2.º con 34 puntos y viene de ganar 1-2 en Newcastle. Saca 5,2 remates a puerta por partido; solo Haaland lleva 30 en 17 jornadas. El Everton es 14.º, viene de perder 0-2 en casa con el Sunderland y no tiene a Grealish (no puede jugar contra el City) ni a Nørgaard. Con el Everton replegado, el City tendrá el balón y llegará mucho. Remates a puerta del equipo va 14 de 14 (pista, poca muestra).",
+      "riesgo": "Si el City marca pronto, puede bajar el ritmo (lección del 20/11: por eso 3,5 y no 4,5). Falta Kovačić. Cuota ESTIMADA (1 / (prob x 1,10)): ni la API ni Winamax dan remates de equipo; mira la real en bet365. Con cuota estimada no llega a lo que da la cuota (regla 23): no es sencilla.",
+      "alternativa": "Más de 8,5 córners en el partido (unos 74 %, Winamax 1,30): los 7 últimos partidos de liga del City pasaron de 8,5.",
+      "checks": {
+        "bajas": "Everton: Grealish (cedido por el City, no puede jugar) y Nørgaard (operado del Aquiles); vuelve Garner tras sanción. Manchester City: Kovačić (lesión); Donnarumma, apto pero puede ir al banquillo.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "hul-lee",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "seleccion": "Menos de 2,5 goles en el partido",
+      "mercado": "Goles totales",
+      "cuota": 1.76,
+      "prob": 0.6,
+      "motivo": "Siete de los nueve partidos del Hull en casa y siete de los nueve del Leeds fuera se quedaron en menos de 2,5. Ninguno está obligado a ganar: el Leeds es 6.º con 27 puntos y el Hull, 9.º con 25. El Hull empató 1-1 con el Liverpool y el Leeds perdió 2-0 en Villa Park. El Leeds llega a menos de 5,5 córners en sus 7 últimos fuera: ataca poco lejos de casa.",
+      "riesgo": "Al Hull le faltan Gourna-Douath y Norton-Cuffy (sancionados) y Coyle: con la defensa tocada, el Leeds puede marcar más. Es un 60 % justo (la cuota da 57 %). Cuota: mediana del mercado (The Odds API, sin bet365).",
+      "alternativa": "Leeds o empate (unos 75 %, cuota unos 1,22): no llega a 1,25.",
+      "checks": {
+        "bajas": "Hull: Gourna-Douath y Norton-Cuffy (sancionados) y Coyle (conmoción); Nobel Mendy y Giles, dudas. Leeds: Aaronson y Mateo Joseph; Stach y Gudmundsson, dudas; vuelve Ampadu de sanción.",
+        "faltan_9_o_creador": "ninguno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false,
+        "obligado_a_ganar": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Los tres picks de la Premier: córners, remates a puerta y menos de 2,5. Cuota aproximada 3,08.",
+      "picks": [
+        "tot-bha",
+        "eve-mci",
+        "hul-lee"
+      ]
+    }
+  ],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": [
+    {
+      "id": "premier",
+      "nombre": "La soñadora: dos por partido",
+      "descripcion": "Cuota aproximada unos 4,9 (producto de las cuatro). Es un capricho de cantidad mínima; las dos del mismo partido se juegan con «Crear apuesta» de bet365.",
+      "selecciones": [
+        {
+          "ref": "tot-bha",
+          "tipo": "clasica"
+        },
+        {
+          "id": "tot-bha-es",
+          "tipo": "especial",
+          "hora": "20:30",
+          "competicion": "Premier League · Jornada 18",
+          "local": "Tottenham",
+          "visitante": "Brighton",
+          "seleccion": "Tottenham: más de 4,5 córners",
+          "mercado": "Córners por equipo",
+          "cuota": 1.65,
+          "prob": 0.68,
+          "motivo": "Miré córners por equipo, quién saca más (Tottenham 1,70 en Winamax), remates y tarjetas. Lo más claro: el Tottenham saca 7 córners por partido (el que más de la Premier) y 8,0 en sus 5 últimos en casa. No es favorito (gana a 3,23), así que irá empatado o por detrás buena parte del partido (regla 25).",
+          "riesgo": "Sin Xavi Simons y con Maddison quizá suplente. Si se adelanta pronto, el Brighton tendrá el balón. Cuota: mediana de una casa (The Odds API).",
+          "alternativa": "Tottenham saca más córners (unos 58 %, Winamax 1,70).",
+          "checks": {
+            "bajas": "Tottenham: Xavi Simons, Savio, Tosin Adarabioyo, Mudryk, Odobert y Dubravka; Maddison, con minutos controlados (quizá suplente); Marmoush, a prueba. Brighton: Dunk, Evan Ferguson, Mitoma, Yalcouye y Zadok Yohanna; Tzimas, duda.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "pick_contra_favorito": false,
+            "copa_con_rotacion": false,
+            "cuota_gana_equipo_corners": 3.23
+          }
+        },
+        {
+          "ref": "eve-mci",
+          "tipo": "clasica"
+        },
+        {
+          "id": "eve-mci-es",
+          "tipo": "especial",
+          "hora": "21:15",
+          "competicion": "Premier League · Jornada 18",
+          "local": "Everton",
+          "visitante": "Manchester City",
+          "seleccion": "Más de 8,5 córners en el partido",
+          "mercado": "Córners",
+          "cuota": 1.3,
+          "prob": 0.74,
+          "motivo": "Miré córners (totales y por equipo), remates de jugador (Haaland a puerta, 1,15: no llega a 1,25) y tarjetas. Lo más sólido: los 7 últimos partidos de liga del City pasaron de 8,5 córners y el Everton saca al menos 4 en 9 de sus 10 últimos en casa.",
+          "riesgo": "Si el City gana cómodo, baja el ritmo. Cuota de Winamax (no de bet365).",
+          "alternativa": "Everton: más de 3,5 córners (unos 66 %, 1,52 según Scores24).",
+          "checks": {
+            "bajas": "Everton: Grealish (cedido por el City, no puede jugar) y Nørgaard (operado del Aquiles); vuelve Garner tras sanción. Manchester City: Kovačić (lesión); Donnarumma, apto pero puede ir al banquillo.",
+            "faltan_9_o_creador": "uno",
+            "favorito_bajas_3_o_mas": false,
+            "pick_contra_favorito": false,
+            "copa_con_rotacion": false
+          }
+        }
+      ]
+    }
+  ]
+}

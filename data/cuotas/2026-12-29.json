@@ -1,0 +1,384 @@
+{
+  "fecha": "2026-12-29",
+  "ligas": {
+    "soccer_epl": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Tottenham Hotspur",
+          "visitante": "Brighton and Hove Albion",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.293,
+            "2": 0.429,
+            "X": 0.278,
+            "menos_2.5": 0.46,
+            "mas_2.5": 0.54
+          },
+          "mejor": {
+            "1": 3.4,
+            "2": 2.37,
+            "X": 3.55,
+            "menos_2.5": 2.14,
+            "mas_2.5": 1.87
+          },
+          "mediana": {
+            "1": 3.23,
+            "2": 2.25,
+            "X": 3.45,
+            "menos_2.5": 2.02,
+            "mas_2.5": 1.8
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Hull City",
+          "visitante": "Leeds United",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.529,
+            "1": 0.203,
+            "X": 0.268
+          },
+          "mejor": {
+            "2": 1.87,
+            "1": 5.1,
+            "X": 3.8,
+            "menos_2.5": 1.83,
+            "mas_2.5": 2.14
+          },
+          "mediana": {
+            "2": 1.8,
+            "1": 4.7,
+            "X": 3.55,
+            "menos_2.5": 1.76,
+            "mas_2.5": 2.08
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Everton",
+          "visitante": "Manchester City",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.185,
+            "X": 0.223,
+            "2": 0.593
+          },
+          "mejor": {
+            "1": 5.8,
+            "X": 4.6,
+            "2": 1.67,
+            "menos_2.5": 2.56,
+            "mas_2.5": 1.65
+          },
+          "mediana": {
+            "1": 5.2,
+            "X": 4.3,
+            "2": 1.6,
+            "menos_2.5": 2.37,
+            "mas_2.5": 1.58
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_portugal_primeira_liga": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Casa Pia",
+          "visitante": "Famalicão",
+          "hora": "19:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.333,
+            "2": 0.369,
+            "X": 0.298
+          },
+          "mejor": {
+            "1": 3.0,
+            "2": 2.66,
+            "X": 3.35,
+            "menos_2.5": 1.79,
+            "mas_2.5": 2.22
+          },
+          "mediana": {
+            "1": 2.8,
+            "2": 2.45,
+            "X": 3.17,
+            "menos_2.5": 1.7,
+            "mas_2.5": 2.05
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Benfica",
+          "visitante": "Sporting Lisbon",
+          "hora": "21:45",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.586,
+            "X": 0.229,
+            "2": 0.184
+          },
+          "mejor": {
+            "1": 1.68,
+            "X": 4.4,
+            "2": 5.5,
+            "menos_2.5": 2.52,
+            "mas_2.5": 1.49
+          },
+          "mediana": {
+            "1": 1.6,
+            "X": 4.1,
+            "2": 4.8,
+            "menos_2.5": 2.45,
+            "mas_2.5": 1.47
+          },
+          "valor_winamax": {}
+        }
+      ]
+    }
+  },
+  "extra": [
+    {
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton and Hove Albion",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Brighton and Hove Albion",
+            "linea": 4.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.85,
+            "mejor": 1.85,
+            "pinnacle_justa": 0.508,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Brighton and Hove Albion",
+            "linea": 4.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.91,
+            "mejor": 1.91,
+            "pinnacle_justa": 0.492,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Tottenham Hotspur",
+            "linea": 4.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.65,
+            "mejor": 1.65,
+            "pinnacle_justa": 0.566,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Tottenham Hotspur",
+            "linea": 4.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.15,
+            "mejor": 2.15,
+            "pinnacle_justa": 0.434,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.2,
+            "mejor": 1.2,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 3.6,
+            "mejor": 3.6,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.39,
+            "mejor": 1.41,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.67,
+            "mejor": 2.68,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.48,
+            "mejor": 1.48,
+            "pinnacle_justa": 0.634,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.56,
+            "mejor": 2.56,
+            "pinnacle_justa": 0.366,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.68,
+            "mejor": 1.68,
+            "pinnacle_justa": 0.565,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.06,
+            "mejor": 2.18,
+            "pinnacle_justa": 0.435,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.86,
+            "mejor": 1.86,
+            "pinnacle_justa": 0.514,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.97,
+            "mejor": 1.97,
+            "pinnacle_justa": 0.486,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.06,
+            "mejor": 2.07,
+            "pinnacle_justa": 0.461,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.68,
+            "mejor": 1.76,
+            "pinnacle_justa": 0.539,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.35,
+            "mejor": 2.35,
+            "pinnacle_justa": 0.401,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.57,
+            "mejor": 1.57,
+            "pinnacle_justa": 0.599,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.5,
+            "mejor": 2.5,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.4,
+            "mejor": 1.4,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    }
+  ]
+}
