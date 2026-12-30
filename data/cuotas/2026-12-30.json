@@ -1,0 +1,889 @@
+{
+  "fecha": "2026-12-30",
+  "ligas": {
+    "soccer_epl": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Fulham",
+          "visitante": "Arsenal",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "X": 0.226,
+            "2": 0.624,
+            "1": 0.149,
+            "mas_2.5": 0.497,
+            "menos_2.5": 0.503
+          },
+          "mejor": {
+            "X": 4.5,
+            "2": 1.56,
+            "1": 7.2,
+            "mas_2.5": 1.98,
+            "menos_2.5": 2.0
+          },
+          "mediana": {
+            "X": 4.2,
+            "2": 1.52,
+            "1": 6.4,
+            "mas_2.5": 1.89,
+            "menos_2.5": 1.92
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Crystal Palace",
+          "visitante": "Bournemouth",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.486,
+            "1": 0.255,
+            "X": 0.258
+          },
+          "mejor": {
+            "2": 2.06,
+            "1": 3.86,
+            "X": 3.85,
+            "mas_2.5": 1.81,
+            "menos_2.5": 2.2
+          },
+          "mediana": {
+            "2": 1.98,
+            "1": 3.65,
+            "X": 3.65,
+            "mas_2.5": 1.71,
+            "menos_2.5": 2.08
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Coventry City",
+          "visitante": "Brentford",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "2": 0.553,
+            "1": 0.215,
+            "X": 0.232
+          },
+          "mejor": {
+            "2": 1.79,
+            "1": 4.8,
+            "X": 4.35,
+            "mas_2.5": 1.66,
+            "menos_2.5": 2.42
+          },
+          "mediana": {
+            "2": 1.74,
+            "1": 4.5,
+            "X": 4.1,
+            "mas_2.5": 1.59,
+            "menos_2.5": 2.33
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Manchester United",
+          "visitante": "Sunderland",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.602,
+            "X": 0.222,
+            "2": 0.177
+          },
+          "mejor": {
+            "1": 1.63,
+            "X": 4.6,
+            "2": 6.1,
+            "mas_2.5": 1.79,
+            "menos_2.5": 2.25
+          },
+          "mediana": {
+            "1": 1.57,
+            "X": 4.25,
+            "2": 5.4,
+            "mas_2.5": 1.69,
+            "menos_2.5": 2.11
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Newcastle United",
+          "visitante": "Nottingham Forest",
+          "hora": "20:30",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.46,
+            "2": 0.269,
+            "X": 0.271,
+            "mas_2.5": 0.509,
+            "menos_2.5": 0.491
+          },
+          "mejor": {
+            "1": 2.14,
+            "2": 3.8,
+            "X": 3.7,
+            "mas_2.5": 1.92,
+            "menos_2.5": 2.06
+          },
+          "mediana": {
+            "1": 2.06,
+            "2": 3.59,
+            "X": 3.5,
+            "mas_2.5": 1.85,
+            "menos_2.5": 1.97
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Aston Villa",
+          "visitante": "Liverpool",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.386,
+            "2": 0.372,
+            "X": 0.242
+          },
+          "mejor": {
+            "1": 2.62,
+            "2": 2.7,
+            "X": 4.06,
+            "mas_2.5": 1.39,
+            "menos_2.5": 3.03
+          },
+          "mediana": {
+            "1": 2.5,
+            "2": 2.6,
+            "X": 3.85,
+            "mas_2.5": 1.39,
+            "menos_2.5": 3.01
+          },
+          "valor_winamax": {}
+        },
+        {
+          "local": "Ipswich Town",
+          "visitante": "Chelsea",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.19,
+            "X": 0.236,
+            "2": 0.575
+          },
+          "mejor": {
+            "1": 5.4,
+            "X": 4.26,
+            "2": 1.71,
+            "mas_2.5": 1.82,
+            "menos_2.5": 2.2
+          },
+          "mediana": {
+            "1": 5.0,
+            "X": 4.05,
+            "2": 1.67,
+            "mas_2.5": 1.73,
+            "menos_2.5": 2.09
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_italy_serie_a": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_portugal_primeira_liga": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Estoril",
+          "visitante": "Alverca",
+          "hora": "21:15",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.377,
+            "X": 0.283,
+            "2": 0.34,
+            "mas_2.5": 0.512,
+            "menos_2.5": 0.488
+          },
+          "mejor": {
+            "1": 2.68,
+            "X": 3.45,
+            "2": 2.9,
+            "mas_2.5": 1.94,
+            "menos_2.5": 2.02
+          },
+          "mediana": {
+            "1": 2.48,
+            "X": 3.3,
+            "2": 2.65,
+            "mas_2.5": 1.83,
+            "menos_2.5": 1.9
+          },
+          "valor_winamax": {}
+        }
+      ]
+    }
+  },
+  "extra": [
+    {
+      "local": "Fulham",
+      "visitante": "Arsenal",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Arsenal",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.88,
+            "mejor": 1.88,
+            "pinnacle_justa": 0.501,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Arsenal",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.89,
+            "mejor": 1.89,
+            "pinnacle_justa": 0.499,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Fulham",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.81,
+            "mejor": 1.81,
+            "pinnacle_justa": 0.519,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Fulham",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.95,
+            "mejor": 1.95,
+            "pinnacle_justa": 0.481,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.25,
+            "mejor": 1.25,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 3.25,
+            "mejor": 3.25,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.49,
+            "mejor": 1.5,
+            "pinnacle_justa": 0.627,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.44,
+            "mejor": 2.52,
+            "pinnacle_justa": 0.373,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.63,
+            "mejor": 1.63,
+            "pinnacle_justa": 0.58,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.25,
+            "mejor": 2.25,
+            "pinnacle_justa": 0.42,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.8,
+            "mejor": 1.86,
+            "pinnacle_justa": 0.514,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.9,
+            "mejor": 1.97,
+            "pinnacle_justa": 0.486,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.07,
+            "mejor": 2.07,
+            "pinnacle_justa": 0.458,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.75,
+            "mejor": 1.75,
+            "pinnacle_justa": 0.542,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.26,
+            "mejor": 2.29,
+            "pinnacle_justa": 0.411,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.57,
+            "mejor": 1.6,
+            "pinnacle_justa": 0.589,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.75,
+            "mejor": 2.75,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.33,
+            "mejor": 1.33,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    },
+    {
+      "local": "Aston Villa",
+      "visitante": "Liverpool",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Aston Villa",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.1,
+            "mejor": 2.1,
+            "pinnacle_justa": 0.446,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Aston Villa",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.69,
+            "mejor": 1.69,
+            "pinnacle_justa": 0.554,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Liverpool",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.98,
+            "mejor": 1.98,
+            "pinnacle_justa": 0.475,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Liverpool",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.79,
+            "mejor": 1.79,
+            "pinnacle_justa": 0.525,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.25,
+            "mejor": 1.25,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 3.25,
+            "mejor": 3.25,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.46,
+            "mejor": 1.48,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.46,
+            "mejor": 2.47,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 2
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.56,
+            "mejor": 1.56,
+            "pinnacle_justa": 0.604,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.38,
+            "mejor": 2.38,
+            "pinnacle_justa": 0.396,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.75,
+            "mejor": 1.76,
+            "pinnacle_justa": 0.543,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.95,
+            "mejor": 2.08,
+            "pinnacle_justa": 0.457,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.96,
+            "mejor": 1.96,
+            "pinnacle_justa": 0.488,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.87,
+            "mejor": 1.87,
+            "pinnacle_justa": 0.512,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.17,
+            "mejor": 2.18,
+            "pinnacle_justa": 0.435,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.61,
+            "mejor": 1.68,
+            "pinnacle_justa": 0.565,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 12.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.51,
+            "mejor": 2.51,
+            "pinnacle_justa": 0.374,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 12.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.5,
+            "mejor": 1.5,
+            "pinnacle_justa": 0.626,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 12.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.6,
+            "mejor": 2.6,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 12.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.38,
+            "mejor": 1.38,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    },
+    {
+      "local": "Manchester United",
+      "visitante": "Sunderland",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Manchester United",
+            "linea": 6.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.11,
+            "mejor": 2.11,
+            "pinnacle_justa": 0.443,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Manchester United",
+            "linea": 6.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.68,
+            "mejor": 1.68,
+            "pinnacle_justa": 0.557,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Sunderland",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.09,
+            "mejor": 2.09,
+            "pinnacle_justa": 0.447,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Sunderland",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.69,
+            "mejor": 1.69,
+            "pinnacle_justa": 0.553,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.25,
+            "mejor": 1.25,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 3.25,
+            "mejor": 3.25,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.49,
+            "mejor": 1.5,
+            "pinnacle_justa": 0.626,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.46,
+            "mejor": 2.51,
+            "pinnacle_justa": 0.374,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.65,
+            "mejor": 1.65,
+            "pinnacle_justa": 0.575,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.23,
+            "mejor": 2.23,
+            "pinnacle_justa": 0.425,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.79,
+            "mejor": 1.9,
+            "pinnacle_justa": 0.504,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.92,
+            "mejor": 1.93,
+            "pinnacle_justa": 0.496,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.14,
+            "mejor": 2.14,
+            "pinnacle_justa": 0.443,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.7,
+            "mejor": 1.7,
+            "pinnacle_justa": 0.557,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.24,
+            "mejor": 2.39,
+            "pinnacle_justa": 0.393,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.55,
+            "mejor": 1.58,
+            "pinnacle_justa": 0.607,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.75,
+            "mejor": 2.75,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.33,
+            "mejor": 1.33,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    }
+  ]
+}

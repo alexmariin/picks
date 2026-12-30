@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-30",
+  "titulo": "Miércoles 30 de diciembre · Premier League",
+  "generado": "2026-12-30 09:40",
+  "nota": "Jornada 18 de la Premier (siete partidos) y Estoril-Alverca en Portugal. Tres picks, los tres de remates a puerta del equipo, y NINGUNA SENCILLA: sus cuotas son estimadas y con la fórmula nunca llegan a lo que da la cuota (regla 23). En la Premier solo valen córners y remates a puerta (regla 28). Fuera: los córners del partido (en Fulham-Arsenal, Villa-Liverpool y United-Sunderland la cuota pide más de lo que da Pinnacle sin margen: lección del 29/12), Coventry-Brentford, Palace-Bournemouth y Newcastle-Forest (nada claro de la lista) y Estoril-Alverca (sin previas fiables). Cuotas: The Odds API no trae bet365; las de remates son ESTIMADAS (1 / (prob x 1,10)): mira la real en bet365. No hay archivo de Winamax hoy. Sin soñadora: ninguna especial era lo bastante sólida. Otros deportes: nada. Hay Euroliga (Efes-Barça y ASVEL-Olympiacos), pero no encontré cuotas ni partes de bajas fiables (la API no trae la Euroliga); el tenis empieza el 1 de enero.",
+  "picks": [
+    {
+      "id": "mun-sun",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Manchester United",
+      "visitante": "Sunderland",
+      "seleccion": "Manchester United: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.36,
+      "prob": 0.67,
+      "motivo": "El United de Pochettino es el que más remata a puerta de la Premier: 95 en 17 jornadas (5,6 por partido) y ha hecho 3 o más en los 17. El Sunderland es el que menos remata (56) y llega sin Xhaka, Brobbey ni Angulo (sancionado). El United viene de ganar en casa al Forest y juega en Old Trafford como favorito claro (1,57). Remates a puerta del equipo va 14 de 15 (pista, poca muestra).",
+      "riesgo": "Le faltan Sesko (lleva semanas fuera; las medias ya están hechas sin él), De Ligt, Lisandro Martínez, Dorgu y Baleba; Cunha, 50/50 por enfermedad, y Mount, en duda. Si marca pronto puede bajar el ritmo: por eso 4,5 y no 5,5. Cuota ESTIMADA (1 / (prob x 1,10)): ni la API ni Winamax dan remates de equipo; mira la real en bet365. Con cuota estimada no llega a lo que da la cuota (regla 23): no es sencilla.",
+      "alternativa": "Más de 8,5 córners en el partido (unos 64 %, mediana 1,49; Pinnacle sin margen da 63 %, menos que la cuota: lección del 29/12).",
+      "checks": {
+        "bajas": "Manchester United: Sesko, De Ligt, Lisandro Martínez, Dorgu, Baleba y Meunier; Cunha (enfermedad y golpe, 50/50) y Mount, en duda. Sunderland: Xhaka y Brobbey (lesión), Angulo (sanción); Le Fee, duda; Alderete, sin ritmo.",
+        "faltan_9_o_creador": "los dos",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "ful-ars",
+      "hora": "20:30",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Fulham",
+      "visitante": "Arsenal",
+      "seleccion": "Arsenal: más de 3,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.34,
+      "prob": 0.68,
+      "motivo": "El Arsenal es líder (38 puntos) y saca 4,4 remates a puerta por partido (75 en 17). El Fulham de Arbeloa es 18.º, tiene el peor ataque de la liga (15 goles) y llega hundido: tres derrotas seguidas por 0-9 en total, con el 0-4 del Brighton en casa en Boxing Day. Ha perdido 4 de sus 5 últimos en casa y encaja pronto. El Arsenal es favorito claro (1,52) y querrá resarcirse del 1-1 con el Palace.",
+      "riesgo": "Falta Saka, su mejor creador. Lección del 29/12 (eve-mci): con el favorito visitante, línea como mucho 3,5 y solo si el local se repliega; el Fulham necesita puntos y puede salir, pero no ha marcado en sus tres últimos. Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365. No es sencilla (regla 23).",
+      "alternativa": "Más de 8,5 córners en el partido (unos 62 %, mediana 1,49; Pinnacle da 63 %, por debajo de la cuota).",
+      "checks": {
+        "bajas": "Arsenal: Saka (lesión); Lewis-Skelly, fuera por decisión técnica; Timber, recuperado. Fulham: ninguna relevante (vuelven Robinson y Shea Charles tras sanción).",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "ips-che",
+      "hora": "21:15",
+      "competicion": "Premier League · Jornada 18",
+      "local": "Ipswich",
+      "visitante": "Chelsea",
+      "seleccion": "Chelsea: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.47,
+      "prob": 0.62,
+      "motivo": "El Chelsea de Xabi Alonso es de los que más remata a puerta (5,6-5,7 por partido; 14,4 remates) y viene de ganar 1-3 en Coventry. El Ipswich, en descenso con 13 puntos, remata 10,8 y concede mucho; le faltan Furlong y Palacios. El Chelsea es favorito fuera (1,67) y tendrá el balón.",
+      "riesgo": "João Pedro (hat-trick en Coventry) se tocó la rodilla: puede descansar. Faltan Reece James, Hato y Palestra. Fuera de casa la media baja un poco: por eso la prob es solo 0,62. Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365. No es sencilla (regla 23).",
+      "alternativa": "Chelsea: más de 3,5 remates a puerta (unos 74 %, pero la cuota estimada no llega a 1,25).",
+      "checks": {
+        "bajas": "Chelsea: Reece James, Hato y Palestra (lesión); João Pedro, duda (rodilla); vuelve Colwill tras sanción. Ipswich: Furlong y Palacios (lesión).",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": true,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [
+    {
+      "id": "equilibrada",
+      "nombre": "La equilibrada",
+      "descripcion": "Los tres picks de remates a puerta de la Premier (United, Arsenal y Chelsea). Cuota aproximada 2,68 (estimada).",
+      "picks": [
+        "mun-sun",
+        "ful-ars",
+        "ips-che"
+      ]
+    }
+  ],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}
