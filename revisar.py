@@ -208,6 +208,7 @@ def revisar_forma(p, donde, fecha):
 #      antes bet-com-es 09/12 (remates a puerta del partido, 3) y bet-com 09/12 / bet-ray 28/11 (goles).
 #      Sin creador o 9 en los DOS equipos tampoco hay volumen de córners del partido. Desde el 22/12/2026.
 SIN_CREADORES_DESDE = "2026-12-22"
+SIN_CREADORES_EQUIPO_DESDE = "2026-12-31"
 
 
 def revisar_sin_creadores(p, donde, fecha):
@@ -219,6 +220,11 @@ def revisar_sin_creadores(p, donde, fecha):
     sel = p.get("seleccion", "").lower()
     if p.get("mercado", "") == "Córners" and "más de" in sel and ":" not in sel:
         err(donde, "regla dura 27: a los DOS equipos les falta su 9 o su creador: nada de «más córners» del partido (ath-bet 21/12, 8 córners)")
+    # R30: mun-sun 30/12 (United más de 4,5 remates a puerta, 4; sin Sesko y con Cunha y Mount tocados; Sunderland sin
+    #      Xhaka ni Brobbey). Es la causa de la regla 27 (bet-com-es 09/12, ath-bet 21/12) en otro mercado: sin 9 o creador
+    #      en los DOS equipos, tampoco remates a puerta de un equipo ni córners de un equipo. Desde el 31/12/2026.
+    if str(fecha) >= SIN_CREADORES_EQUIPO_DESDE and p.get("mercado", "") in ("Remates a puerta (equipo)", "Córners por equipo"):
+        err(donde, "regla dura 30: a los DOS equipos les falta su 9 o su creador: nada de remates a puerta ni córners de un equipo (mun-sun 30/12, 4 a puerta con 4,5)")
 
 
 # R28: mun-for 27/12 (Nottingham Forest o empate, 2-0) y bre-new 19/12 (Brentford o empate, 1-4); antes new-sun 06/12.
