@@ -117,15 +117,15 @@ _Actualizado con 247 picks cerrados (de 2026-11-12 a 2026-12-30)._
 | Doble oportunidad | 47 | 37 | 79% | 72% | 78% | +0.64 u (+1%) |
 | 1X2 | 35 | 28 | 80% | 69% | 76% | +2.34 u (+7%) |
 | Goles por equipo | 19 | 13 | 68% | 69% | 75% | -1.82 u (-10%) |
-| Remates a puerta (equipo) | 18 | 16 | 89% | 71% | 78% | +2.61 u (+15%) |
 | Córners | 18 | 12 | 67% | 66% | 72% | -1.36 u (-8%) |
+| Remates a puerta (equipo) | 18 | 16 | 89% | 71% | 78% | +2.61 u (+15%) |
 | Ambos marcan | 9 | 5 | 56% | 61% | 63% | -0.90 u (-10%) |
 | Empate no válido | 6 | 3 | 50% | 67% | 73% | -1.74 u (-29%) |
 | Handicap | 6 | 3 | 50% | 66% | 68% | -1.52 u (-25%) |
 | Córners por equipo | 5 | 3 | 60% | 69% | 75% | -1.00 u (-20%) |
 | Tarjetas | 5 | 2 | 40% | 67% | 74% | -2.30 u (-46%) |
-| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
 | Hándicap de córners | 1 | 1 | 100% | 70% | 67% | +0.49 u (+49%) |
+| Remates a puerta (jugador) | 1 | 0 | 0% | 80% | 88% | -1.00 u (-100%) |
 
 ### Por cuota
 | Grupo | Picks | Aciertos | % real | % que dije | % que daba la cuota | Neto a 1 u por pick |

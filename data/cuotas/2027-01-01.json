@@ -1,0 +1,263 @@
+{
+  "fecha": "2027-01-01",
+  "ligas": {
+    "soccer_epl": {
+      "pedido": "09:03",
+      "partidos": [
+        {
+          "local": "Leeds United",
+          "visitante": "Everton",
+          "hora": "21:00",
+          "casa": "bet365",
+          "winamax": {},
+          "pinnacle_justa": {
+            "1": 0.523,
+            "X": 0.272,
+            "2": 0.206
+          },
+          "mejor": {
+            "1": 1.9,
+            "X": 3.7,
+            "2": 5.0,
+            "menos_2.5": 1.77,
+            "mas_2.5": 2.23
+          },
+          "mediana": {
+            "1": 1.83,
+            "X": 3.52,
+            "2": 4.6,
+            "menos_2.5": 1.71,
+            "mas_2.5": 2.12
+          },
+          "valor_winamax": {}
+        }
+      ]
+    },
+    "soccer_spain_la_liga": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_italy_serie_a": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_spl": {
+      "pedido": "09:03",
+      "partidos": []
+    },
+    "soccer_france_ligue_one": {
+      "pedido": "09:03",
+      "partidos": []
+    }
+  },
+  "extra": [
+    {
+      "local": "Leeds United",
+      "visitante": "Everton",
+      "mercados": {
+        "alternate_team_totals_corners": [
+          {
+            "equipo": "Everton",
+            "linea": 3.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.76,
+            "mejor": 1.76,
+            "pinnacle_justa": 0.532,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Everton",
+            "linea": 3.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.0,
+            "mejor": 2.0,
+            "pinnacle_justa": 0.468,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Leeds United",
+            "linea": 5.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.84,
+            "mejor": 1.84,
+            "pinnacle_justa": 0.512,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "Leeds United",
+            "linea": 5.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.93,
+            "mejor": 1.93,
+            "pinnacle_justa": 0.488,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ],
+        "alternate_totals_corners": [
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.24,
+            "mejor": 1.24,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 7.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 3.3,
+            "mejor": 3.3,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.47,
+            "mejor": 1.48,
+            "pinnacle_justa": 0.638,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 8.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.48,
+            "mejor": 2.59,
+            "pinnacle_justa": 0.362,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.6,
+            "mejor": 1.6,
+            "pinnacle_justa": 0.592,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 2.32,
+            "mejor": 2.32,
+            "pinnacle_justa": 0.408,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 1.78,
+            "mejor": 1.82,
+            "pinnacle_justa": 0.525,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 9.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.93,
+            "mejor": 2.01,
+            "pinnacle_justa": 0.475,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.04,
+            "mejor": 2.04,
+            "pinnacle_justa": 0.466,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.0,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.78,
+            "mejor": 1.78,
+            "pinnacle_justa": 0.534,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.22,
+            "mejor": 2.27,
+            "pinnacle_justa": 0.415,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 10.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.59,
+            "mejor": 1.61,
+            "pinnacle_justa": 0.585,
+            "valor_winamax": null,
+            "casas": 3
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Over",
+            "winamax": null,
+            "mediana": 2.7,
+            "mejor": 2.7,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          },
+          {
+            "equipo": "",
+            "linea": 11.5,
+            "opcion": "Under",
+            "winamax": null,
+            "mediana": 1.35,
+            "mejor": 1.35,
+            "pinnacle_justa": null,
+            "valor_winamax": null,
+            "casas": 1
+          }
+        ]
+      }
+    }
+  ]
+}
