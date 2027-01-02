@@ -1,0 +1,54 @@
+{
+  "fecha": "2027-01-02",
+  "titulo": "Sábado 2 de enero · Premier League y LaLiga",
+  "generado": "2027-01-02 09:55",
+  "nota": "Primer sábado de 2027: 7 partidos de Premier, 4 de LaLiga, 5 de Serie A, 5 de Ligue 1 y 4 de Escocia. Solo dos picks, los dos de remates a puerta del equipo, y NINGUNA SENCILLA: sus cuotas son estimadas (1 / (prob x 1,10)) y con la fórmula nunca llegan a lo que da la cuota (regla 23). Sin combinadas: no hay tres picks sólidos. Fuera: Cagliari-Genoa, menos de 2,5 (el Cagliari no tiene a Mina ni a Kofler: regla 29); Liverpool-Coventry (al Liverpool le faltan Ekitiké, Van Dijk y Bradley, y al Coventry, Haji Wright: posible «los dos» de la regla 30); Roma-Frosinone (la Roma ha ganado 1 de sus 5 últimos: regla 26); los córners del Arsenal-Ipswich y del Liverpool-Coventry (Pinnacle sin margen da menos que la cuota: lección del 29/12); Real Sociedad, Atlético, Toulouse y Hearts (su gana o empate paga menos de 1,25 y su victoria no llega al 75 %), y el resto (nada claro de la lista cerrada; en Premier solo valen córners y remates, regla 28). Cuotas: The Odds API no trae bet365 hoy; las de remates son ESTIMADAS: mira la real en bet365. No hay archivo de Winamax hoy. Sin soñadora: ninguna especial era lo bastante sólida. Otros deportes: nada (la API no trae tenis ni Euroliga y no encontré cuotas fiables).",
+  "picks": [
+    {
+      "id": "ars-ips",
+      "hora": "16:00",
+      "competicion": "Premier League · Jornada 19",
+      "local": "Arsenal",
+      "visitante": "Ipswich Town",
+      "seleccion": "Arsenal: más de 4,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "El Arsenal es favorito clarísimo en casa (1,16) y saca unos 5,3 remates a puerta por partido; los modelos de las previas esperan 7,4 contra un Ipswich de abajo que saca solo 3,2 y 3,1 córners por partido. El Ipswich llega tocado: perdió 4-0 en casa con el Chelsea, tiene entrenador interino (Aluko) y le faltan Lukic, Furlong y Palacios. Remates a puerta del equipo va 16 de 18 (pista, poca muestra).",
+      "riesgo": "Falta Saka (cuádriceps; como mucho, suplente) y Arteta puede rotar. Si marca pronto puede bajar el ritmo (lección del 20/11): por eso 4,5 y no 5,5. Cuota ESTIMADA (1 / (prob x 1,10)): ni la API ni Winamax dan remates de equipo; mira la real en bet365. No es sencilla (regla 23).",
+      "alternativa": "Más de 8,5 córners en el partido (unos 64 %, mediana 1,44; Pinnacle sin margen da un 67 % y la cuota pide un 69 %: lección del 29/12).",
+      "checks": {
+        "bajas": "Arsenal: Saka (cuádriceps, duda; no saldría de inicio); Kepa, duda por motivos familiares. Ipswich: Lukic (isquiotibiales), Furlong (rodilla) y Palacios (muslo).",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    },
+    {
+      "id": "esp-bar",
+      "hora": "21:00",
+      "competicion": "LaLiga · Jornada 18",
+      "local": "Espanyol",
+      "visitante": "Barcelona",
+      "seleccion": "Barcelona: más de 5,5 remates a puerta",
+      "mercado": "Remates a puerta (equipo)",
+      "cuota": 1.26,
+      "prob": 0.72,
+      "motivo": "El Barça es líder y el equipo que más remata a puerta de LaLiga: 146 en la temporada (8,1 por partido) y 8,8 en sus cinco últimas jornadas. El Espanyol solo ha hecho 63 y llega sin Calatrava ni Moscardó, con Edu Expósito y Kike García en duda. El Barça es favorito claro (1,19) y las previas esperan un 0-3 o un 1-3.",
+      "riesgo": "Es un derbi fuera de casa y el Espanyol puede cerrarse atrás. Falta Frenkie de Jong, y Christensen, Gerard Martín y Bardghji también son duda. Si marca pronto puede bajar el ritmo. Cuota ESTIMADA (1 / (prob x 1,10)): mira la real en bet365. No es sencilla (regla 23). Lección del 29/12 (eve-mci): favorito visitante con línea alta; aquí la línea está 2,6 remates por debajo de su media.",
+      "alternativa": "Barcelona gana (cuota 1,19: por debajo del suelo de 1,25).",
+      "checks": {
+        "bajas": "Barcelona: Frenkie de Jong (baja); Christensen, Gerard Martín y Bardghji, duda. Espanyol: Calatrava y Moscardó (baja); Edu Expósito y Kike García, duda.",
+        "faltan_9_o_creador": "uno",
+        "favorito_bajas_3_o_mas": false,
+        "pick_contra_favorito": false,
+        "copa_con_rotacion": false
+      }
+    }
+  ],
+  "combinadas": [],
+  "sencillas": [],
+  "dobles": [],
+  "sonadoras": []
+}
